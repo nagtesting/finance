@@ -1,140 +1,32 @@
 {
   "session_date": "2026-12-02",
-  "generated_at": "2026-12-02T13:32:46.116291+05:30",
+  "generated_at": "2026-12-02T16:52:16.095790+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
-  "symbols_scanned": 499,
+  "symbols_scanned": 500,
   "symbols_requested": 500,
-  "symbols_missing": [
-    "AXISBANK"
-  ],
+  "symbols_missing": [],
   "min_turnover_cr": 2.0,
-  "total_signals": 165,
+  "total_signals": 171,
   "pattern": "dark-cloud-cover",
   "pattern_name": "Dark Cloud Cover",
   "direction": "bearish",
-  "count": 4,
+  "count": 2,
   "truncated": false,
   "signals": [
-    {
-      "symbol": "GVT&D",
-      "tier": "BROADER",
-      "pattern": "dark-cloud-cover",
-      "pattern_name": "Dark Cloud Cover",
-      "direction": "bearish",
-      "close": 4356.9,
-      "change_pct": -1.67,
-      "volume_ratio": 0.35,
-      "volume_confirmed": false,
-      "turnover_cr": 281.65,
-      "rsi14": 56.0,
-      "atr14": 163.67,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "25 Nov",
-          "o": 4187.2,
-          "h": 4187.2,
-          "l": 4025.0,
-          "c": 4070.0
-        },
-        {
-          "d": "26 Nov",
-          "o": 4097.8,
-          "h": 4243.9,
-          "l": 4071.2,
-          "c": 4159.9
-        },
-        {
-          "d": "27 Nov",
-          "o": 4188.0,
-          "h": 4287.0,
-          "l": 4180.0,
-          "c": 4263.0
-        },
-        {
-          "d": "30 Nov",
-          "o": 4298.9,
-          "h": 4431.0,
-          "l": 4289.2,
-          "c": 4431.0
-        },
-        {
-          "d": "02 Dec",
-          "o": 4455.0,
-          "h": 4470.8,
-          "l": 4302.9,
-          "c": 4356.9
-        }
-      ]
-    },
-    {
-      "symbol": "MANKIND",
-      "tier": "BROADER",
-      "pattern": "dark-cloud-cover",
-      "pattern_name": "Dark Cloud Cover",
-      "direction": "bearish",
-      "close": 2704.0,
-      "change_pct": -0.95,
-      "volume_ratio": 0.21,
-      "volume_confirmed": false,
-      "turnover_cr": 109.26,
-      "rsi14": 64.2,
-      "atr14": 62.83,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "25 Nov",
-          "o": 2626.8,
-          "h": 2692.6,
-          "l": 2622.7,
-          "c": 2685.0
-        },
-        {
-          "d": "26 Nov",
-          "o": 2685.4,
-          "h": 2705.0,
-          "l": 2671.4,
-          "c": 2685.0
-        },
-        {
-          "d": "27 Nov",
-          "o": 2686.0,
-          "h": 2714.0,
-          "l": 2673.3,
-          "c": 2689.4
-        },
-        {
-          "d": "30 Nov",
-          "o": 2695.0,
-          "h": 2742.6,
-          "l": 2675.0,
-          "c": 2730.0
-        },
-        {
-          "d": "02 Dec",
-          "o": 2748.9,
-          "h": 2755.3,
-          "l": 2694.6,
-          "c": 2704.0
-        }
-      ]
-    },
     {
       "symbol": "BIOCON",
       "tier": "BROADER",
       "pattern": "dark-cloud-cover",
       "pattern_name": "Dark Cloud Cover",
       "direction": "bearish",
-      "close": 366.45,
-      "change_pct": -1.54,
-      "volume_ratio": 0.77,
+      "close": 365.25,
+      "change_pct": -1.87,
+      "volume_ratio": 1.17,
       "volume_confirmed": false,
-      "turnover_cr": 98.81,
-      "rsi14": 53.8,
-      "atr14": 8.97,
+      "turnover_cr": 106.68,
+      "rsi14": 52.8,
+      "atr14": 9.22,
       "above_sma50": true,
       "strength": "unconfirmed",
       "bars": [
@@ -170,8 +62,8 @@
           "d": "02 Dec",
           "o": 374.5,
           "h": 375.45,
-          "l": 365.65,
-          "c": 366.45
+          "l": 362.05,
+          "c": 365.25
         }
       ]
     },
@@ -181,12 +73,12 @@
       "pattern": "dark-cloud-cover",
       "pattern_name": "Dark Cloud Cover",
       "direction": "bearish",
-      "close": 189.69,
-      "change_pct": -0.98,
-      "volume_ratio": 0.21,
+      "close": 189.21,
+      "change_pct": -1.23,
+      "volume_ratio": 0.33,
       "volume_confirmed": false,
       "turnover_cr": 42.05,
-      "rsi14": 44.9,
+      "rsi14": 43.6,
       "atr14": 2.72,
       "above_sma50": false,
       "strength": "unconfirmed",
@@ -223,8 +115,8 @@
           "d": "02 Dec",
           "o": 192.38,
           "h": 192.38,
-          "l": 189.05,
-          "c": 189.69
+          "l": 189.01,
+          "c": 189.21
         }
       ]
     }

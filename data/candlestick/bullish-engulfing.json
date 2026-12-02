@@ -1,19 +1,17 @@
 {
   "session_date": "2026-12-02",
-  "generated_at": "2026-12-02T13:32:46.116291+05:30",
+  "generated_at": "2026-12-02T16:52:16.095790+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
-  "symbols_scanned": 499,
+  "symbols_scanned": 500,
   "symbols_requested": 500,
-  "symbols_missing": [
-    "AXISBANK"
-  ],
+  "symbols_missing": [],
   "min_turnover_cr": 2.0,
-  "total_signals": 165,
+  "total_signals": 171,
   "pattern": "bullish-engulfing",
   "pattern_name": "Bullish Engulfing",
   "direction": "bullish",
-  "count": 5,
+  "count": 6,
   "truncated": false,
   "signals": [
     {
@@ -22,23 +20,16 @@
       "pattern": "bullish-engulfing",
       "pattern_name": "Bullish Engulfing",
       "direction": "bullish",
-      "close": 1800.0,
-      "change_pct": 2.47,
-      "volume_ratio": 2.02,
+      "close": 1820.1,
+      "change_pct": 4.96,
+      "volume_ratio": 2.93,
       "volume_confirmed": true,
-      "turnover_cr": 47.06,
-      "rsi14": 39.1,
-      "atr14": 79.62,
+      "turnover_cr": 48.03,
+      "rsi14": 44.4,
+      "atr14": 78.37,
       "above_sma50": false,
       "strength": "confirmed",
       "bars": [
-        {
-          "d": "25 Nov",
-          "o": 1824.9,
-          "h": 1854.8,
-          "l": 1815.0,
-          "c": 1830.5
-        },
         {
           "d": "26 Nov",
           "o": 1840.0,
@@ -61,11 +52,18 @@
           "c": 1756.6
         },
         {
+          "d": "01 Dec",
+          "o": 1762.0,
+          "h": 1779.0,
+          "l": 1730.6,
+          "c": 1734.1
+        },
+        {
           "d": "02 Dec",
           "o": 1734.0,
-          "h": 1819.0,
+          "h": 1829.9,
           "l": 1730.6,
-          "c": 1800.0
+          "c": 1820.1
         }
       ]
     },
@@ -75,12 +73,12 @@
       "pattern": "bullish-engulfing",
       "pattern_name": "Bullish Engulfing",
       "direction": "bullish",
-      "close": 1635.0,
-      "change_pct": 2.1,
-      "volume_ratio": 1.48,
+      "close": 1628.9,
+      "change_pct": 1.72,
+      "volume_ratio": 1.85,
       "volume_confirmed": true,
       "turnover_cr": 21.43,
-      "rsi14": 47.8,
+      "rsi14": 46.9,
       "atr14": 53.99,
       "above_sma50": false,
       "strength": "confirmed",
@@ -118,7 +116,60 @@
           "o": 1600.9,
           "h": 1649.3,
           "l": 1586.8,
-          "c": 1635.0
+          "c": 1628.9
+        }
+      ]
+    },
+    {
+      "symbol": "HINDALCO",
+      "tier": "NIFTY 50",
+      "pattern": "bullish-engulfing",
+      "pattern_name": "Bullish Engulfing",
+      "direction": "bullish",
+      "close": 921.4,
+      "change_pct": 1.22,
+      "volume_ratio": 0.79,
+      "volume_confirmed": false,
+      "turnover_cr": 851.21,
+      "rsi14": 50.0,
+      "atr14": 24.94,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "26 Nov",
+          "o": 896.5,
+          "h": 921.15,
+          "l": 894.35,
+          "c": 915.5
+        },
+        {
+          "d": "27 Nov",
+          "o": 928.0,
+          "h": 934.3,
+          "l": 913.3,
+          "c": 923.0
+        },
+        {
+          "d": "30 Nov",
+          "o": 923.0,
+          "h": 927.3,
+          "l": 911.3,
+          "c": 927.3
+        },
+        {
+          "d": "01 Dec",
+          "o": 918.15,
+          "h": 924.7,
+          "l": 910.3,
+          "c": 910.3
+        },
+        {
+          "d": "02 Dec",
+          "o": 907.5,
+          "h": 929.0,
+          "l": 907.5,
+          "c": 921.4
         }
       ]
     },
@@ -128,12 +179,12 @@
       "pattern": "bullish-engulfing",
       "pattern_name": "Bullish Engulfing",
       "direction": "bullish",
-      "close": 3775.0,
-      "change_pct": 0.52,
-      "volume_ratio": 0.66,
+      "close": 3763.2,
+      "change_pct": 0.2,
+      "volume_ratio": 0.76,
       "volume_confirmed": false,
       "turnover_cr": 177.34,
-      "rsi14": 40.8,
+      "rsi14": 40.0,
       "atr14": 139.33,
       "above_sma50": false,
       "strength": "unconfirmed",
@@ -171,60 +222,7 @@
           "o": 3755.4,
           "h": 3847.0,
           "l": 3740.6,
-          "c": 3775.0
-        }
-      ]
-    },
-    {
-      "symbol": "KARURVYSYA",
-      "tier": "BROADER",
-      "pattern": "bullish-engulfing",
-      "pattern_name": "Bullish Engulfing",
-      "direction": "bullish",
-      "close": 354.7,
-      "change_pct": 0.25,
-      "volume_ratio": 0.64,
-      "volume_confirmed": false,
-      "turnover_cr": 121.03,
-      "rsi14": 44.1,
-      "atr14": 13.23,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "26 Nov",
-          "o": 378.75,
-          "h": 382.65,
-          "l": 367.85,
-          "c": 370.0
-        },
-        {
-          "d": "27 Nov",
-          "o": 372.5,
-          "h": 375.35,
-          "l": 367.2,
-          "c": 371.1
-        },
-        {
-          "d": "30 Nov",
-          "o": 372.0,
-          "h": 377.65,
-          "l": 351.5,
-          "c": 351.5
-        },
-        {
-          "d": "01 Dec",
-          "o": 354.45,
-          "h": 359.7,
-          "l": 352.1,
-          "c": 353.8
-        },
-        {
-          "d": "02 Dec",
-          "o": 352.9,
-          "h": 357.4,
-          "l": 351.0,
-          "c": 354.7
+          "c": 3763.2
         }
       ]
     },
@@ -234,23 +232,16 @@
       "pattern": "bullish-engulfing",
       "pattern_name": "Bullish Engulfing",
       "direction": "bullish",
-      "close": 1551.8,
-      "change_pct": 1.15,
-      "volume_ratio": 0.15,
+      "close": 1562.2,
+      "change_pct": 1.8,
+      "volume_ratio": 0.65,
       "volume_confirmed": false,
-      "turnover_cr": 22.99,
-      "rsi14": 50.7,
-      "atr14": 42.53,
-      "above_sma50": false,
+      "turnover_cr": 21.24,
+      "rsi14": 52.8,
+      "atr14": 42.09,
+      "above_sma50": true,
       "strength": "unconfirmed",
       "bars": [
-        {
-          "d": "25 Nov",
-          "o": 1522.0,
-          "h": 1531.7,
-          "l": 1490.0,
-          "c": 1494.4
-        },
         {
           "d": "26 Nov",
           "o": 1494.4,
@@ -273,11 +264,71 @@
           "c": 1534.1
         },
         {
+          "d": "01 Dec",
+          "o": 1535.0,
+          "h": 1549.3,
+          "l": 1529.7,
+          "c": 1534.6
+        },
+        {
           "d": "02 Dec",
           "o": 1529.0,
-          "h": 1552.0,
+          "h": 1567.8,
           "l": 1519.0,
-          "c": 1551.8
+          "c": 1562.2
+        }
+      ]
+    },
+    {
+      "symbol": "GILLETTE",
+      "tier": "BROADER",
+      "pattern": "bullish-engulfing",
+      "pattern_name": "Bullish Engulfing",
+      "direction": "bullish",
+      "close": 7314.0,
+      "change_pct": 0.88,
+      "volume_ratio": 0.55,
+      "volume_confirmed": false,
+      "turnover_cr": 11.95,
+      "rsi14": 54.8,
+      "atr14": 144.42,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "26 Nov",
+          "o": 7194.5,
+          "h": 7295.0,
+          "l": 7180.0,
+          "c": 7209.5
+        },
+        {
+          "d": "27 Nov",
+          "o": 7209.5,
+          "h": 7266.5,
+          "l": 7202.0,
+          "c": 7243.0
+        },
+        {
+          "d": "30 Nov",
+          "o": 7274.0,
+          "h": 7284.0,
+          "l": 7187.5,
+          "c": 7249.0
+        },
+        {
+          "d": "01 Dec",
+          "o": 7277.0,
+          "h": 7305.0,
+          "l": 7176.5,
+          "c": 7250.5
+        },
+        {
+          "d": "02 Dec",
+          "o": 7225.0,
+          "h": 7346.0,
+          "l": 7200.0,
+          "c": 7314.0
         }
       ]
     }
