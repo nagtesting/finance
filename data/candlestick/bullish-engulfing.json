@@ -1,495 +1,283 @@
 {
-  "session_date": "2026-11-26",
-  "generated_at": "2026-11-28T03:11:30.084344+05:30",
+  "session_date": "2026-12-02",
+  "generated_at": "2026-12-02T13:32:46.116291+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
   "symbols_scanned": 499,
   "symbols_requested": 500,
   "symbols_missing": [
-    "AAVAS"
+    "AXISBANK"
   ],
   "min_turnover_cr": 2.0,
-  "total_signals": 205,
+  "total_signals": 165,
   "pattern": "bullish-engulfing",
   "pattern_name": "Bullish Engulfing",
   "direction": "bullish",
-  "count": 9,
+  "count": 5,
   "truncated": false,
   "signals": [
     {
-      "symbol": "KPIL",
+      "symbol": "IPCALAB",
       "tier": "BROADER",
       "pattern": "bullish-engulfing",
       "pattern_name": "Bullish Engulfing",
       "direction": "bullish",
-      "close": 1314.2,
-      "change_pct": 0.33,
-      "volume_ratio": 1.45,
+      "close": 1800.0,
+      "change_pct": 2.47,
+      "volume_ratio": 2.02,
       "volume_confirmed": true,
-      "turnover_cr": 17.37,
-      "rsi14": 40.6,
-      "atr14": 39.25,
+      "turnover_cr": 47.06,
+      "rsi14": 39.1,
+      "atr14": 79.62,
       "above_sma50": false,
       "strength": "confirmed",
       "bars": [
         {
-          "d": "19 Nov",
-          "o": 1319.1,
-          "h": 1344.4,
-          "l": 1313.9,
-          "c": 1320.9
-        },
-        {
-          "d": "20 Nov",
-          "o": 1313.0,
-          "h": 1329.3,
-          "l": 1307.7,
-          "c": 1325.6
-        },
-        {
-          "d": "23 Nov",
-          "o": 1330.9,
-          "h": 1335.9,
-          "l": 1305.3,
-          "c": 1312.6
-        },
-        {
           "d": "25 Nov",
-          "o": 1312.7,
-          "h": 1319.4,
-          "l": 1277.3,
-          "c": 1309.9
+          "o": 1824.9,
+          "h": 1854.8,
+          "l": 1815.0,
+          "c": 1830.5
         },
         {
           "d": "26 Nov",
-          "o": 1304.0,
-          "h": 1328.4,
-          "l": 1296.8,
-          "c": 1314.2
+          "o": 1840.0,
+          "h": 1844.4,
+          "l": 1793.0,
+          "c": 1800.4
+        },
+        {
+          "d": "27 Nov",
+          "o": 1795.0,
+          "h": 1817.1,
+          "l": 1458.4,
+          "c": 1782.9
+        },
+        {
+          "d": "30 Nov",
+          "o": 1787.0,
+          "h": 1804.9,
+          "l": 1740.1,
+          "c": 1756.6
+        },
+        {
+          "d": "02 Dec",
+          "o": 1734.0,
+          "h": 1819.0,
+          "l": 1730.6,
+          "c": 1800.0
         }
       ]
     },
     {
-      "symbol": "ZFCVINDIA",
+      "symbol": "IKS",
       "tier": "BROADER",
       "pattern": "bullish-engulfing",
       "pattern_name": "Bullish Engulfing",
       "direction": "bullish",
-      "close": 2190.0,
-      "change_pct": 3.31,
-      "volume_ratio": 1.71,
+      "close": 1635.0,
+      "change_pct": 2.1,
+      "volume_ratio": 1.48,
       "volume_confirmed": true,
-      "turnover_cr": 9.47,
+      "turnover_cr": 21.43,
       "rsi14": 47.8,
-      "atr14": 79.77,
+      "atr14": 53.99,
       "above_sma50": false,
       "strength": "confirmed",
       "bars": [
         {
-          "d": "19 Nov",
-          "o": 2209.8,
-          "h": 2262.4,
-          "l": 2202.1,
-          "c": 2212.8
-        },
-        {
-          "d": "20 Nov",
-          "o": 2209.0,
-          "h": 2219.1,
-          "l": 2171.1,
-          "c": 2191.8
-        },
-        {
-          "d": "23 Nov",
-          "o": 2191.1,
-          "h": 2211.6,
-          "l": 2133.0,
-          "c": 2159.6
-        },
-        {
-          "d": "25 Nov",
-          "o": 2159.6,
-          "h": 2174.8,
-          "l": 2086.5,
-          "c": 2119.8
-        },
-        {
           "d": "26 Nov",
-          "o": 2119.1,
-          "h": 2203.3,
-          "l": 2110.1,
-          "c": 2190.0
+          "o": 1640.0,
+          "h": 1649.3,
+          "l": 1560.1,
+          "c": 1575.4
+        },
+        {
+          "d": "27 Nov",
+          "o": 1573.0,
+          "h": 1596.0,
+          "l": 1558.5,
+          "c": 1586.7
+        },
+        {
+          "d": "30 Nov",
+          "o": 1590.0,
+          "h": 1632.0,
+          "l": 1590.0,
+          "c": 1618.8
+        },
+        {
+          "d": "01 Dec",
+          "o": 1620.0,
+          "h": 1624.1,
+          "l": 1584.0,
+          "c": 1601.3
+        },
+        {
+          "d": "02 Dec",
+          "o": 1600.9,
+          "h": 1649.3,
+          "l": 1586.8,
+          "c": 1635.0
         }
       ]
     },
     {
-      "symbol": "PAYTM",
+      "symbol": "KEI",
       "tier": "BROADER",
       "pattern": "bullish-engulfing",
       "pattern_name": "Bullish Engulfing",
       "direction": "bullish",
-      "close": 1768.9,
-      "change_pct": 2.9,
-      "volume_ratio": 0.42,
+      "close": 3775.0,
+      "change_pct": 0.52,
+      "volume_ratio": 0.66,
       "volume_confirmed": false,
-      "turnover_cr": 527.89,
-      "rsi14": 51.1,
-      "atr14": 69.33,
+      "turnover_cr": 177.34,
+      "rsi14": 40.8,
+      "atr14": 139.33,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "26 Nov",
+          "o": 3689.0,
+          "h": 3806.9,
+          "l": 3634.1,
+          "c": 3646.0
+        },
+        {
+          "d": "27 Nov",
+          "o": 3686.0,
+          "h": 3797.9,
+          "l": 3686.0,
+          "c": 3753.9
+        },
+        {
+          "d": "30 Nov",
+          "o": 3769.1,
+          "h": 3793.1,
+          "l": 3740.0,
+          "c": 3770.0
+        },
+        {
+          "d": "01 Dec",
+          "o": 3757.0,
+          "h": 3786.0,
+          "l": 3668.0,
+          "c": 3755.6
+        },
+        {
+          "d": "02 Dec",
+          "o": 3755.4,
+          "h": 3847.0,
+          "l": 3740.6,
+          "c": 3775.0
+        }
+      ]
+    },
+    {
+      "symbol": "KARURVYSYA",
+      "tier": "BROADER",
+      "pattern": "bullish-engulfing",
+      "pattern_name": "Bullish Engulfing",
+      "direction": "bullish",
+      "close": 354.7,
+      "change_pct": 0.25,
+      "volume_ratio": 0.64,
+      "volume_confirmed": false,
+      "turnover_cr": 121.03,
+      "rsi14": 44.1,
+      "atr14": 13.23,
       "above_sma50": true,
       "strength": "unconfirmed",
       "bars": [
         {
-          "d": "19 Nov",
-          "o": 1800.0,
-          "h": 1808.9,
-          "l": 1664.3,
-          "c": 1725.9
-        },
-        {
-          "d": "20 Nov",
-          "o": 1730.0,
-          "h": 1770.3,
-          "l": 1710.9,
-          "c": 1740.0
-        },
-        {
-          "d": "23 Nov",
-          "o": 1759.9,
-          "h": 1759.9,
-          "l": 1713.7,
-          "c": 1730.6
-        },
-        {
-          "d": "25 Nov",
-          "o": 1753.2,
-          "h": 1753.6,
-          "l": 1713.0,
-          "c": 1719.0
-        },
-        {
           "d": "26 Nov",
-          "o": 1717.1,
-          "h": 1774.9,
-          "l": 1713.0,
-          "c": 1768.9
+          "o": 378.75,
+          "h": 382.65,
+          "l": 367.85,
+          "c": 370.0
+        },
+        {
+          "d": "27 Nov",
+          "o": 372.5,
+          "h": 375.35,
+          "l": 367.2,
+          "c": 371.1
+        },
+        {
+          "d": "30 Nov",
+          "o": 372.0,
+          "h": 377.65,
+          "l": 351.5,
+          "c": 351.5
+        },
+        {
+          "d": "01 Dec",
+          "o": 354.45,
+          "h": 359.7,
+          "l": 352.1,
+          "c": 353.8
+        },
+        {
+          "d": "02 Dec",
+          "o": 352.9,
+          "h": 357.4,
+          "l": 351.0,
+          "c": 354.7
         }
       ]
     },
     {
-      "symbol": "KIRLOSENG",
+      "symbol": "DEEPAKNTR",
       "tier": "BROADER",
       "pattern": "bullish-engulfing",
       "pattern_name": "Bullish Engulfing",
       "direction": "bullish",
-      "close": 1735.3,
-      "change_pct": 1.44,
-      "volume_ratio": 0.55,
+      "close": 1551.8,
+      "change_pct": 1.15,
+      "volume_ratio": 0.15,
       "volume_confirmed": false,
-      "turnover_cr": 64.8,
-      "rsi14": 45.3,
-      "atr14": 79.84,
+      "turnover_cr": 22.99,
+      "rsi14": 50.7,
+      "atr14": 42.53,
       "above_sma50": false,
       "strength": "unconfirmed",
       "bars": [
         {
-          "d": "19 Nov",
-          "o": 1661.0,
-          "h": 1734.5,
-          "l": 1642.0,
-          "c": 1723.7
-        },
-        {
-          "d": "20 Nov",
-          "o": 1681.5,
-          "h": 1739.4,
-          "l": 1660.0,
-          "c": 1706.2
-        },
-        {
-          "d": "23 Nov",
-          "o": 1715.9,
-          "h": 1725.0,
-          "l": 1690.2,
-          "c": 1718.9
-        },
-        {
           "d": "25 Nov",
-          "o": 1721.7,
-          "h": 1737.9,
-          "l": 1698.0,
-          "c": 1710.6
+          "o": 1522.0,
+          "h": 1531.7,
+          "l": 1490.0,
+          "c": 1494.4
         },
         {
           "d": "26 Nov",
-          "o": 1706.3,
-          "h": 1772.0,
-          "l": 1700.6,
-          "c": 1735.3
-        }
-      ]
-    },
-    {
-      "symbol": "ZENSARTECH",
-      "tier": "BROADER",
-      "pattern": "bullish-engulfing",
-      "pattern_name": "Bullish Engulfing",
-      "direction": "bullish",
-      "close": 554.5,
-      "change_pct": 4.03,
-      "volume_ratio": 0.62,
-      "volume_confirmed": false,
-      "turnover_cr": 38.65,
-      "rsi14": 62.0,
-      "atr14": 20.92,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "19 Nov",
-          "o": 524.0,
-          "h": 524.0,
-          "l": 513.2,
-          "c": 515.6
+          "o": 1494.4,
+          "h": 1530.0,
+          "l": 1492.0,
+          "c": 1521.8
         },
         {
-          "d": "20 Nov",
-          "o": 513.0,
-          "h": 534.8,
-          "l": 510.0,
-          "c": 529.05
+          "d": "27 Nov",
+          "o": 1528.0,
+          "h": 1570.0,
+          "l": 1523.0,
+          "c": 1539.0
         },
         {
-          "d": "23 Nov",
-          "o": 535.9,
-          "h": 545.0,
-          "l": 521.8,
-          "c": 529.6
+          "d": "30 Nov",
+          "o": 1544.0,
+          "h": 1550.4,
+          "l": 1525.5,
+          "c": 1534.1
         },
         {
-          "d": "25 Nov",
-          "o": 535.0,
-          "h": 548.6,
-          "l": 524.75,
-          "c": 533.0
-        },
-        {
-          "d": "26 Nov",
-          "o": 531.0,
-          "h": 557.0,
-          "l": 531.0,
-          "c": 554.5
-        }
-      ]
-    },
-    {
-      "symbol": "NEWGEN",
-      "tier": "BROADER",
-      "pattern": "bullish-engulfing",
-      "pattern_name": "Bullish Engulfing",
-      "direction": "bullish",
-      "close": 418.45,
-      "change_pct": 1.16,
-      "volume_ratio": 0.82,
-      "volume_confirmed": false,
-      "turnover_cr": 24.79,
-      "rsi14": 35.7,
-      "atr14": 16.18,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "19 Nov",
-          "o": 412.0,
-          "h": 418.9,
-          "l": 403.5,
-          "c": 414.8
-        },
-        {
-          "d": "20 Nov",
-          "o": 414.0,
-          "h": 422.05,
-          "l": 408.0,
-          "c": 413.55
-        },
-        {
-          "d": "23 Nov",
-          "o": 419.45,
-          "h": 421.65,
-          "l": 409.0,
-          "c": 411.25
-        },
-        {
-          "d": "25 Nov",
-          "o": 418.05,
-          "h": 434.55,
-          "l": 409.6,
-          "c": 413.65
-        },
-        {
-          "d": "26 Nov",
-          "o": 413.5,
-          "h": 425.0,
-          "l": 413.15,
-          "c": 418.45
-        }
-      ]
-    },
-    {
-      "symbol": "USHAMART",
-      "tier": "BROADER",
-      "pattern": "bullish-engulfing",
-      "pattern_name": "Bullish Engulfing",
-      "direction": "bullish",
-      "close": 463.05,
-      "change_pct": 3.11,
-      "volume_ratio": 0.59,
-      "volume_confirmed": false,
-      "turnover_cr": 13.37,
-      "rsi14": 45.7,
-      "atr14": 15.27,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "19 Nov",
-          "o": 460.1,
-          "h": 475.9,
-          "l": 460.0,
-          "c": 474.65
-        },
-        {
-          "d": "20 Nov",
-          "o": 473.4,
-          "h": 473.4,
-          "l": 458.5,
-          "c": 461.15
-        },
-        {
-          "d": "23 Nov",
-          "o": 461.15,
-          "h": 465.35,
-          "l": 451.85,
-          "c": 453.95
-        },
-        {
-          "d": "25 Nov",
-          "o": 458.4,
-          "h": 459.0,
-          "l": 445.0,
-          "c": 449.1
-        },
-        {
-          "d": "26 Nov",
-          "o": 448.45,
-          "h": 467.4,
-          "l": 446.9,
-          "c": 463.05
-        }
-      ]
-    },
-    {
-      "symbol": "3MINDIA",
-      "tier": "BROADER",
-      "pattern": "bullish-engulfing",
-      "pattern_name": "Bullish Engulfing",
-      "direction": "bullish",
-      "close": 28195.0,
-      "change_pct": 1.42,
-      "volume_ratio": 0.28,
-      "volume_confirmed": false,
-      "turnover_cr": 9.45,
-      "rsi14": 42.1,
-      "atr14": 692.23,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "19 Nov",
-          "o": 27895.0,
-          "h": 28095.0,
-          "l": 27635.0,
-          "c": 28000.0
-        },
-        {
-          "d": "20 Nov",
-          "o": 28000.0,
-          "h": 28505.0,
-          "l": 27835.0,
-          "c": 28255.0
-        },
-        {
-          "d": "23 Nov",
-          "o": 28300.0,
-          "h": 28345.0,
-          "l": 27800.0,
-          "c": 27880.0
-        },
-        {
-          "d": "25 Nov",
-          "o": 28000.0,
-          "h": 28065.0,
-          "l": 27700.0,
-          "c": 27800.0
-        },
-        {
-          "d": "26 Nov",
-          "o": 27800.0,
-          "h": 28260.0,
-          "l": 27755.0,
-          "c": 28195.0
-        }
-      ]
-    },
-    {
-      "symbol": "SPLPETRO",
-      "tier": "BROADER",
-      "pattern": "bullish-engulfing",
-      "pattern_name": "Bullish Engulfing",
-      "direction": "bullish",
-      "close": 699.2,
-      "change_pct": 0.59,
-      "volume_ratio": 0.37,
-      "volume_confirmed": false,
-      "turnover_cr": 5.39,
-      "rsi14": 42.7,
-      "atr14": 21.03,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "19 Nov",
-          "o": 707.5,
-          "h": 707.5,
-          "l": 695.3,
-          "c": 702.45
-        },
-        {
-          "d": "20 Nov",
-          "o": 698.0,
-          "h": 703.0,
-          "l": 693.4,
-          "c": 698.5
-        },
-        {
-          "d": "23 Nov",
-          "o": 699.5,
-          "h": 708.0,
-          "l": 688.0,
-          "c": 698.2
-        },
-        {
-          "d": "25 Nov",
-          "o": 698.2,
-          "h": 698.2,
-          "l": 683.5,
-          "c": 695.1
-        },
-        {
-          "d": "26 Nov",
-          "o": 695.1,
-          "h": 704.5,
-          "l": 693.55,
-          "c": 699.2
+          "d": "02 Dec",
+          "o": 1529.0,
+          "h": 1552.0,
+          "l": 1519.0,
+          "c": 1551.8
         }
       ]
     }

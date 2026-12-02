@@ -1,15 +1,15 @@
 {
-  "session_date": "2026-11-26",
-  "generated_at": "2026-11-28T03:11:30.084344+05:30",
+  "session_date": "2026-12-02",
+  "generated_at": "2026-12-02T13:32:46.116291+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
   "symbols_scanned": 499,
   "symbols_requested": 500,
   "symbols_missing": [
-    "AAVAS"
+    "AXISBANK"
   ],
   "min_turnover_cr": 2.0,
-  "total_signals": 205,
+  "total_signals": 165,
   "pattern": "morning-star",
   "pattern_name": "Morning Star",
   "direction": "bullish",

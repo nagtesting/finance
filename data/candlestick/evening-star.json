@@ -1,19 +1,285 @@
 {
-  "session_date": "2026-11-26",
-  "generated_at": "2026-11-28T03:11:30.084344+05:30",
+  "session_date": "2026-12-02",
+  "generated_at": "2026-12-02T13:32:46.116291+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
   "symbols_scanned": 499,
   "symbols_requested": 500,
   "symbols_missing": [
-    "AAVAS"
+    "AXISBANK"
   ],
   "min_turnover_cr": 2.0,
-  "total_signals": 205,
+  "total_signals": 165,
   "pattern": "evening-star",
   "pattern_name": "Evening Star",
   "direction": "bearish",
-  "count": 0,
+  "count": 5,
   "truncated": false,
-  "signals": []
+  "signals": [
+    {
+      "symbol": "BAJAJHLDNG",
+      "tier": "NIFTY 100",
+      "pattern": "evening-star",
+      "pattern_name": "Evening Star",
+      "direction": "bearish",
+      "close": 12200.0,
+      "change_pct": -3.55,
+      "volume_ratio": 1.42,
+      "volume_confirmed": true,
+      "turnover_cr": 37.05,
+      "rsi14": 61.6,
+      "atr14": 422.13,
+      "above_sma50": true,
+      "strength": "confirmed",
+      "bars": [
+        {
+          "d": "26 Nov",
+          "o": 11370.0,
+          "h": 12012.0,
+          "l": 11370.0,
+          "c": 11933.0
+        },
+        {
+          "d": "27 Nov",
+          "o": 11900.0,
+          "h": 11920.0,
+          "l": 11621.0,
+          "c": 11703.0
+        },
+        {
+          "d": "30 Nov",
+          "o": 11851.0,
+          "h": 12798.0,
+          "l": 11761.0,
+          "c": 12558.0
+        },
+        {
+          "d": "01 Dec",
+          "o": 12600.0,
+          "h": 12899.0,
+          "l": 12462.0,
+          "c": 12649.0
+        },
+        {
+          "d": "02 Dec",
+          "o": 12749.0,
+          "h": 12749.0,
+          "l": 12062.0,
+          "c": 12200.0
+        }
+      ]
+    },
+    {
+      "symbol": "CIPLA",
+      "tier": "NIFTY 50",
+      "pattern": "evening-star",
+      "pattern_name": "Evening Star",
+      "direction": "bearish",
+      "close": 1433.9,
+      "change_pct": -1.49,
+      "volume_ratio": 0.68,
+      "volume_confirmed": false,
+      "turnover_cr": 215.58,
+      "rsi14": 58.1,
+      "atr14": 27.87,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "26 Nov",
+          "o": 1438.2,
+          "h": 1471.9,
+          "l": 1427.7,
+          "c": 1450.0
+        },
+        {
+          "d": "27 Nov",
+          "o": 1451.0,
+          "h": 1453.0,
+          "l": 1434.9,
+          "c": 1439.9
+        },
+        {
+          "d": "30 Nov",
+          "o": 1440.0,
+          "h": 1466.7,
+          "l": 1436.0,
+          "c": 1455.3
+        },
+        {
+          "d": "01 Dec",
+          "o": 1456.0,
+          "h": 1465.9,
+          "l": 1444.0,
+          "c": 1455.6
+        },
+        {
+          "d": "02 Dec",
+          "o": 1451.0,
+          "h": 1461.6,
+          "l": 1432.0,
+          "c": 1433.9
+        }
+      ]
+    },
+    {
+      "symbol": "NHPC",
+      "tier": "BROADER",
+      "pattern": "evening-star",
+      "pattern_name": "Evening Star",
+      "direction": "bearish",
+      "close": 77.65,
+      "change_pct": -3.0,
+      "volume_ratio": 0.31,
+      "volume_confirmed": false,
+      "turnover_cr": 76.23,
+      "rsi14": 53.6,
+      "atr14": 2.06,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "26 Nov",
+          "o": 75.8,
+          "h": 76.66,
+          "l": 75.51,
+          "c": 75.9
+        },
+        {
+          "d": "27 Nov",
+          "o": 75.9,
+          "h": 76.46,
+          "l": 75.65,
+          "c": 75.65
+        },
+        {
+          "d": "30 Nov",
+          "o": 75.85,
+          "h": 79.47,
+          "l": 75.79,
+          "c": 79.47
+        },
+        {
+          "d": "01 Dec",
+          "o": 80.35,
+          "h": 80.35,
+          "l": 77.51,
+          "c": 80.05
+        },
+        {
+          "d": "02 Dec",
+          "o": 79.5,
+          "h": 79.79,
+          "l": 77.42,
+          "c": 77.65
+        }
+      ]
+    },
+    {
+      "symbol": "ANTHEM",
+      "tier": "BROADER",
+      "pattern": "evening-star",
+      "pattern_name": "Evening Star",
+      "direction": "bearish",
+      "close": 1007.0,
+      "change_pct": -2.9,
+      "volume_ratio": 0.54,
+      "volume_confirmed": false,
+      "turnover_cr": 40.03,
+      "rsi14": 67.9,
+      "atr14": 29.54,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "26 Nov",
+          "o": 967.0,
+          "h": 986.0,
+          "l": 961.6,
+          "c": 975.5
+        },
+        {
+          "d": "27 Nov",
+          "o": 970.0,
+          "h": 993.95,
+          "l": 965.55,
+          "c": 984.15
+        },
+        {
+          "d": "30 Nov",
+          "o": 987.0,
+          "h": 1040.4,
+          "l": 986.0,
+          "c": 1020.65
+        },
+        {
+          "d": "01 Dec",
+          "o": 1029.0,
+          "h": 1042.8,
+          "l": 1014.0,
+          "c": 1037.1
+        },
+        {
+          "d": "02 Dec",
+          "o": 1035.0,
+          "h": 1035.0,
+          "l": 997.6,
+          "c": 1007.0
+        }
+      ]
+    },
+    {
+      "symbol": "ACMESOLAR",
+      "tier": "BROADER",
+      "pattern": "evening-star",
+      "pattern_name": "Evening Star",
+      "direction": "bearish",
+      "close": 417.7,
+      "change_pct": -3.71,
+      "volume_ratio": 0.7,
+      "volume_confirmed": false,
+      "turnover_cr": 28.4,
+      "rsi14": 51.7,
+      "atr14": 14.79,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "25 Nov",
+          "o": 412.4,
+          "h": 417.5,
+          "l": 406.0,
+          "c": 416.7
+        },
+        {
+          "d": "26 Nov",
+          "o": 417.1,
+          "h": 421.05,
+          "l": 412.0,
+          "c": 415.8
+        },
+        {
+          "d": "27 Nov",
+          "o": 416.0,
+          "h": 432.5,
+          "l": 415.6,
+          "c": 426.35
+        },
+        {
+          "d": "30 Nov",
+          "o": 432.1,
+          "h": 435.8,
+          "l": 425.0,
+          "c": 433.8
+        },
+        {
+          "d": "02 Dec",
+          "o": 433.4,
+          "h": 434.0,
+          "l": 417.15,
+          "c": 417.7
+        }
+      ]
+    }
+  ]
 }
