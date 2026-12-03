@@ -1,811 +1,175 @@
 {
-  "session_date": "2026-12-02",
-  "generated_at": "2026-12-02T16:52:16.095790+05:30",
+  "session_date": "2026-12-03",
+  "generated_at": "2026-12-03T18:10:40.176704+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
   "symbols_scanned": 500,
   "symbols_requested": 500,
   "symbols_missing": [],
   "min_turnover_cr": 2.0,
-  "total_signals": 171,
+  "total_signals": 188,
   "pattern": "bearish-harami",
   "pattern_name": "Bearish Harami",
   "direction": "bearish",
-  "count": 15,
+  "count": 3,
   "truncated": false,
   "signals": [
     {
-      "symbol": "BEL",
-      "tier": "NIFTY 50",
+      "symbol": "LAURUSLABS",
+      "tier": "BROADER",
       "pattern": "bearish-harami",
       "pattern_name": "Bearish Harami",
       "direction": "bearish",
-      "close": 417.5,
-      "change_pct": -0.49,
-      "volume_ratio": 0.81,
+      "close": 2553.0,
+      "change_pct": -0.72,
+      "volume_ratio": 0.37,
       "volume_confirmed": false,
-      "turnover_cr": 383.47,
-      "rsi14": 66.7,
-      "atr14": 8.66,
+      "turnover_cr": 550.8,
+      "rsi14": 65.0,
+      "atr14": 81.72,
       "above_sma50": true,
       "strength": "unconfirmed",
       "bars": [
         {
-          "d": "26 Nov",
-          "o": 404.0,
-          "h": 410.0,
-          "l": 403.05,
-          "c": 404.5
-        },
-        {
           "d": "27 Nov",
-          "o": 402.5,
-          "h": 414.5,
-          "l": 402.5,
-          "c": 411.45
+          "o": 2508.0,
+          "h": 2532.0,
+          "l": 2495.7,
+          "c": 2504.4
         },
         {
           "d": "30 Nov",
-          "o": 414.0,
-          "h": 423.65,
-          "l": 410.65,
-          "c": 410.65
+          "o": 2537.0,
+          "h": 2573.7,
+          "l": 2468.1,
+          "c": 2573.7
         },
         {
           "d": "01 Dec",
-          "o": 412.6,
-          "h": 422.0,
-          "l": 412.25,
-          "c": 419.55
+          "o": 2599.9,
+          "h": 2599.9,
+          "l": 2431.0,
+          "c": 2519.3
         },
         {
           "d": "02 Dec",
-          "o": 418.0,
-          "h": 419.75,
-          "l": 413.45,
-          "c": 417.5
+          "o": 2529.0,
+          "h": 2573.6,
+          "l": 2505.0,
+          "c": 2571.4
+        },
+        {
+          "d": "03 Dec",
+          "o": 2570.0,
+          "h": 2571.0,
+          "l": 2527.9,
+          "c": 2553.0
         }
       ]
     },
     {
-      "symbol": "WIPRO",
-      "tier": "NIFTY 50",
+      "symbol": "NAVINFLUOR",
+      "tier": "BROADER",
       "pattern": "bearish-harami",
       "pattern_name": "Bearish Harami",
       "direction": "bearish",
-      "close": 193.02,
-      "change_pct": -1.36,
-      "volume_ratio": 0.52,
+      "close": 10785.0,
+      "change_pct": -1.15,
+      "volume_ratio": 1.0,
       "volume_confirmed": false,
-      "turnover_cr": 190.6,
-      "rsi14": 54.9,
-      "atr14": 5.27,
+      "turnover_cr": 220.21,
+      "rsi14": 71.3,
+      "atr14": 321.88,
       "above_sma50": true,
       "strength": "unconfirmed",
       "bars": [
         {
-          "d": "26 Nov",
-          "o": 190.6,
-          "h": 197.4,
-          "l": 190.6,
-          "c": 196.54
-        },
-        {
           "d": "27 Nov",
-          "o": 197.4,
-          "h": 197.4,
-          "l": 191.79,
-          "c": 192.1
+          "o": 10235.0,
+          "h": 10508.0,
+          "l": 10200.0,
+          "c": 10456.5
         },
         {
           "d": "30 Nov",
-          "o": 193.0,
-          "h": 196.1,
-          "l": 190.48,
-          "c": 193.56
+          "o": 10459.0,
+          "h": 10614.0,
+          "l": 10350.0,
+          "c": 10390.5
         },
         {
           "d": "01 Dec",
-          "o": 192.59,
-          "h": 196.5,
-          "l": 190.55,
-          "c": 195.68
+          "o": 10449.0,
+          "h": 10649.0,
+          "l": 10311.0,
+          "c": 10609.0
         },
         {
           "d": "02 Dec",
-          "o": 192.94,
-          "h": 193.99,
-          "l": 191.1,
-          "c": 193.02
+          "o": 10563.0,
+          "h": 10910.0,
+          "l": 10507.0,
+          "c": 10910.0
+        },
+        {
+          "d": "03 Dec",
+          "o": 10870.0,
+          "h": 10906.0,
+          "l": 10626.0,
+          "c": 10785.0
         }
       ]
     },
     {
-      "symbol": "GLENMARK",
+      "symbol": "NAVA",
       "tier": "BROADER",
       "pattern": "bearish-harami",
       "pattern_name": "Bearish Harami",
       "direction": "bearish",
-      "close": 2912.4,
-      "change_pct": -0.09,
-      "volume_ratio": 0.83,
+      "close": 542.5,
+      "change_pct": -0.13,
+      "volume_ratio": 0.2,
       "volume_confirmed": false,
-      "turnover_cr": 215.64,
-      "rsi14": 75.4,
-      "atr14": 77.61,
+      "turnover_cr": 11.62,
+      "rsi14": 51.3,
+      "atr14": 19.73,
       "above_sma50": true,
       "strength": "unconfirmed",
       "bars": [
         {
-          "d": "26 Nov",
-          "o": 2719.0,
-          "h": 2754.0,
-          "l": 2705.4,
-          "c": 2740.2
-        },
-        {
           "d": "27 Nov",
-          "o": 2749.1,
-          "h": 2847.0,
-          "l": 2742.0,
-          "c": 2834.9
+          "o": 544.0,
+          "h": 550.15,
+          "l": 537.05,
+          "c": 538.6
         },
         {
           "d": "30 Nov",
-          "o": 2834.9,
-          "h": 2838.0,
-          "l": 2779.0,
-          "c": 2779.0
+          "o": 542.05,
+          "h": 545.3,
+          "l": 523.15,
+          "c": 528.25
         },
         {
           "d": "01 Dec",
-          "o": 2789.0,
-          "h": 2926.0,
-          "l": 2789.0,
-          "c": 2915.0
+          "o": 529.95,
+          "h": 540.75,
+          "l": 523.65,
+          "c": 526.75
         },
         {
           "d": "02 Dec",
-          "o": 2904.5,
-          "h": 2930.9,
-          "l": 2887.6,
-          "c": 2912.4
-        }
-      ]
-    },
-    {
-      "symbol": "WOCKPHARMA",
-      "tier": "BROADER",
-      "pattern": "bearish-harami",
-      "pattern_name": "Bearish Harami",
-      "direction": "bearish",
-      "close": 2385.0,
-      "change_pct": -2.46,
-      "volume_ratio": 0.73,
-      "volume_confirmed": false,
-      "turnover_cr": 173.79,
-      "rsi14": 68.7,
-      "atr14": 94.37,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "26 Nov",
-          "o": 2079.3,
-          "h": 2246.1,
-          "l": 2051.0,
-          "c": 2233.7
+          "o": 528.0,
+          "h": 547.05,
+          "l": 524.25,
+          "c": 543.2
         },
         {
-          "d": "27 Nov",
-          "o": 2233.7,
-          "h": 2278.4,
-          "l": 2206.9,
-          "c": 2244.4
-        },
-        {
-          "d": "30 Nov",
-          "o": 2260.0,
-          "h": 2314.5,
-          "l": 2232.4,
-          "c": 2304.1
-        },
-        {
-          "d": "01 Dec",
-          "o": 2315.0,
-          "h": 2465.0,
-          "l": 2305.1,
-          "c": 2445.2
-        },
-        {
-          "d": "02 Dec",
-          "o": 2438.0,
-          "h": 2460.0,
-          "l": 2380.7,
-          "c": 2385.0
-        }
-      ]
-    },
-    {
-      "symbol": "SONACOMS",
-      "tier": "BROADER",
-      "pattern": "bearish-harami",
-      "pattern_name": "Bearish Harami",
-      "direction": "bearish",
-      "close": 939.15,
-      "change_pct": -0.36,
-      "volume_ratio": 0.85,
-      "volume_confirmed": false,
-      "turnover_cr": 164.05,
-      "rsi14": 66.1,
-      "atr14": 26.58,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "26 Nov",
-          "o": 885.0,
-          "h": 896.55,
-          "l": 846.75,
-          "c": 881.5
-        },
-        {
-          "d": "27 Nov",
-          "o": 885.9,
-          "h": 903.9,
-          "l": 877.75,
-          "c": 879.0
-        },
-        {
-          "d": "30 Nov",
-          "o": 880.0,
-          "h": 918.9,
-          "l": 880.0,
-          "c": 918.9
-        },
-        {
-          "d": "01 Dec",
-          "o": 918.9,
-          "h": 945.9,
-          "l": 913.4,
-          "c": 942.5
-        },
-        {
-          "d": "02 Dec",
-          "o": 939.55,
-          "h": 949.35,
-          "l": 930.05,
-          "c": 939.15
-        }
-      ]
-    },
-    {
-      "symbol": "PPLPHARMA",
-      "tier": "BROADER",
-      "pattern": "bearish-harami",
-      "pattern_name": "Bearish Harami",
-      "direction": "bearish",
-      "close": 247.45,
-      "change_pct": -0.79,
-      "volume_ratio": 0.78,
-      "volume_confirmed": false,
-      "turnover_cr": 108.5,
-      "rsi14": 63.9,
-      "atr14": 9.13,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "26 Nov",
-          "o": 233.0,
-          "h": 240.28,
-          "l": 230.3,
-          "c": 235.6
-        },
-        {
-          "d": "27 Nov",
-          "o": 235.0,
-          "h": 237.96,
-          "l": 230.0,
-          "c": 231.0
-        },
-        {
-          "d": "30 Nov",
-          "o": 231.0,
-          "h": 241.7,
-          "l": 231.0,
-          "c": 239.93
-        },
-        {
-          "d": "01 Dec",
-          "o": 240.0,
-          "h": 250.7,
-          "l": 240.0,
-          "c": 249.42
-        },
-        {
-          "d": "02 Dec",
-          "o": 249.0,
-          "h": 251.46,
-          "l": 243.66,
-          "c": 247.45
-        }
-      ]
-    },
-    {
-      "symbol": "DABUR",
-      "tier": "BROADER",
-      "pattern": "bearish-harami",
-      "pattern_name": "Bearish Harami",
-      "direction": "bearish",
-      "close": 411.0,
-      "change_pct": -1.56,
-      "volume_ratio": 0.55,
-      "volume_confirmed": false,
-      "turnover_cr": 75.5,
-      "rsi14": 58.6,
-      "atr14": 10.89,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "26 Nov",
-          "o": 427.7,
-          "h": 427.7,
-          "l": 415.5,
-          "c": 418.5
-        },
-        {
-          "d": "27 Nov",
-          "o": 416.5,
-          "h": 417.35,
-          "l": 411.0,
-          "c": 412.75
-        },
-        {
-          "d": "30 Nov",
-          "o": 412.75,
-          "h": 415.05,
-          "l": 405.8,
-          "c": 405.8
-        },
-        {
-          "d": "01 Dec",
-          "o": 408.8,
-          "h": 419.05,
-          "l": 406.55,
-          "c": 417.5
-        },
-        {
-          "d": "02 Dec",
-          "o": 415.5,
-          "h": 415.7,
-          "l": 407.0,
-          "c": 411.0
-        }
-      ]
-    },
-    {
-      "symbol": "CROMPTON",
-      "tier": "BROADER",
-      "pattern": "bearish-harami",
-      "pattern_name": "Bearish Harami",
-      "direction": "bearish",
-      "close": 211.8,
-      "change_pct": -1.13,
-      "volume_ratio": 0.41,
-      "volume_confirmed": false,
-      "turnover_cr": 63.09,
-      "rsi14": 49.5,
-      "atr14": 6.77,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "26 Nov",
-          "o": 219.6,
-          "h": 219.7,
-          "l": 213.85,
-          "c": 215.6
-        },
-        {
-          "d": "27 Nov",
-          "o": 214.0,
-          "h": 214.4,
-          "l": 210.25,
-          "c": 211.0
-        },
-        {
-          "d": "30 Nov",
-          "o": 212.92,
-          "h": 213.24,
-          "l": 209.06,
-          "c": 209.06
-        },
-        {
-          "d": "01 Dec",
-          "o": 209.32,
-          "h": 216.75,
-          "l": 209.06,
-          "c": 214.21
-        },
-        {
-          "d": "02 Dec",
-          "o": 213.4,
-          "h": 213.4,
-          "l": 210.1,
-          "c": 211.8
-        }
-      ]
-    },
-    {
-      "symbol": "ANANTRAJ",
-      "tier": "BROADER",
-      "pattern": "bearish-harami",
-      "pattern_name": "Bearish Harami",
-      "direction": "bearish",
-      "close": 451.3,
-      "change_pct": -1.23,
-      "volume_ratio": 0.61,
-      "volume_confirmed": false,
-      "turnover_cr": 51.52,
-      "rsi14": 40.7,
-      "atr14": 15.3,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "26 Nov",
-          "o": 444.35,
-          "h": 454.5,
-          "l": 442.1,
-          "c": 446.35
-        },
-        {
-          "d": "27 Nov",
-          "o": 446.75,
-          "h": 455.55,
-          "l": 446.2,
-          "c": 447.25
-        },
-        {
-          "d": "30 Nov",
-          "o": 450.0,
-          "h": 455.25,
-          "l": 445.85,
-          "c": 447.15
-        },
-        {
-          "d": "01 Dec",
-          "o": 450.0,
-          "h": 458.8,
-          "l": 449.0,
-          "c": 456.9
-        },
-        {
-          "d": "02 Dec",
-          "o": 454.55,
-          "h": 459.8,
-          "l": 448.4,
-          "c": 451.3
-        }
-      ]
-    },
-    {
-      "symbol": "CYIENT",
-      "tier": "BROADER",
-      "pattern": "bearish-harami",
-      "pattern_name": "Bearish Harami",
-      "direction": "bearish",
-      "close": 1225.8,
-      "change_pct": -1.12,
-      "volume_ratio": 0.9,
-      "volume_confirmed": false,
-      "turnover_cr": 37.53,
-      "rsi14": 65.9,
-      "atr14": 43.4,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "26 Nov",
-          "o": 1153.6,
-          "h": 1183.0,
-          "l": 1145.0,
-          "c": 1149.1
-        },
-        {
-          "d": "27 Nov",
-          "o": 1150.0,
-          "h": 1165.5,
-          "l": 1135.2,
-          "c": 1156.9
-        },
-        {
-          "d": "30 Nov",
-          "o": 1170.0,
-          "h": 1214.5,
-          "l": 1163.0,
-          "c": 1208.8
-        },
-        {
-          "d": "01 Dec",
-          "o": 1220.0,
-          "h": 1244.0,
-          "l": 1196.2,
-          "c": 1239.7
-        },
-        {
-          "d": "02 Dec",
-          "o": 1239.7,
-          "h": 1254.9,
-          "l": 1220.0,
-          "c": 1225.8
-        }
-      ]
-    },
-    {
-      "symbol": "CARBORUNIV",
-      "tier": "BROADER",
-      "pattern": "bearish-harami",
-      "pattern_name": "Bearish Harami",
-      "direction": "bearish",
-      "close": 1044.4,
-      "change_pct": -1.8,
-      "volume_ratio": 0.4,
-      "volume_confirmed": false,
-      "turnover_cr": 19.09,
-      "rsi14": 49.3,
-      "atr14": 46.26,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "26 Nov",
-          "o": 987.0,
-          "h": 987.6,
-          "l": 964.9,
-          "c": 975.0
-        },
-        {
-          "d": "27 Nov",
-          "o": 975.0,
-          "h": 1024.4,
-          "l": 974.9,
-          "c": 1001.2
-        },
-        {
-          "d": "30 Nov",
-          "o": 1006.0,
-          "h": 1040.0,
-          "l": 996.5,
-          "c": 1031.6
-        },
-        {
-          "d": "01 Dec",
-          "o": 1036.8,
-          "h": 1140.0,
-          "l": 1024.8,
-          "c": 1063.5
-        },
-        {
-          "d": "02 Dec",
-          "o": 1058.0,
-          "h": 1075.1,
-          "l": 1041.0,
-          "c": 1044.4
-        }
-      ]
-    },
-    {
-      "symbol": "ITI",
-      "tier": "BROADER",
-      "pattern": "bearish-harami",
-      "pattern_name": "Bearish Harami",
-      "direction": "bearish",
-      "close": 262.3,
-      "change_pct": -0.38,
-      "volume_ratio": 0.1,
-      "volume_confirmed": false,
-      "turnover_cr": 19.08,
-      "rsi14": 56.0,
-      "atr14": 11.81,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "26 Nov",
-          "o": 253.76,
-          "h": 261.84,
-          "l": 253.76,
-          "c": 255.44
-        },
-        {
-          "d": "27 Nov",
-          "o": 254.35,
-          "h": 261.19,
-          "l": 253.4,
-          "c": 256.92
-        },
-        {
-          "d": "30 Nov",
-          "o": 256.92,
-          "h": 258.59,
-          "l": 253.15,
-          "c": 255.19
-        },
-        {
-          "d": "01 Dec",
-          "o": 257.3,
-          "h": 276.8,
-          "l": 255.25,
-          "c": 263.3
-        },
-        {
-          "d": "02 Dec",
-          "o": 260.5,
-          "h": 266.9,
-          "l": 257.3,
-          "c": 262.3
-        }
-      ]
-    },
-    {
-      "symbol": "SCHNEIDER",
-      "tier": "BROADER",
-      "pattern": "bearish-harami",
-      "pattern_name": "Bearish Harami",
-      "direction": "bearish",
-      "close": 1113.3,
-      "change_pct": -2.05,
-      "volume_ratio": 0.56,
-      "volume_confirmed": false,
-      "turnover_cr": 18.87,
-      "rsi14": 54.9,
-      "atr14": 45.2,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "26 Nov",
-          "o": 1018.3,
-          "h": 1048.0,
-          "l": 1018.3,
-          "c": 1028.4
-        },
-        {
-          "d": "27 Nov",
-          "o": 1026.0,
-          "h": 1042.0,
-          "l": 1026.0,
-          "c": 1032.0
-        },
-        {
-          "d": "30 Nov",
-          "o": 1040.0,
-          "h": 1092.0,
-          "l": 1038.0,
-          "c": 1088.4
-        },
-        {
-          "d": "01 Dec",
-          "o": 1088.4,
-          "h": 1143.5,
-          "l": 1073.4,
-          "c": 1136.6
-        },
-        {
-          "d": "02 Dec",
-          "o": 1135.0,
-          "h": 1143.8,
-          "l": 1099.5,
-          "c": 1113.3
-        }
-      ]
-    },
-    {
-      "symbol": "GRAVITA",
-      "tier": "BROADER",
-      "pattern": "bearish-harami",
-      "pattern_name": "Bearish Harami",
-      "direction": "bearish",
-      "close": 1494.7,
-      "change_pct": -0.95,
-      "volume_ratio": 0.82,
-      "volume_confirmed": false,
-      "turnover_cr": 17.93,
-      "rsi14": 53.5,
-      "atr14": 45.6,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "26 Nov",
-          "o": 1480.0,
-          "h": 1498.0,
-          "l": 1437.0,
-          "c": 1447.0
-        },
-        {
-          "d": "27 Nov",
-          "o": 1447.0,
-          "h": 1478.4,
-          "l": 1439.9,
-          "c": 1469.6
-        },
-        {
-          "d": "30 Nov",
-          "o": 1470.1,
-          "h": 1494.2,
-          "l": 1459.2,
-          "c": 1474.7
-        },
-        {
-          "d": "01 Dec",
-          "o": 1473.3,
-          "h": 1518.9,
-          "l": 1473.0,
-          "c": 1509.0
-        },
-        {
-          "d": "02 Dec",
-          "o": 1509.0,
-          "h": 1509.8,
-          "l": 1480.1,
-          "c": 1494.7
-        }
-      ]
-    },
-    {
-      "symbol": "TBOTEK",
-      "tier": "BROADER",
-      "pattern": "bearish-harami",
-      "pattern_name": "Bearish Harami",
-      "direction": "bearish",
-      "close": 1553.1,
-      "change_pct": -1.27,
-      "volume_ratio": 0.42,
-      "volume_confirmed": false,
-      "turnover_cr": 13.53,
-      "rsi14": 48.2,
-      "atr14": 55.51,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "26 Nov",
-          "o": 1554.4,
-          "h": 1555.6,
-          "l": 1472.0,
-          "c": 1483.0
-        },
-        {
-          "d": "27 Nov",
-          "o": 1479.9,
-          "h": 1499.3,
-          "l": 1461.5,
-          "c": 1475.8
-        },
-        {
-          "d": "30 Nov",
-          "o": 1475.8,
-          "h": 1544.8,
-          "l": 1464.5,
-          "c": 1532.6
-        },
-        {
-          "d": "01 Dec",
-          "o": 1518.0,
-          "h": 1590.0,
-          "l": 1511.5,
-          "c": 1573.1
-        },
-        {
-          "d": "02 Dec",
-          "o": 1573.0,
-          "h": 1573.0,
-          "l": 1541.1,
-          "c": 1553.1
+          "d": "03 Dec",
+          "o": 542.0,
+          "h": 548.15,
+          "l": 537.25,
+          "c": 542.5
         }
       ]
     }

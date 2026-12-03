@@ -1,13 +1,13 @@
 {
-  "session_date": "2026-12-02",
-  "generated_at": "2026-12-02T16:52:16.095790+05:30",
+  "session_date": "2026-12-03",
+  "generated_at": "2026-12-03T18:10:40.176704+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
   "symbols_scanned": 500,
   "symbols_requested": 500,
   "symbols_missing": [],
   "min_turnover_cr": 2.0,
-  "total_signals": 171,
+  "total_signals": 188,
   "pattern": "shooting-star",
   "pattern_name": "Shooting Star",
   "direction": "bearish",
@@ -15,55 +15,55 @@
   "truncated": false,
   "signals": [
     {
-      "symbol": "ZENTEC",
-      "tier": "BROADER",
+      "symbol": "BEL",
+      "tier": "NIFTY 50",
       "pattern": "shooting-star",
       "pattern_name": "Shooting Star",
       "direction": "bearish",
-      "close": 1935.3,
-      "change_pct": 1.36,
-      "volume_ratio": 2.29,
+      "close": 424.2,
+      "change_pct": 1.6,
+      "volume_ratio": 1.58,
       "volume_confirmed": true,
-      "turnover_cr": 49.61,
-      "rsi14": 75.3,
-      "atr14": 64.52,
+      "turnover_cr": 383.51,
+      "rsi14": 70.2,
+      "atr14": 8.85,
       "above_sma50": true,
       "strength": "confirmed",
       "bars": [
         {
-          "d": "26 Nov",
-          "o": 1713.0,
-          "h": 1782.9,
-          "l": 1703.9,
-          "c": 1768.1
-        },
-        {
           "d": "27 Nov",
-          "o": 1771.0,
-          "h": 1812.0,
-          "l": 1770.0,
-          "c": 1793.2
+          "o": 402.5,
+          "h": 414.5,
+          "l": 402.5,
+          "c": 411.45
         },
         {
           "d": "30 Nov",
-          "o": 1804.4,
-          "h": 1829.9,
-          "l": 1794.2,
-          "c": 1801.1
+          "o": 414.0,
+          "h": 423.65,
+          "l": 410.65,
+          "c": 410.65
         },
         {
           "d": "01 Dec",
-          "o": 1802.0,
-          "h": 1929.8,
-          "l": 1802.0,
-          "c": 1909.3
+          "o": 412.6,
+          "h": 422.0,
+          "l": 412.25,
+          "c": 419.55
         },
         {
           "d": "02 Dec",
-          "o": 1910.3,
-          "h": 2010.0,
-          "l": 1908.0,
-          "c": 1935.3
+          "o": 418.0,
+          "h": 419.75,
+          "l": 413.45,
+          "c": 417.5
+        },
+        {
+          "d": "03 Dec",
+          "o": 421.45,
+          "h": 428.8,
+          "l": 421.1,
+          "c": 424.2
         }
       ]
     }
