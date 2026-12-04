@@ -1,13 +1,11 @@
 {
   "session_date": "2026-12-03",
-  "generated_at": "2026-12-05T00:41:51.340015+05:30",
+  "generated_at": "2026-12-05T02:45:16.452697+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
-  "symbols_scanned": 499,
+  "symbols_scanned": 500,
   "symbols_requested": 500,
-  "symbols_missing": [
-    "BSE"
-  ],
+  "symbols_missing": [],
   "min_turnover_cr": 2.0,
   "total_signals": 187,
   "signals": [
