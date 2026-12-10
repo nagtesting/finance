@@ -1,1341 +1,228 @@
 {
-  "session_date": "2026-12-03",
-  "generated_at": "2026-12-05T02:45:16.452697+05:30",
+  "session_date": "2026-12-10",
+  "generated_at": "2026-12-10T09:15:58.254460+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
   "symbols_scanned": 500,
   "symbols_requested": 500,
   "symbols_missing": [],
   "min_turnover_cr": 2.0,
-  "total_signals": 187,
+  "total_signals": 332,
   "pattern": "bearish-engulfing",
   "pattern_name": "Bearish Engulfing",
   "direction": "bearish",
-  "count": 25,
+  "count": 4,
   "truncated": false,
   "signals": [
     {
-      "symbol": "SWIGGY",
+      "symbol": "COFORGE",
       "tier": "BROADER",
       "pattern": "bearish-engulfing",
       "pattern_name": "Bearish Engulfing",
       "direction": "bearish",
-      "close": 181.76,
-      "change_pct": -5.83,
-      "volume_ratio": 1.45,
-      "volume_confirmed": true,
-      "turnover_cr": 298.2,
-      "rsi14": 42.3,
-      "atr14": 8.8,
-      "above_sma50": false,
-      "strength": "confirmed",
+      "close": 2211.9,
+      "change_pct": -2.9,
+      "volume_ratio": 0.04,
+      "volume_confirmed": false,
+      "turnover_cr": 593.71,
+      "rsi14": 62.0,
+      "atr14": 77.43,
+      "above_sma50": true,
+      "strength": "unconfirmed",
       "bars": [
         {
-          "d": "27 Nov",
-          "o": 182.93,
-          "h": 185.25,
-          "l": 180.0,
-          "c": 180.0
+          "d": "04 Dec",
+          "o": 2076.0,
+          "h": 2123.7,
+          "l": 2069.9,
+          "c": 2122.0
         },
         {
-          "d": "30 Nov",
-          "o": 181.35,
-          "h": 185.3,
-          "l": 178.54,
-          "c": 178.54
+          "d": "07 Dec",
+          "o": 2135.0,
+          "h": 2252.0,
+          "l": 2133.0,
+          "c": 2252.0
         },
         {
-          "d": "01 Dec",
-          "o": 179.99,
-          "h": 194.5,
-          "l": 176.65,
-          "c": 192.37
+          "d": "08 Dec",
+          "o": 2249.8,
+          "h": 2279.7,
+          "l": 2209.0,
+          "c": 2268.5
         },
         {
-          "d": "02 Dec",
-          "o": 192.5,
-          "h": 196.0,
-          "l": 189.31,
-          "c": 193.02
+          "d": "09 Dec",
+          "o": 2269.4,
+          "h": 2280.0,
+          "l": 2240.1,
+          "c": 2278.0
         },
         {
-          "d": "03 Dec",
-          "o": 193.25,
-          "h": 195.38,
-          "l": 180.21,
-          "c": 181.76
+          "d": "10 Dec",
+          "o": 2282.0,
+          "h": 2282.0,
+          "l": 2206.0,
+          "c": 2211.9
         }
       ]
     },
     {
-      "symbol": "CUB",
+      "symbol": "LGEINDIA",
       "tier": "BROADER",
       "pattern": "bearish-engulfing",
       "pattern_name": "Bearish Engulfing",
       "direction": "bearish",
-      "close": 225.4,
-      "change_pct": -4.77,
-      "volume_ratio": 2.16,
-      "volume_confirmed": true,
-      "turnover_cr": 90.63,
-      "rsi14": 45.9,
-      "atr14": 10.1,
-      "above_sma50": false,
-      "strength": "confirmed",
+      "close": 1749.6,
+      "change_pct": -0.84,
+      "volume_ratio": 0.0,
+      "volume_confirmed": false,
+      "turnover_cr": 101.57,
+      "rsi14": 51.6,
+      "atr14": 43.84,
+      "above_sma50": true,
+      "strength": "unconfirmed",
       "bars": [
         {
-          "d": "27 Nov",
-          "o": 236.45,
-          "h": 241.0,
-          "l": 231.76,
-          "c": 233.1
+          "d": "04 Dec",
+          "o": 1761.5,
+          "h": 1769.0,
+          "l": 1743.2,
+          "c": 1755.8
         },
         {
-          "d": "30 Nov",
-          "o": 234.15,
-          "h": 238.5,
-          "l": 229.82,
-          "c": 230.0
+          "d": "07 Dec",
+          "o": 1755.2,
+          "h": 1755.2,
+          "l": 1720.2,
+          "c": 1733.2
         },
         {
-          "d": "01 Dec",
-          "o": 230.6,
-          "h": 235.19,
-          "l": 225.45,
-          "c": 230.0
+          "d": "08 Dec",
+          "o": 1751.7,
+          "h": 1774.6,
+          "l": 1738.3,
+          "c": 1742.0
         },
         {
-          "d": "02 Dec",
-          "o": 230.1,
-          "h": 237.18,
-          "l": 227.6,
-          "c": 236.7
+          "d": "09 Dec",
+          "o": 1750.7,
+          "h": 1766.0,
+          "l": 1724.1,
+          "c": 1764.4
         },
         {
-          "d": "03 Dec",
-          "o": 236.7,
-          "h": 238.71,
-          "l": 221.23,
-          "c": 225.4
+          "d": "10 Dec",
+          "o": 1765.0,
+          "h": 1765.0,
+          "l": 1747.1,
+          "c": 1749.6
         }
       ]
     },
     {
-      "symbol": "SBICARD",
+      "symbol": "KFINTECH",
       "tier": "BROADER",
       "pattern": "bearish-engulfing",
       "pattern_name": "Bearish Engulfing",
       "direction": "bearish",
-      "close": 562.0,
-      "change_pct": -2.81,
-      "volume_ratio": 1.43,
-      "volume_confirmed": true,
-      "turnover_cr": 52.21,
-      "rsi14": 45.3,
-      "atr14": 16.9,
-      "above_sma50": false,
-      "strength": "confirmed",
-      "bars": [
-        {
-          "d": "27 Nov",
-          "o": 585.0,
-          "h": 591.3,
-          "l": 565.05,
-          "c": 565.8
-        },
-        {
-          "d": "30 Nov",
-          "o": 569.8,
-          "h": 574.8,
-          "l": 566.5,
-          "c": 572.55
-        },
-        {
-          "d": "01 Dec",
-          "o": 572.6,
-          "h": 583.0,
-          "l": 572.6,
-          "c": 574.25
-        },
-        {
-          "d": "02 Dec",
-          "o": 573.0,
-          "h": 584.8,
-          "l": 563.55,
-          "c": 578.25
-        },
-        {
-          "d": "03 Dec",
-          "o": 581.2,
-          "h": 584.25,
-          "l": 555.7,
-          "c": 562.0
-        }
-      ]
-    },
-    {
-      "symbol": "MARUTI",
-      "tier": "NIFTY 50",
-      "pattern": "bearish-engulfing",
-      "pattern_name": "Bearish Engulfing",
-      "direction": "bearish",
-      "close": 13590.0,
-      "change_pct": -0.37,
-      "volume_ratio": 0.47,
+      "close": 974.05,
+      "change_pct": -0.2,
+      "volume_ratio": 0.0,
       "volume_confirmed": false,
-      "turnover_cr": 807.94,
-      "rsi14": 60.9,
-      "atr14": 340.79,
+      "turnover_cr": 67.27,
+      "rsi14": 58.2,
+      "atr14": 28.88,
       "above_sma50": true,
       "strength": "unconfirmed",
       "bars": [
         {
-          "d": "27 Nov",
-          "o": 14015.0,
-          "h": 14060.0,
-          "l": 13700.0,
-          "c": 13765.0
+          "d": "04 Dec",
+          "o": 953.0,
+          "h": 988.15,
+          "l": 944.25,
+          "c": 982.0
         },
         {
-          "d": "30 Nov",
-          "o": 13850.0,
-          "h": 13900.0,
-          "l": 13653.0,
-          "c": 13880.0
+          "d": "07 Dec",
+          "o": 985.0,
+          "h": 989.95,
+          "l": 958.2,
+          "c": 972.0
         },
         {
-          "d": "01 Dec",
-          "o": 13900.0,
-          "h": 14025.0,
-          "l": 13557.0,
-          "c": 13600.0
+          "d": "08 Dec",
+          "o": 965.95,
+          "h": 981.3,
+          "l": 963.0,
+          "c": 979.0
         },
         {
-          "d": "02 Dec",
-          "o": 13599.0,
-          "h": 13708.0,
-          "l": 13340.0,
-          "c": 13640.0
+          "d": "09 Dec",
+          "o": 975.0,
+          "h": 999.5,
+          "l": 969.45,
+          "c": 976.0
         },
         {
-          "d": "03 Dec",
-          "o": 13675.0,
-          "h": 13706.0,
-          "l": 13455.0,
-          "c": 13590.0
+          "d": "10 Dec",
+          "o": 978.0,
+          "h": 978.0,
+          "l": 972.0,
+          "c": 974.05
         }
       ]
     },
     {
-      "symbol": "INDHOTEL",
-      "tier": "NIFTY 100",
-      "pattern": "bearish-engulfing",
-      "pattern_name": "Bearish Engulfing",
-      "direction": "bearish",
-      "close": 901.9,
-      "change_pct": -2.07,
-      "volume_ratio": 0.88,
-      "volume_confirmed": false,
-      "turnover_cr": 401.03,
-      "rsi14": 61.0,
-      "atr14": 22.08,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "27 Nov",
-          "o": 888.0,
-          "h": 902.35,
-          "l": 877.9,
-          "c": 884.8
-        },
-        {
-          "d": "30 Nov",
-          "o": 886.75,
-          "h": 895.0,
-          "l": 881.2,
-          "c": 894.3
-        },
-        {
-          "d": "01 Dec",
-          "o": 898.0,
-          "h": 920.7,
-          "l": 897.85,
-          "c": 918.0
-        },
-        {
-          "d": "02 Dec",
-          "o": 915.45,
-          "h": 921.0,
-          "l": 905.65,
-          "c": 921.0
-        },
-        {
-          "d": "03 Dec",
-          "o": 921.0,
-          "h": 921.0,
-          "l": 893.05,
-          "c": 901.9
-        }
-      ]
-    },
-    {
-      "symbol": "TORNTPHARM",
-      "tier": "NIFTY 100",
-      "pattern": "bearish-engulfing",
-      "pattern_name": "Bearish Engulfing",
-      "direction": "bearish",
-      "close": 5067.0,
-      "change_pct": -0.16,
-      "volume_ratio": 0.41,
-      "volume_confirmed": false,
-      "turnover_cr": 168.19,
-      "rsi14": 66.3,
-      "atr14": 110.2,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "27 Nov",
-          "o": 5019.1,
-          "h": 5055.0,
-          "l": 5005.0,
-          "c": 5034.0
-        },
-        {
-          "d": "30 Nov",
-          "o": 5030.0,
-          "h": 5176.6,
-          "l": 4935.3,
-          "c": 5176.6
-        },
-        {
-          "d": "01 Dec",
-          "o": 5176.5,
-          "h": 5176.5,
-          "l": 4993.0,
-          "c": 5070.0
-        },
-        {
-          "d": "02 Dec",
-          "o": 5070.0,
-          "h": 5118.0,
-          "l": 5026.5,
-          "c": 5075.0
-        },
-        {
-          "d": "03 Dec",
-          "o": 5076.0,
-          "h": 5104.0,
-          "l": 5051.0,
-          "c": 5067.0
-        }
-      ]
-    },
-    {
-      "symbol": "BOSCHLTD",
-      "tier": "NIFTY 100",
-      "pattern": "bearish-engulfing",
-      "pattern_name": "Bearish Engulfing",
-      "direction": "bearish",
-      "close": 53415.0,
-      "change_pct": -0.73,
-      "volume_ratio": 0.66,
-      "volume_confirmed": false,
-      "turnover_cr": 155.64,
-      "rsi14": 69.0,
-      "atr14": 1297.98,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "27 Nov",
-          "o": 49000.0,
-          "h": 49320.0,
-          "l": 48610.0,
-          "c": 49170.0
-        },
-        {
-          "d": "30 Nov",
-          "o": 49955.0,
-          "h": 53600.0,
-          "l": 49650.0,
-          "c": 53100.0
-        },
-        {
-          "d": "01 Dec",
-          "o": 53535.0,
-          "h": 53985.0,
-          "l": 52505.0,
-          "c": 53800.0
-        },
-        {
-          "d": "02 Dec",
-          "o": 53805.0,
-          "h": 54390.0,
-          "l": 53050.0,
-          "c": 53810.0
-        },
-        {
-          "d": "03 Dec",
-          "o": 54200.0,
-          "h": 54200.0,
-          "l": 53240.0,
-          "c": 53415.0
-        }
-      ]
-    },
-    {
-      "symbol": "BHEL",
+      "symbol": "LATENTVIEW",
       "tier": "BROADER",
       "pattern": "bearish-engulfing",
       "pattern_name": "Bearish Engulfing",
       "direction": "bearish",
-      "close": 445.8,
-      "change_pct": -0.16,
-      "volume_ratio": 0.78,
+      "close": 206.08,
+      "change_pct": -1.55,
+      "volume_ratio": 0.02,
       "volume_confirmed": false,
-      "turnover_cr": 398.21,
-      "rsi14": 60.6,
-      "atr14": 13.17,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "27 Nov",
-          "o": 421.5,
-          "h": 425.4,
-          "l": 416.6,
-          "c": 421.95
-        },
-        {
-          "d": "30 Nov",
-          "o": 424.45,
-          "h": 434.5,
-          "l": 423.1,
-          "c": 434.5
-        },
-        {
-          "d": "01 Dec",
-          "o": 433.25,
-          "h": 448.0,
-          "l": 431.6,
-          "c": 446.35
-        },
-        {
-          "d": "02 Dec",
-          "o": 446.35,
-          "h": 449.2,
-          "l": 440.3,
-          "c": 446.5
-        },
-        {
-          "d": "03 Dec",
-          "o": 447.9,
-          "h": 452.4,
-          "l": 443.5,
-          "c": 445.8
-        }
-      ]
-    },
-    {
-      "symbol": "PVRINOX",
-      "tier": "BROADER",
-      "pattern": "bearish-engulfing",
-      "pattern_name": "Bearish Engulfing",
-      "direction": "bearish",
-      "close": 1665.6,
-      "change_pct": -0.26,
-      "volume_ratio": 1.13,
-      "volume_confirmed": false,
-      "turnover_cr": 130.45,
-      "rsi14": 60.2,
-      "atr14": 59.84,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "27 Nov",
-          "o": 1642.0,
-          "h": 1691.8,
-          "l": 1629.1,
-          "c": 1679.1
-        },
-        {
-          "d": "30 Nov",
-          "o": 1687.5,
-          "h": 1687.5,
-          "l": 1629.0,
-          "c": 1645.1
-        },
-        {
-          "d": "01 Dec",
-          "o": 1645.1,
-          "h": 1684.0,
-          "l": 1640.0,
-          "c": 1650.9
-        },
-        {
-          "d": "02 Dec",
-          "o": 1667.9,
-          "h": 1694.8,
-          "l": 1652.8,
-          "c": 1669.9
-        },
-        {
-          "d": "03 Dec",
-          "o": 1677.0,
-          "h": 1706.3,
-          "l": 1647.1,
-          "c": 1665.6
-        }
-      ]
-    },
-    {
-      "symbol": "SAILIFE",
-      "tier": "BROADER",
-      "pattern": "bearish-engulfing",
-      "pattern_name": "Bearish Engulfing",
-      "direction": "bearish",
-      "close": 1855.6,
-      "change_pct": -1.17,
-      "volume_ratio": 0.37,
-      "volume_confirmed": false,
-      "turnover_cr": 125.1,
-      "rsi14": 64.9,
-      "atr14": 63.94,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "27 Nov",
-          "o": 1821.7,
-          "h": 1837.9,
-          "l": 1791.1,
-          "c": 1806.1
-        },
-        {
-          "d": "30 Nov",
-          "o": 1815.1,
-          "h": 1855.9,
-          "l": 1810.3,
-          "c": 1827.6
-        },
-        {
-          "d": "01 Dec",
-          "o": 1845.0,
-          "h": 1874.4,
-          "l": 1827.0,
-          "c": 1851.2
-        },
-        {
-          "d": "02 Dec",
-          "o": 1860.4,
-          "h": 1883.9,
-          "l": 1844.1,
-          "c": 1877.5
-        },
-        {
-          "d": "03 Dec",
-          "o": 1896.3,
-          "h": 1896.9,
-          "l": 1845.0,
-          "c": 1855.6
-        }
-      ]
-    },
-    {
-      "symbol": "RBLBANK",
-      "tier": "BROADER",
-      "pattern": "bearish-engulfing",
-      "pattern_name": "Bearish Engulfing",
-      "direction": "bearish",
-      "close": 390.0,
-      "change_pct": -1.29,
-      "volume_ratio": 0.9,
-      "volume_confirmed": false,
-      "turnover_cr": 122.93,
-      "rsi14": 53.5,
-      "atr14": 10.89,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "27 Nov",
-          "o": 388.5,
-          "h": 402.95,
-          "l": 388.3,
-          "c": 390.0
-        },
-        {
-          "d": "30 Nov",
-          "o": 393.95,
-          "h": 395.9,
-          "l": 390.7,
-          "c": 394.1
-        },
-        {
-          "d": "01 Dec",
-          "o": 394.1,
-          "h": 395.25,
-          "l": 387.8,
-          "c": 394.0
-        },
-        {
-          "d": "02 Dec",
-          "o": 394.0,
-          "h": 395.8,
-          "l": 388.2,
-          "c": 395.1
-        },
-        {
-          "d": "03 Dec",
-          "o": 395.45,
-          "h": 397.4,
-          "l": 386.2,
-          "c": 390.0
-        }
-      ]
-    },
-    {
-      "symbol": "FINCABLES",
-      "tier": "BROADER",
-      "pattern": "bearish-engulfing",
-      "pattern_name": "Bearish Engulfing",
-      "direction": "bearish",
-      "close": 1208.4,
-      "change_pct": -1.11,
-      "volume_ratio": 0.68,
-      "volume_confirmed": false,
-      "turnover_cr": 77.88,
-      "rsi14": 48.9,
-      "atr14": 54.07,
+      "turnover_cr": 7.59,
+      "rsi14": 51.8,
+      "atr14": 8.15,
       "above_sma50": false,
       "strength": "unconfirmed",
       "bars": [
         {
-          "d": "27 Nov",
-          "o": 1151.2,
-          "h": 1203.7,
-          "l": 1151.2,
-          "c": 1183.5
+          "d": "04 Dec",
+          "o": 193.7,
+          "h": 195.95,
+          "l": 192.4,
+          "c": 193.34
         },
         {
-          "d": "30 Nov",
-          "o": 1190.1,
-          "h": 1220.0,
-          "l": 1190.1,
-          "c": 1207.1
+          "d": "07 Dec",
+          "o": 193.34,
+          "h": 203.0,
+          "l": 193.3,
+          "c": 199.96
         },
         {
-          "d": "01 Dec",
-          "o": 1205.8,
-          "h": 1227.0,
-          "l": 1200.1,
-          "c": 1216.4
+          "d": "08 Dec",
+          "o": 201.0,
+          "h": 211.0,
+          "l": 197.7,
+          "c": 206.07
         },
         {
-          "d": "02 Dec",
-          "o": 1218.0,
-          "h": 1229.0,
-          "l": 1196.1,
-          "c": 1222.0
+          "d": "09 Dec",
+          "o": 207.0,
+          "h": 213.85,
+          "l": 202.51,
+          "c": 209.33
         },
         {
-          "d": "03 Dec",
-          "o": 1224.9,
-          "h": 1268.6,
-          "l": 1193.4,
-          "c": 1208.4
-        }
-      ]
-    },
-    {
-      "symbol": "BEML",
-      "tier": "BROADER",
-      "pattern": "bearish-engulfing",
-      "pattern_name": "Bearish Engulfing",
-      "direction": "bearish",
-      "close": 2374.0,
-      "change_pct": -0.29,
-      "volume_ratio": 0.44,
-      "volume_confirmed": false,
-      "turnover_cr": 60.41,
-      "rsi14": 70.9,
-      "atr14": 93.65,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "27 Nov",
-          "o": 2042.0,
-          "h": 2383.3,
-          "l": 2040.0,
-          "c": 2346.1
-        },
-        {
-          "d": "30 Nov",
-          "o": 2323.0,
-          "h": 2444.0,
-          "l": 2276.7,
-          "c": 2370.8
-        },
-        {
-          "d": "01 Dec",
-          "o": 2343.5,
-          "h": 2409.0,
-          "l": 2330.8,
-          "c": 2388.4
-        },
-        {
-          "d": "02 Dec",
-          "o": 2376.5,
-          "h": 2417.7,
-          "l": 2358.9,
-          "c": 2380.9
-        },
-        {
-          "d": "03 Dec",
-          "o": 2390.1,
-          "h": 2420.6,
-          "l": 2347.5,
-          "c": 2374.0
-        }
-      ]
-    },
-    {
-      "symbol": "DEEPAKFERT",
-      "tier": "BROADER",
-      "pattern": "bearish-engulfing",
-      "pattern_name": "Bearish Engulfing",
-      "direction": "bearish",
-      "close": 1512.8,
-      "change_pct": -0.8,
-      "volume_ratio": 0.23,
-      "volume_confirmed": false,
-      "turnover_cr": 36.54,
-      "rsi14": 67.5,
-      "atr14": 55.16,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "27 Nov",
-          "o": 1449.0,
-          "h": 1468.0,
-          "l": 1440.1,
-          "c": 1446.9
-        },
-        {
-          "d": "30 Nov",
-          "o": 1452.9,
-          "h": 1517.3,
-          "l": 1439.1,
-          "c": 1485.9
-        },
-        {
-          "d": "01 Dec",
-          "o": 1494.6,
-          "h": 1531.0,
-          "l": 1486.9,
-          "c": 1519.3
-        },
-        {
-          "d": "02 Dec",
-          "o": 1520.0,
-          "h": 1542.0,
-          "l": 1501.2,
-          "c": 1525.0
-        },
-        {
-          "d": "03 Dec",
-          "o": 1525.1,
-          "h": 1537.1,
-          "l": 1504.1,
-          "c": 1512.8
-        }
-      ]
-    },
-    {
-      "symbol": "SIGNATURE",
-      "tier": "BROADER",
-      "pattern": "bearish-engulfing",
-      "pattern_name": "Bearish Engulfing",
-      "direction": "bearish",
-      "close": 858.8,
-      "change_pct": -0.98,
-      "volume_ratio": 0.29,
-      "volume_confirmed": false,
-      "turnover_cr": 34.35,
-      "rsi14": 68.1,
-      "atr14": 32.66,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "27 Nov",
-          "o": 850.3,
-          "h": 866.95,
-          "l": 835.65,
-          "c": 846.25
-        },
-        {
-          "d": "30 Nov",
-          "o": 845.9,
-          "h": 875.0,
-          "l": 819.25,
-          "c": 856.6
-        },
-        {
-          "d": "01 Dec",
-          "o": 852.0,
-          "h": 883.85,
-          "l": 852.0,
-          "c": 861.35
-        },
-        {
-          "d": "02 Dec",
-          "o": 862.7,
-          "h": 878.0,
-          "l": 855.55,
-          "c": 867.3
-        },
-        {
-          "d": "03 Dec",
-          "o": 868.0,
-          "h": 876.85,
-          "l": 850.15,
-          "c": 858.8
-        }
-      ]
-    },
-    {
-      "symbol": "AIAENG",
-      "tier": "BROADER",
-      "pattern": "bearish-engulfing",
-      "pattern_name": "Bearish Engulfing",
-      "direction": "bearish",
-      "close": 3249.6,
-      "change_pct": -1.51,
-      "volume_ratio": 0.36,
-      "volume_confirmed": false,
-      "turnover_cr": 31.22,
-      "rsi14": 38.2,
-      "atr14": 99.43,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "27 Nov",
-          "o": 3400.0,
-          "h": 3421.8,
-          "l": 3344.0,
-          "c": 3386.5
-        },
-        {
-          "d": "30 Nov",
-          "o": 3391.0,
-          "h": 3419.9,
-          "l": 3321.3,
-          "c": 3340.6
-        },
-        {
-          "d": "01 Dec",
-          "o": 3350.0,
-          "h": 3355.7,
-          "l": 3235.0,
-          "c": 3249.8
-        },
-        {
-          "d": "02 Dec",
-          "o": 3250.0,
-          "h": 3309.9,
-          "l": 3250.0,
-          "c": 3299.4
-        },
-        {
-          "d": "03 Dec",
-          "o": 3300.0,
-          "h": 3305.0,
-          "l": 3240.0,
-          "c": 3249.6
-        }
-      ]
-    },
-    {
-      "symbol": "THELEELA",
-      "tier": "BROADER",
-      "pattern": "bearish-engulfing",
-      "pattern_name": "Bearish Engulfing",
-      "direction": "bearish",
-      "close": 690.0,
-      "change_pct": -3.83,
-      "volume_ratio": 1.1,
-      "volume_confirmed": false,
-      "turnover_cr": 30.02,
-      "rsi14": 57.2,
-      "atr14": 25.63,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "27 Nov",
-          "o": 694.0,
-          "h": 695.6,
-          "l": 682.15,
-          "c": 690.0
-        },
-        {
-          "d": "30 Nov",
-          "o": 690.0,
-          "h": 716.45,
-          "l": 690.0,
-          "c": 709.85
-        },
-        {
-          "d": "01 Dec",
-          "o": 721.0,
-          "h": 722.9,
-          "l": 703.4,
-          "c": 712.9
-        },
-        {
-          "d": "02 Dec",
-          "o": 713.0,
-          "h": 744.2,
-          "l": 710.5,
-          "c": 717.45
-        },
-        {
-          "d": "03 Dec",
-          "o": 721.9,
-          "h": 721.9,
-          "l": 684.8,
-          "c": 690.0
-        }
-      ]
-    },
-    {
-      "symbol": "MINDACORP",
-      "tier": "BROADER",
-      "pattern": "bearish-engulfing",
-      "pattern_name": "Bearish Engulfing",
-      "direction": "bearish",
-      "close": 712.2,
-      "change_pct": -2.45,
-      "volume_ratio": 0.89,
-      "volume_confirmed": false,
-      "turnover_cr": 18.78,
-      "rsi14": 52.9,
-      "atr14": 25.38,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "27 Nov",
-          "o": 708.9,
-          "h": 719.65,
-          "l": 707.45,
-          "c": 711.55
-        },
-        {
-          "d": "30 Nov",
-          "o": 715.0,
-          "h": 728.5,
-          "l": 715.0,
-          "c": 722.05
-        },
-        {
-          "d": "01 Dec",
-          "o": 716.05,
-          "h": 727.5,
-          "l": 713.05,
-          "c": 721.65
-        },
-        {
-          "d": "02 Dec",
-          "o": 718.05,
-          "h": 733.0,
-          "l": 704.35,
-          "c": 730.1
-        },
-        {
-          "d": "03 Dec",
-          "o": 730.1,
-          "h": 737.0,
-          "l": 708.5,
-          "c": 712.2
-        }
-      ]
-    },
-    {
-      "symbol": "STARHEALTH",
-      "tier": "BROADER",
-      "pattern": "bearish-engulfing",
-      "pattern_name": "Bearish Engulfing",
-      "direction": "bearish",
-      "close": 572.05,
-      "change_pct": -0.78,
-      "volume_ratio": 0.47,
-      "volume_confirmed": false,
-      "turnover_cr": 18.5,
-      "rsi14": 56.0,
-      "atr14": 16.96,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "27 Nov",
-          "o": 564.75,
-          "h": 574.75,
-          "l": 562.5,
-          "c": 570.45
-        },
-        {
-          "d": "30 Nov",
-          "o": 571.9,
-          "h": 581.1,
-          "l": 570.1,
-          "c": 574.2
-        },
-        {
-          "d": "01 Dec",
-          "o": 574.45,
-          "h": 586.0,
-          "l": 570.4,
-          "c": 572.7
-        },
-        {
-          "d": "02 Dec",
-          "o": 574.4,
-          "h": 583.95,
-          "l": 568.4,
-          "c": 576.55
-        },
-        {
-          "d": "03 Dec",
-          "o": 577.0,
-          "h": 582.75,
-          "l": 564.0,
-          "c": 572.05
-        }
-      ]
-    },
-    {
-      "symbol": "JSWCEMENT",
-      "tier": "BROADER",
-      "pattern": "bearish-engulfing",
-      "pattern_name": "Bearish Engulfing",
-      "direction": "bearish",
-      "close": 127.77,
-      "change_pct": -3.02,
-      "volume_ratio": 0.48,
-      "volume_confirmed": false,
-      "turnover_cr": 15.38,
-      "rsi14": 56.6,
-      "atr14": 4.38,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "27 Nov",
-          "o": 125.0,
-          "h": 126.39,
-          "l": 122.76,
-          "c": 123.9
-        },
-        {
-          "d": "30 Nov",
-          "o": 123.9,
-          "h": 133.9,
-          "l": 123.7,
-          "c": 131.18
-        },
-        {
-          "d": "01 Dec",
-          "o": 131.0,
-          "h": 132.32,
-          "l": 127.7,
-          "c": 128.07
-        },
-        {
-          "d": "02 Dec",
-          "o": 128.2,
-          "h": 141.08,
-          "l": 127.41,
-          "c": 131.75
-        },
-        {
-          "d": "03 Dec",
-          "o": 131.95,
-          "h": 131.99,
-          "l": 127.13,
-          "c": 127.77
-        }
-      ]
-    },
-    {
-      "symbol": "AEGISVOPAK",
-      "tier": "BROADER",
-      "pattern": "bearish-engulfing",
-      "pattern_name": "Bearish Engulfing",
-      "direction": "bearish",
-      "close": 301.25,
-      "change_pct": -0.63,
-      "volume_ratio": 0.79,
-      "volume_confirmed": false,
-      "turnover_cr": 13.6,
-      "rsi14": 66.3,
-      "atr14": 11.32,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "27 Nov",
-          "o": 275.35,
-          "h": 285.74,
-          "l": 275.3,
-          "c": 284.47
-        },
-        {
-          "d": "30 Nov",
-          "o": 286.0,
-          "h": 292.99,
-          "l": 283.5,
-          "c": 286.64
-        },
-        {
-          "d": "01 Dec",
-          "o": 288.4,
-          "h": 303.0,
-          "l": 286.55,
-          "c": 301.15
-        },
-        {
-          "d": "02 Dec",
-          "o": 303.0,
-          "h": 308.5,
-          "l": 299.85,
-          "c": 303.15
-        },
-        {
-          "d": "03 Dec",
-          "o": 305.65,
-          "h": 306.9,
-          "l": 299.1,
-          "c": 301.25
-        }
-      ]
-    },
-    {
-      "symbol": "RHIM",
-      "tier": "BROADER",
-      "pattern": "bearish-engulfing",
-      "pattern_name": "Bearish Engulfing",
-      "direction": "bearish",
-      "close": 354.5,
-      "change_pct": -0.6,
-      "volume_ratio": 0.84,
-      "volume_confirmed": false,
-      "turnover_cr": 11.46,
-      "rsi14": 49.8,
-      "atr14": 11.12,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "27 Nov",
-          "o": 346.05,
-          "h": 348.0,
-          "l": 343.7,
-          "c": 344.85
-        },
-        {
-          "d": "30 Nov",
-          "o": 344.85,
-          "h": 354.3,
-          "l": 344.85,
-          "c": 348.4
-        },
-        {
-          "d": "01 Dec",
-          "o": 353.3,
-          "h": 362.5,
-          "l": 346.0,
-          "c": 357.35
-        },
-        {
-          "d": "02 Dec",
-          "o": 356.15,
-          "h": 360.15,
-          "l": 354.95,
-          "c": 356.65
-        },
-        {
-          "d": "03 Dec",
-          "o": 358.0,
-          "h": 362.8,
-          "l": 350.45,
-          "c": 354.5
-        }
-      ]
-    },
-    {
-      "symbol": "UCOBANK",
-      "tier": "BROADER",
-      "pattern": "bearish-engulfing",
-      "pattern_name": "Bearish Engulfing",
-      "direction": "bearish",
-      "close": 24.22,
-      "change_pct": -2.02,
-      "volume_ratio": 0.59,
-      "volume_confirmed": false,
-      "turnover_cr": 11.36,
-      "rsi14": 50.1,
-      "atr14": 0.67,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "27 Nov",
-          "o": 24.4,
-          "h": 24.85,
-          "l": 24.16,
-          "c": 24.26
-        },
-        {
-          "d": "30 Nov",
-          "o": 24.26,
-          "h": 24.78,
-          "l": 24.26,
-          "c": 24.53
-        },
-        {
-          "d": "01 Dec",
-          "o": 24.65,
-          "h": 24.94,
-          "l": 24.42,
-          "c": 24.74
-        },
-        {
-          "d": "02 Dec",
-          "o": 24.62,
-          "h": 24.92,
-          "l": 24.52,
-          "c": 24.72
-        },
-        {
-          "d": "03 Dec",
-          "o": 24.79,
-          "h": 24.8,
-          "l": 24.12,
-          "c": 24.22
-        }
-      ]
-    },
-    {
-      "symbol": "JUBLPHARMA",
-      "tier": "BROADER",
-      "pattern": "bearish-engulfing",
-      "pattern_name": "Bearish Engulfing",
-      "direction": "bearish",
-      "close": 946.4,
-      "change_pct": -0.74,
-      "volume_ratio": 0.52,
-      "volume_confirmed": false,
-      "turnover_cr": 8.17,
-      "rsi14": 49.4,
-      "atr14": 27.08,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "27 Nov",
-          "o": 934.0,
-          "h": 948.7,
-          "l": 933.0,
-          "c": 945.7
-        },
-        {
-          "d": "30 Nov",
-          "o": 945.7,
-          "h": 965.55,
-          "l": 934.2,
-          "c": 941.0
-        },
-        {
-          "d": "01 Dec",
-          "o": 943.1,
-          "h": 957.0,
-          "l": 943.1,
-          "c": 951.3
-        },
-        {
-          "d": "02 Dec",
-          "o": 947.15,
-          "h": 963.3,
-          "l": 943.65,
-          "c": 953.45
-        },
-        {
-          "d": "03 Dec",
-          "o": 954.0,
-          "h": 956.95,
-          "l": 936.4,
-          "c": 946.4
-        }
-      ]
-    },
-    {
-      "symbol": "ABLBL",
-      "tier": "BROADER",
-      "pattern": "bearish-engulfing",
-      "pattern_name": "Bearish Engulfing",
-      "direction": "bearish",
-      "close": 77.36,
-      "change_pct": -2.13,
-      "volume_ratio": 0.31,
-      "volume_confirmed": false,
-      "turnover_cr": 5.59,
-      "rsi14": 50.4,
-      "atr14": 2.43,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "27 Nov",
-          "o": 79.0,
-          "h": 79.7,
-          "l": 78.2,
-          "c": 78.8
-        },
-        {
-          "d": "30 Nov",
-          "o": 79.03,
-          "h": 80.38,
-          "l": 78.64,
-          "c": 79.48
-        },
-        {
-          "d": "01 Dec",
-          "o": 79.5,
-          "h": 81.3,
-          "l": 78.9,
-          "c": 79.19
-        },
-        {
-          "d": "02 Dec",
-          "o": 78.95,
-          "h": 79.58,
-          "l": 78.45,
-          "c": 79.04
-        },
-        {
-          "d": "03 Dec",
-          "o": 79.04,
-          "h": 79.39,
-          "l": 77.0,
-          "c": 77.36
+          "d": "10 Dec",
+          "o": 209.45,
+          "h": 209.45,
+          "l": 206.08,
+          "c": 206.08
         }
       ]
     }
