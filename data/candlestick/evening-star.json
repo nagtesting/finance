@@ -1,17 +1,73 @@
 {
-  "session_date": "2026-12-10",
-  "generated_at": "2026-12-10T09:15:58.254460+05:30",
+  "session_date": "2026-12-11",
+  "generated_at": "2026-12-11T11:43:48.843932+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
-  "symbols_scanned": 500,
+  "symbols_scanned": 499,
   "symbols_requested": 500,
-  "symbols_missing": [],
+  "symbols_missing": [
+    "ANGELONE"
+  ],
   "min_turnover_cr": 2.0,
-  "total_signals": 332,
+  "total_signals": 206,
   "pattern": "evening-star",
   "pattern_name": "Evening Star",
   "direction": "bearish",
-  "count": 0,
+  "count": 1,
   "truncated": false,
-  "signals": []
+  "signals": [
+    {
+      "symbol": "HFCL",
+      "tier": "BROADER",
+      "pattern": "evening-star",
+      "pattern_name": "Evening Star",
+      "direction": "bearish",
+      "close": 176.7,
+      "change_pct": -4.9,
+      "volume_ratio": 0.63,
+      "volume_confirmed": false,
+      "turnover_cr": 177.03,
+      "rsi14": 40.0,
+      "atr14": 9.8,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "07 Dec",
+          "o": 177.0,
+          "h": 178.08,
+          "l": 170.2,
+          "c": 174.17
+        },
+        {
+          "d": "08 Dec",
+          "o": 171.2,
+          "h": 175.0,
+          "l": 169.2,
+          "c": 172.71
+        },
+        {
+          "d": "09 Dec",
+          "o": 173.0,
+          "h": 181.34,
+          "l": 172.0,
+          "c": 181.34
+        },
+        {
+          "d": "10 Dec",
+          "o": 185.7,
+          "h": 190.4,
+          "l": 180.55,
+          "c": 185.8
+        },
+        {
+          "d": "11 Dec",
+          "o": 180.9,
+          "h": 181.9,
+          "l": 176.51,
+          "c": 176.7
+        }
+      ]
+    }
+  ]
 }
