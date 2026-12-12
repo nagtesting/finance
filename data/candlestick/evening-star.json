@@ -1,17 +1,19 @@
 {
   "session_date": "2026-12-10",
-  "generated_at": "2026-12-12T08:57:06.564306+05:30",
+  "generated_at": "2026-12-12T11:42:07.241629+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
-  "symbols_scanned": 500,
+  "symbols_scanned": 499,
   "symbols_requested": 500,
-  "symbols_missing": [],
+  "symbols_missing": [
+    "3MINDIA"
+  ],
   "min_turnover_cr": 2.0,
-  "total_signals": 201,
+  "total_signals": 200,
   "pattern": "evening-star",
   "pattern_name": "Evening Star",
   "direction": "bearish",
-  "count": 5,
+  "count": 4,
   "truncated": false,
   "signals": [
     {
@@ -170,59 +172,6 @@
           "h": 209.45,
           "l": 201.6,
           "c": 202.16
-        }
-      ]
-    },
-    {
-      "symbol": "3MINDIA",
-      "tier": "BROADER",
-      "pattern": "evening-star",
-      "pattern_name": "Evening Star",
-      "direction": "bearish",
-      "close": 27810.0,
-      "change_pct": -1.63,
-      "volume_ratio": 0.59,
-      "volume_confirmed": false,
-      "turnover_cr": 6.16,
-      "rsi14": 42.2,
-      "atr14": 581.3,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "04 Dec",
-          "o": 27945.0,
-          "h": 28030.0,
-          "l": 27550.0,
-          "c": 27745.0
-        },
-        {
-          "d": "07 Dec",
-          "o": 27745.0,
-          "h": 27835.0,
-          "l": 27615.0,
-          "c": 27750.0
-        },
-        {
-          "d": "08 Dec",
-          "o": 27750.0,
-          "h": 28305.0,
-          "l": 27750.0,
-          "c": 28175.0
-        },
-        {
-          "d": "09 Dec",
-          "o": 28300.0,
-          "h": 28755.0,
-          "l": 28150.0,
-          "c": 28270.0
-        },
-        {
-          "d": "10 Dec",
-          "o": 28160.0,
-          "h": 28235.0,
-          "l": 27785.0,
-          "c": 27810.0
         }
       ]
     },
