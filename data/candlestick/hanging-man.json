@@ -1,15 +1,13 @@
 {
-  "session_date": "2026-12-11",
-  "generated_at": "2026-12-11T11:43:48.843932+05:30",
+  "session_date": "2026-12-10",
+  "generated_at": "2026-12-12T08:57:06.564306+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
-  "symbols_scanned": 499,
+  "symbols_scanned": 500,
   "symbols_requested": 500,
-  "symbols_missing": [
-    "ANGELONE"
-  ],
+  "symbols_missing": [],
   "min_turnover_cr": 2.0,
-  "total_signals": 206,
+  "total_signals": 201,
   "pattern": "hanging-man",
   "pattern_name": "Hanging Man",
   "direction": "bearish",
@@ -17,55 +15,55 @@
   "truncated": false,
   "signals": [
     {
-      "symbol": "COROMANDEL",
-      "tier": "BROADER",
+      "symbol": "ETERNAL",
+      "tier": "NIFTY 50",
       "pattern": "hanging-man",
       "pattern_name": "Hanging Man",
       "direction": "bearish",
-      "close": 1992.0,
-      "change_pct": 0.32,
-      "volume_ratio": 0.4,
-      "volume_confirmed": false,
-      "turnover_cr": 29.81,
-      "rsi14": 59.2,
-      "atr14": 52.24,
+      "close": 406.65,
+      "change_pct": 1.07,
+      "volume_ratio": 1.47,
+      "volume_confirmed": true,
+      "turnover_cr": 672.32,
+      "rsi14": 73.4,
+      "atr14": 10.62,
       "above_sma50": true,
-      "strength": "unconfirmed",
+      "strength": "confirmed",
       "bars": [
         {
           "d": "04 Dec",
-          "o": 1958.0,
-          "h": 1972.0,
-          "l": 1935.6,
-          "c": 1952.0
+          "o": 375.0,
+          "h": 375.05,
+          "l": 370.35,
+          "c": 371.45
         },
         {
           "d": "07 Dec",
-          "o": 1961.0,
-          "h": 2003.0,
-          "l": 1952.0,
-          "c": 1985.2
+          "o": 371.45,
+          "h": 379.25,
+          "l": 371.45,
+          "c": 379.0
         },
         {
           "d": "08 Dec",
-          "o": 1980.6,
-          "h": 2018.8,
-          "l": 1974.6,
-          "c": 2000.0
+          "o": 378.0,
+          "h": 383.35,
+          "l": 375.65,
+          "c": 379.4
         },
         {
           "d": "09 Dec",
-          "o": 1999.8,
-          "h": 1999.8,
-          "l": 1955.7,
-          "c": 1985.6
+          "o": 382.0,
+          "h": 405.65,
+          "l": 381.5,
+          "c": 402.35
         },
         {
-          "d": "11 Dec",
-          "o": 2005.0,
-          "h": 2007.6,
-          "l": 1972.4,
-          "c": 1992.0
+          "d": "10 Dec",
+          "o": 410.0,
+          "h": 410.0,
+          "l": 402.0,
+          "c": 406.65
         }
       ]
     }

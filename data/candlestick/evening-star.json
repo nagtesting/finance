@@ -1,71 +1,281 @@
 {
-  "session_date": "2026-12-11",
-  "generated_at": "2026-12-11T11:43:48.843932+05:30",
+  "session_date": "2026-12-10",
+  "generated_at": "2026-12-12T08:57:06.564306+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
-  "symbols_scanned": 499,
+  "symbols_scanned": 500,
   "symbols_requested": 500,
-  "symbols_missing": [
-    "ANGELONE"
-  ],
+  "symbols_missing": [],
   "min_turnover_cr": 2.0,
-  "total_signals": 206,
+  "total_signals": 201,
   "pattern": "evening-star",
   "pattern_name": "Evening Star",
   "direction": "bearish",
-  "count": 1,
+  "count": 5,
   "truncated": false,
   "signals": [
     {
-      "symbol": "HFCL",
+      "symbol": "CPPLUS",
       "tier": "BROADER",
       "pattern": "evening-star",
       "pattern_name": "Evening Star",
       "direction": "bearish",
-      "close": 176.7,
-      "change_pct": -4.9,
-      "volume_ratio": 0.63,
+      "close": 4418.8,
+      "change_pct": -2.42,
+      "volume_ratio": 1.75,
+      "volume_confirmed": true,
+      "turnover_cr": 56.95,
+      "rsi14": 60.8,
+      "atr14": 171.61,
+      "above_sma50": true,
+      "strength": "confirmed",
+      "bars": [
+        {
+          "d": "04 Dec",
+          "o": 4329.0,
+          "h": 4341.0,
+          "l": 4159.9,
+          "c": 4194.0
+        },
+        {
+          "d": "07 Dec",
+          "o": 4192.0,
+          "h": 4267.8,
+          "l": 4123.0,
+          "c": 4225.6
+        },
+        {
+          "d": "08 Dec",
+          "o": 4235.0,
+          "h": 4550.0,
+          "l": 4225.6,
+          "c": 4524.6
+        },
+        {
+          "d": "09 Dec",
+          "o": 4535.8,
+          "h": 4581.6,
+          "l": 4460.0,
+          "c": 4528.5
+        },
+        {
+          "d": "10 Dec",
+          "o": 4525.2,
+          "h": 4681.8,
+          "l": 4391.7,
+          "c": 4418.8
+        }
+      ]
+    },
+    {
+      "symbol": "NETWEB",
+      "tier": "BROADER",
+      "pattern": "evening-star",
+      "pattern_name": "Evening Star",
+      "direction": "bearish",
+      "close": 4389.4,
+      "change_pct": -1.43,
+      "volume_ratio": 0.54,
       "volume_confirmed": false,
-      "turnover_cr": 177.03,
-      "rsi14": 40.0,
-      "atr14": 9.8,
+      "turnover_cr": 296.54,
+      "rsi14": 55.1,
+      "atr14": 164.28,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "04 Dec",
+          "o": 4450.0,
+          "h": 4515.0,
+          "l": 4365.1,
+          "c": 4404.5
+        },
+        {
+          "d": "07 Dec",
+          "o": 4370.0,
+          "h": 4394.0,
+          "l": 4273.9,
+          "c": 4355.2
+        },
+        {
+          "d": "08 Dec",
+          "o": 4330.0,
+          "h": 4465.0,
+          "l": 4304.4,
+          "c": 4429.7
+        },
+        {
+          "d": "09 Dec",
+          "o": 4450.0,
+          "h": 4530.0,
+          "l": 4433.0,
+          "c": 4453.0
+        },
+        {
+          "d": "10 Dec",
+          "o": 4470.4,
+          "h": 4567.9,
+          "l": 4369.6,
+          "c": 4389.4
+        }
+      ]
+    },
+    {
+      "symbol": "LATENTVIEW",
+      "tier": "BROADER",
+      "pattern": "evening-star",
+      "pattern_name": "Evening Star",
+      "direction": "bearish",
+      "close": 202.16,
+      "change_pct": -3.43,
+      "volume_ratio": 1.03,
+      "volume_confirmed": false,
+      "turnover_cr": 8.14,
+      "rsi14": 48.1,
+      "atr14": 8.47,
       "above_sma50": false,
       "strength": "unconfirmed",
       "bars": [
         {
+          "d": "04 Dec",
+          "o": 193.7,
+          "h": 195.95,
+          "l": 192.4,
+          "c": 193.34
+        },
+        {
           "d": "07 Dec",
-          "o": 177.0,
-          "h": 178.08,
-          "l": 170.2,
-          "c": 174.17
+          "o": 193.34,
+          "h": 203.0,
+          "l": 193.3,
+          "c": 199.96
         },
         {
           "d": "08 Dec",
-          "o": 171.2,
-          "h": 175.0,
-          "l": 169.2,
-          "c": 172.71
+          "o": 201.0,
+          "h": 211.0,
+          "l": 197.7,
+          "c": 206.07
         },
         {
           "d": "09 Dec",
-          "o": 173.0,
-          "h": 181.34,
-          "l": 172.0,
-          "c": 181.34
+          "o": 207.0,
+          "h": 213.85,
+          "l": 202.51,
+          "c": 209.33
         },
         {
           "d": "10 Dec",
-          "o": 185.7,
-          "h": 190.4,
-          "l": 180.55,
-          "c": 185.8
+          "o": 209.45,
+          "h": 209.45,
+          "l": 201.6,
+          "c": 202.16
+        }
+      ]
+    },
+    {
+      "symbol": "3MINDIA",
+      "tier": "BROADER",
+      "pattern": "evening-star",
+      "pattern_name": "Evening Star",
+      "direction": "bearish",
+      "close": 27810.0,
+      "change_pct": -1.63,
+      "volume_ratio": 0.59,
+      "volume_confirmed": false,
+      "turnover_cr": 6.16,
+      "rsi14": 42.2,
+      "atr14": 581.3,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "04 Dec",
+          "o": 27945.0,
+          "h": 28030.0,
+          "l": 27550.0,
+          "c": 27745.0
         },
         {
-          "d": "11 Dec",
-          "o": 180.9,
-          "h": 181.9,
-          "l": 176.51,
-          "c": 176.7
+          "d": "07 Dec",
+          "o": 27745.0,
+          "h": 27835.0,
+          "l": 27615.0,
+          "c": 27750.0
+        },
+        {
+          "d": "08 Dec",
+          "o": 27750.0,
+          "h": 28305.0,
+          "l": 27750.0,
+          "c": 28175.0
+        },
+        {
+          "d": "09 Dec",
+          "o": 28300.0,
+          "h": 28755.0,
+          "l": 28150.0,
+          "c": 28270.0
+        },
+        {
+          "d": "10 Dec",
+          "o": 28160.0,
+          "h": 28235.0,
+          "l": 27785.0,
+          "c": 27810.0
+        }
+      ]
+    },
+    {
+      "symbol": "CIEINDIA",
+      "tier": "BROADER",
+      "pattern": "evening-star",
+      "pattern_name": "Evening Star",
+      "direction": "bearish",
+      "close": 391.45,
+      "change_pct": -1.26,
+      "volume_ratio": 0.28,
+      "volume_confirmed": false,
+      "turnover_cr": 6.11,
+      "rsi14": 57.9,
+      "atr14": 10.6,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "04 Dec",
+          "o": 400.6,
+          "h": 400.65,
+          "l": 392.1,
+          "c": 394.65
+        },
+        {
+          "d": "07 Dec",
+          "o": 391.75,
+          "h": 393.8,
+          "l": 386.15,
+          "c": 388.55
+        },
+        {
+          "d": "08 Dec",
+          "o": 388.55,
+          "h": 397.7,
+          "l": 387.75,
+          "c": 394.9
+        },
+        {
+          "d": "09 Dec",
+          "o": 396.85,
+          "h": 400.0,
+          "l": 392.4,
+          "c": 396.45
+        },
+        {
+          "d": "10 Dec",
+          "o": 396.9,
+          "h": 398.8,
+          "l": 390.5,
+          "c": 391.45
         }
       ]
     }

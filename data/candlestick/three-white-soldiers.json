@@ -1,15 +1,13 @@
 {
-  "session_date": "2026-12-11",
-  "generated_at": "2026-12-11T11:43:48.843932+05:30",
+  "session_date": "2026-12-10",
+  "generated_at": "2026-12-12T08:57:06.564306+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
-  "symbols_scanned": 499,
+  "symbols_scanned": 500,
   "symbols_requested": 500,
-  "symbols_missing": [
-    "ANGELONE"
-  ],
+  "symbols_missing": [],
   "min_turnover_cr": 2.0,
-  "total_signals": 206,
+  "total_signals": 201,
   "pattern": "three-white-soldiers",
   "pattern_name": "Three White Soldiers",
   "direction": "bullish",

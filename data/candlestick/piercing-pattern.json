@@ -1,15 +1,13 @@
 {
-  "session_date": "2026-12-11",
-  "generated_at": "2026-12-11T11:43:48.843932+05:30",
+  "session_date": "2026-12-10",
+  "generated_at": "2026-12-12T08:57:06.564306+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
-  "symbols_scanned": 499,
+  "symbols_scanned": 500,
   "symbols_requested": 500,
-  "symbols_missing": [
-    "ANGELONE"
-  ],
+  "symbols_missing": [],
   "min_turnover_cr": 2.0,
-  "total_signals": 206,
+  "total_signals": 201,
   "pattern": "piercing-pattern",
   "pattern_name": "Piercing Pattern",
   "direction": "bullish",
@@ -17,55 +15,55 @@
   "truncated": false,
   "signals": [
     {
-      "symbol": "RAILTEL",
+      "symbol": "LINDEINDIA",
       "tier": "BROADER",
       "pattern": "piercing-pattern",
       "pattern_name": "Piercing Pattern",
       "direction": "bullish",
-      "close": 245.56,
-      "change_pct": 1.07,
-      "volume_ratio": 2.7,
+      "close": 6426.5,
+      "change_pct": 1.09,
+      "volume_ratio": 1.21,
       "volume_confirmed": true,
-      "turnover_cr": 13.25,
-      "rsi14": 51.2,
-      "atr14": 8.84,
+      "turnover_cr": 15.42,
+      "rsi14": 44.3,
+      "atr14": 199.86,
       "above_sma50": true,
       "strength": "confirmed",
       "bars": [
         {
+          "d": "04 Dec",
+          "o": 6650.0,
+          "h": 6690.0,
+          "l": 6521.5,
+          "c": 6588.5
+        },
+        {
           "d": "07 Dec",
-          "o": 241.0,
-          "h": 243.46,
-          "l": 240.01,
-          "c": 241.43
+          "o": 6599.0,
+          "h": 6626.5,
+          "l": 6555.5,
+          "c": 6573.5
         },
         {
           "d": "08 Dec",
-          "o": 242.0,
-          "h": 245.95,
-          "l": 239.05,
-          "c": 239.98
+          "o": 6563.0,
+          "h": 6610.0,
+          "l": 6392.0,
+          "c": 6404.5
         },
         {
           "d": "09 Dec",
-          "o": 239.0,
-          "h": 248.26,
-          "l": 239.0,
-          "c": 245.69
+          "o": 6436.0,
+          "h": 6452.0,
+          "l": 6345.5,
+          "c": 6357.0
         },
         {
           "d": "10 Dec",
-          "o": 246.95,
-          "h": 251.9,
-          "l": 242.21,
-          "c": 242.95
-        },
-        {
-          "d": "11 Dec",
-          "o": 240.31,
-          "h": 253.29,
-          "l": 238.55,
-          "c": 245.56
+          "o": 6343.0,
+          "h": 6606.0,
+          "l": 6340.0,
+          "c": 6426.5
         }
       ]
     }

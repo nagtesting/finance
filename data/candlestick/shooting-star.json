@@ -1,19 +1,230 @@
 {
-  "session_date": "2026-12-11",
-  "generated_at": "2026-12-11T11:43:48.843932+05:30",
+  "session_date": "2026-12-10",
+  "generated_at": "2026-12-12T08:57:06.564306+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
-  "symbols_scanned": 499,
+  "symbols_scanned": 500,
   "symbols_requested": 500,
-  "symbols_missing": [
-    "ANGELONE"
-  ],
+  "symbols_missing": [],
   "min_turnover_cr": 2.0,
-  "total_signals": 206,
+  "total_signals": 201,
   "pattern": "shooting-star",
   "pattern_name": "Shooting Star",
   "direction": "bearish",
-  "count": 0,
+  "count": 4,
   "truncated": false,
-  "signals": []
+  "signals": [
+    {
+      "symbol": "BDL",
+      "tier": "BROADER",
+      "pattern": "shooting-star",
+      "pattern_name": "Shooting Star",
+      "direction": "bearish",
+      "close": 1133.9,
+      "change_pct": 0.58,
+      "volume_ratio": 2.65,
+      "volume_confirmed": true,
+      "turnover_cr": 117.42,
+      "rsi14": 62.1,
+      "atr14": 35.39,
+      "above_sma50": true,
+      "strength": "confirmed",
+      "bars": [
+        {
+          "d": "04 Dec",
+          "o": 1133.0,
+          "h": 1144.0,
+          "l": 1119.5,
+          "c": 1130.7
+        },
+        {
+          "d": "07 Dec",
+          "o": 1128.0,
+          "h": 1139.5,
+          "l": 1118.6,
+          "c": 1130.0
+        },
+        {
+          "d": "08 Dec",
+          "o": 1130.0,
+          "h": 1152.0,
+          "l": 1118.0,
+          "c": 1126.5
+        },
+        {
+          "d": "09 Dec",
+          "o": 1126.2,
+          "h": 1162.7,
+          "l": 1122.9,
+          "c": 1127.4
+        },
+        {
+          "d": "10 Dec",
+          "o": 1128.0,
+          "h": 1184.0,
+          "l": 1127.5,
+          "c": 1133.9
+        }
+      ]
+    },
+    {
+      "symbol": "ZENTEC",
+      "tier": "BROADER",
+      "pattern": "shooting-star",
+      "pattern_name": "Shooting Star",
+      "direction": "bearish",
+      "close": 2040.2,
+      "change_pct": 1.17,
+      "volume_ratio": 2.27,
+      "volume_confirmed": true,
+      "turnover_cr": 55.1,
+      "rsi14": 73.3,
+      "atr14": 76.34,
+      "above_sma50": true,
+      "strength": "confirmed",
+      "bars": [
+        {
+          "d": "04 Dec",
+          "o": 1989.9,
+          "h": 2007.0,
+          "l": 1925.0,
+          "c": 1934.4
+        },
+        {
+          "d": "07 Dec",
+          "o": 1938.0,
+          "h": 1965.0,
+          "l": 1917.8,
+          "c": 1929.1
+        },
+        {
+          "d": "08 Dec",
+          "o": 1934.0,
+          "h": 1947.3,
+          "l": 1878.7,
+          "c": 1896.2
+        },
+        {
+          "d": "09 Dec",
+          "o": 1914.0,
+          "h": 2124.0,
+          "l": 1905.0,
+          "c": 2016.6
+        },
+        {
+          "d": "10 Dec",
+          "o": 2025.0,
+          "h": 2097.0,
+          "l": 2020.0,
+          "c": 2040.2
+        }
+      ]
+    },
+    {
+      "symbol": "NH",
+      "tier": "BROADER",
+      "pattern": "shooting-star",
+      "pattern_name": "Shooting Star",
+      "direction": "bearish",
+      "close": 2089.5,
+      "change_pct": 1.25,
+      "volume_ratio": 1.31,
+      "volume_confirmed": true,
+      "turnover_cr": 32.41,
+      "rsi14": 71.0,
+      "atr14": 50.14,
+      "above_sma50": true,
+      "strength": "confirmed",
+      "bars": [
+        {
+          "d": "04 Dec",
+          "o": 2056.5,
+          "h": 2070.0,
+          "l": 2012.2,
+          "c": 2033.1
+        },
+        {
+          "d": "07 Dec",
+          "o": 2039.2,
+          "h": 2045.7,
+          "l": 2015.4,
+          "c": 2029.8
+        },
+        {
+          "d": "08 Dec",
+          "o": 2036.8,
+          "h": 2069.0,
+          "l": 2029.5,
+          "c": 2057.2
+        },
+        {
+          "d": "09 Dec",
+          "o": 2066.0,
+          "h": 2080.0,
+          "l": 2044.7,
+          "c": 2063.7
+        },
+        {
+          "d": "10 Dec",
+          "o": 2068.0,
+          "h": 2119.0,
+          "l": 2065.1,
+          "c": 2089.5
+        }
+      ]
+    },
+    {
+      "symbol": "SCHAEFFLER",
+      "tier": "BROADER",
+      "pattern": "shooting-star",
+      "pattern_name": "Shooting Star",
+      "direction": "bearish",
+      "close": 3690.0,
+      "change_pct": 0.06,
+      "volume_ratio": 0.2,
+      "volume_confirmed": false,
+      "turnover_cr": 32.96,
+      "rsi14": 52.0,
+      "atr14": 100.52,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "04 Dec",
+          "o": 3710.0,
+          "h": 3718.0,
+          "l": 3622.5,
+          "c": 3659.3
+        },
+        {
+          "d": "07 Dec",
+          "o": 3655.5,
+          "h": 3696.5,
+          "l": 3617.8,
+          "c": 3683.2
+        },
+        {
+          "d": "08 Dec",
+          "o": 3683.5,
+          "h": 3728.6,
+          "l": 3666.3,
+          "c": 3687.2
+        },
+        {
+          "d": "09 Dec",
+          "o": 3670.6,
+          "h": 3712.5,
+          "l": 3666.7,
+          "c": 3687.8
+        },
+        {
+          "d": "10 Dec",
+          "o": 3700.6,
+          "h": 3713.7,
+          "l": 3683.7,
+          "c": 3690.0
+        }
+      ]
+    }
+  ]
 }
