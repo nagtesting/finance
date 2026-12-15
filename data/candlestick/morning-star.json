@@ -1,71 +1,17 @@
 {
   "session_date": "2026-12-15",
-  "generated_at": "2026-12-15T13:14:09.051907+05:30",
+  "generated_at": "2026-12-15T15:52:24.614000+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
   "symbols_scanned": 500,
   "symbols_requested": 500,
   "symbols_missing": [],
   "min_turnover_cr": 2.0,
-  "total_signals": 168,
+  "total_signals": 197,
   "pattern": "morning-star",
   "pattern_name": "Morning Star",
   "direction": "bullish",
-  "count": 1,
+  "count": 0,
   "truncated": false,
-  "signals": [
-    {
-      "symbol": "HEXT",
-      "tier": "BROADER",
-      "pattern": "morning-star",
-      "pattern_name": "Morning Star",
-      "direction": "bullish",
-      "close": 505.45,
-      "change_pct": 3.65,
-      "volume_ratio": 0.55,
-      "volume_confirmed": false,
-      "turnover_cr": 14.24,
-      "rsi14": 53.3,
-      "atr14": 17.59,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "08 Dec",
-          "o": 493.45,
-          "h": 498.9,
-          "l": 489.4,
-          "c": 492.05
-        },
-        {
-          "d": "09 Dec",
-          "o": 496.05,
-          "h": 518.9,
-          "l": 488.2,
-          "c": 511.15
-        },
-        {
-          "d": "10 Dec",
-          "o": 506.05,
-          "h": 516.35,
-          "l": 491.25,
-          "c": 492.95
-        },
-        {
-          "d": "11 Dec",
-          "o": 487.0,
-          "h": 491.2,
-          "l": 479.6,
-          "c": 487.65
-        },
-        {
-          "d": "15 Dec",
-          "o": 495.0,
-          "h": 508.6,
-          "l": 489.55,
-          "c": 505.45
-        }
-      ]
-    }
-  ]
+  "signals": []
 }
