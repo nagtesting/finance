@@ -1,230 +1,175 @@
 {
-  "session_date": "2026-12-10",
-  "generated_at": "2026-12-12T11:42:07.241629+05:30",
+  "session_date": "2026-12-15",
+  "generated_at": "2026-12-15T13:14:09.051907+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
-  "symbols_scanned": 499,
+  "symbols_scanned": 500,
   "symbols_requested": 500,
-  "symbols_missing": [
-    "3MINDIA"
-  ],
+  "symbols_missing": [],
   "min_turnover_cr": 2.0,
-  "total_signals": 200,
+  "total_signals": 168,
   "pattern": "evening-star",
   "pattern_name": "Evening Star",
   "direction": "bearish",
-  "count": 4,
+  "count": 3,
   "truncated": false,
   "signals": [
     {
-      "symbol": "CPPLUS",
-      "tier": "BROADER",
+      "symbol": "KOTAKBANK",
+      "tier": "NIFTY 50",
       "pattern": "evening-star",
       "pattern_name": "Evening Star",
       "direction": "bearish",
-      "close": 4418.8,
-      "change_pct": -2.42,
-      "volume_ratio": 1.75,
-      "volume_confirmed": true,
-      "turnover_cr": 56.95,
-      "rsi14": 60.8,
-      "atr14": 171.61,
-      "above_sma50": true,
-      "strength": "confirmed",
-      "bars": [
-        {
-          "d": "04 Dec",
-          "o": 4329.0,
-          "h": 4341.0,
-          "l": 4159.9,
-          "c": 4194.0
-        },
-        {
-          "d": "07 Dec",
-          "o": 4192.0,
-          "h": 4267.8,
-          "l": 4123.0,
-          "c": 4225.6
-        },
-        {
-          "d": "08 Dec",
-          "o": 4235.0,
-          "h": 4550.0,
-          "l": 4225.6,
-          "c": 4524.6
-        },
-        {
-          "d": "09 Dec",
-          "o": 4535.8,
-          "h": 4581.6,
-          "l": 4460.0,
-          "c": 4528.5
-        },
-        {
-          "d": "10 Dec",
-          "o": 4525.2,
-          "h": 4681.8,
-          "l": 4391.7,
-          "c": 4418.8
-        }
-      ]
-    },
-    {
-      "symbol": "NETWEB",
-      "tier": "BROADER",
-      "pattern": "evening-star",
-      "pattern_name": "Evening Star",
-      "direction": "bearish",
-      "close": 4389.4,
-      "change_pct": -1.43,
-      "volume_ratio": 0.54,
+      "close": 514.5,
+      "change_pct": -1.51,
+      "volume_ratio": 0.42,
       "volume_confirmed": false,
-      "turnover_cr": 296.54,
-      "rsi14": 55.1,
-      "atr14": 164.28,
+      "turnover_cr": 764.6,
+      "rsi14": 57.6,
+      "atr14": 11.65,
       "above_sma50": true,
       "strength": "unconfirmed",
       "bars": [
         {
-          "d": "04 Dec",
-          "o": 4450.0,
-          "h": 4515.0,
-          "l": 4365.1,
-          "c": 4404.5
-        },
-        {
-          "d": "07 Dec",
-          "o": 4370.0,
-          "h": 4394.0,
-          "l": 4273.9,
-          "c": 4355.2
-        },
-        {
-          "d": "08 Dec",
-          "o": 4330.0,
-          "h": 4465.0,
-          "l": 4304.4,
-          "c": 4429.7
-        },
-        {
           "d": "09 Dec",
-          "o": 4450.0,
-          "h": 4530.0,
-          "l": 4433.0,
-          "c": 4453.0
+          "o": 521.15,
+          "h": 522.0,
+          "l": 513.1,
+          "c": 518.7
         },
         {
           "d": "10 Dec",
-          "o": 4470.4,
-          "h": 4567.9,
-          "l": 4369.6,
-          "c": 4389.4
+          "o": 516.15,
+          "h": 518.5,
+          "l": 509.25,
+          "c": 510.0
+        },
+        {
+          "d": "11 Dec",
+          "o": 507.0,
+          "h": 520.95,
+          "l": 504.5,
+          "c": 520.5
+        },
+        {
+          "d": "14 Dec",
+          "o": 523.9,
+          "h": 525.6,
+          "l": 515.0,
+          "c": 522.4
+        },
+        {
+          "d": "15 Dec",
+          "o": 525.0,
+          "h": 525.0,
+          "l": 513.2,
+          "c": 514.5
         }
       ]
     },
     {
-      "symbol": "LATENTVIEW",
+      "symbol": "CYIENT",
       "tier": "BROADER",
       "pattern": "evening-star",
       "pattern_name": "Evening Star",
       "direction": "bearish",
-      "close": 202.16,
-      "change_pct": -3.43,
-      "volume_ratio": 1.03,
+      "close": 1425.2,
+      "change_pct": -3.55,
+      "volume_ratio": 0.35,
       "volume_confirmed": false,
-      "turnover_cr": 8.14,
-      "rsi14": 48.1,
-      "atr14": 8.47,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "04 Dec",
-          "o": 193.7,
-          "h": 195.95,
-          "l": 192.4,
-          "c": 193.34
-        },
-        {
-          "d": "07 Dec",
-          "o": 193.34,
-          "h": 203.0,
-          "l": 193.3,
-          "c": 199.96
-        },
-        {
-          "d": "08 Dec",
-          "o": 201.0,
-          "h": 211.0,
-          "l": 197.7,
-          "c": 206.07
-        },
-        {
-          "d": "09 Dec",
-          "o": 207.0,
-          "h": 213.85,
-          "l": 202.51,
-          "c": 209.33
-        },
-        {
-          "d": "10 Dec",
-          "o": 209.45,
-          "h": 209.45,
-          "l": 201.6,
-          "c": 202.16
-        }
-      ]
-    },
-    {
-      "symbol": "CIEINDIA",
-      "tier": "BROADER",
-      "pattern": "evening-star",
-      "pattern_name": "Evening Star",
-      "direction": "bearish",
-      "close": 391.45,
-      "change_pct": -1.26,
-      "volume_ratio": 0.28,
-      "volume_confirmed": false,
-      "turnover_cr": 6.11,
-      "rsi14": 57.9,
-      "atr14": 10.6,
+      "turnover_cr": 63.21,
+      "rsi14": 68.0,
+      "atr14": 52.25,
       "above_sma50": true,
       "strength": "unconfirmed",
       "bars": [
         {
-          "d": "04 Dec",
-          "o": 400.6,
-          "h": 400.65,
-          "l": 392.1,
-          "c": 394.65
-        },
-        {
-          "d": "07 Dec",
-          "o": 391.75,
-          "h": 393.8,
-          "l": 386.15,
-          "c": 388.55
-        },
-        {
-          "d": "08 Dec",
-          "o": 388.55,
-          "h": 397.7,
-          "l": 387.75,
-          "c": 394.9
-        },
-        {
           "d": "09 Dec",
-          "o": 396.85,
-          "h": 400.0,
-          "l": 392.4,
-          "c": 396.45
+          "o": 1419.3,
+          "h": 1477.0,
+          "l": 1413.7,
+          "c": 1462.1
         },
         {
           "d": "10 Dec",
-          "o": 396.9,
-          "h": 398.8,
-          "l": 390.5,
-          "c": 391.45
+          "o": 1454.7,
+          "h": 1454.9,
+          "l": 1404.0,
+          "c": 1409.7
+        },
+        {
+          "d": "11 Dec",
+          "o": 1404.9,
+          "h": 1445.9,
+          "l": 1397.0,
+          "c": 1438.4
+        },
+        {
+          "d": "14 Dec",
+          "o": 1447.8,
+          "h": 1483.5,
+          "l": 1424.3,
+          "c": 1477.6
+        },
+        {
+          "d": "15 Dec",
+          "o": 1475.1,
+          "h": 1475.1,
+          "l": 1418.1,
+          "c": 1425.2
+        }
+      ]
+    },
+    {
+      "symbol": "VIJAYA",
+      "tier": "BROADER",
+      "pattern": "evening-star",
+      "pattern_name": "Evening Star",
+      "direction": "bearish",
+      "close": 1584.2,
+      "change_pct": -2.95,
+      "volume_ratio": 0.27,
+      "volume_confirmed": false,
+      "turnover_cr": 17.49,
+      "rsi14": 53.8,
+      "atr14": 55.97,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "09 Dec",
+          "o": 1635.2,
+          "h": 1663.2,
+          "l": 1592.0,
+          "c": 1598.6
+        },
+        {
+          "d": "10 Dec",
+          "o": 1594.1,
+          "h": 1606.6,
+          "l": 1576.1,
+          "c": 1581.6
+        },
+        {
+          "d": "11 Dec",
+          "o": 1581.6,
+          "h": 1647.5,
+          "l": 1571.3,
+          "c": 1611.6
+        },
+        {
+          "d": "14 Dec",
+          "o": 1620.3,
+          "h": 1643.6,
+          "l": 1598.1,
+          "c": 1632.3
+        },
+        {
+          "d": "15 Dec",
+          "o": 1639.9,
+          "h": 1639.9,
+          "l": 1567.3,
+          "c": 1584.2
         }
       ]
     }

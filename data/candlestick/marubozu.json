@@ -1,210 +1,35 @@
 {
-  "session_date": "2026-12-10",
-  "generated_at": "2026-12-12T11:42:07.241629+05:30",
+  "session_date": "2026-12-15",
+  "generated_at": "2026-12-15T13:14:09.051907+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
-  "symbols_scanned": 499,
+  "symbols_scanned": 500,
   "symbols_requested": 500,
-  "symbols_missing": [
-    "3MINDIA"
-  ],
+  "symbols_missing": [],
   "min_turnover_cr": 2.0,
-  "total_signals": 200,
+  "total_signals": 168,
   "pattern": "marubozu",
   "pattern_name": "Marubozu",
   "direction": "neutral",
-  "count": 21,
+  "count": 15,
   "truncated": false,
   "signals": [
-    {
-      "symbol": "VMM",
-      "tier": "BROADER",
-      "pattern": "marubozu",
-      "pattern_name": "Marubozu",
-      "direction": "neutral",
-      "close": 84.2,
-      "change_pct": -3.11,
-      "volume_ratio": 1.53,
-      "volume_confirmed": true,
-      "turnover_cr": 58.07,
-      "rsi14": 32.6,
-      "atr14": 2.86,
-      "above_sma50": false,
-      "strength": "confirmed",
-      "bars": [
-        {
-          "d": "04 Dec",
-          "o": 90.98,
-          "h": 91.2,
-          "l": 87.66,
-          "c": 88.85
-        },
-        {
-          "d": "07 Dec",
-          "o": 88.85,
-          "h": 89.19,
-          "l": 87.81,
-          "c": 87.92
-        },
-        {
-          "d": "08 Dec",
-          "o": 88.25,
-          "h": 88.98,
-          "l": 87.5,
-          "c": 88.0
-        },
-        {
-          "d": "09 Dec",
-          "o": 87.79,
-          "h": 88.69,
-          "l": 86.5,
-          "c": 86.9
-        },
-        {
-          "d": "10 Dec",
-          "o": 86.9,
-          "h": 87.0,
-          "l": 84.01,
-          "c": 84.2
-        }
-      ]
-    },
-    {
-      "symbol": "SONATSOFTW",
-      "tier": "BROADER",
-      "pattern": "marubozu",
-      "pattern_name": "Marubozu",
-      "direction": "neutral",
-      "close": 230.7,
-      "change_pct": -3.99,
-      "volume_ratio": 1.23,
-      "volume_confirmed": true,
-      "turnover_cr": 16.05,
-      "rsi14": 47.1,
-      "atr14": 9.08,
-      "above_sma50": false,
-      "strength": "confirmed",
-      "bars": [
-        {
-          "d": "04 Dec",
-          "o": 222.89,
-          "h": 226.77,
-          "l": 220.8,
-          "c": 221.98
-        },
-        {
-          "d": "07 Dec",
-          "o": 222.9,
-          "h": 235.0,
-          "l": 222.9,
-          "c": 234.17
-        },
-        {
-          "d": "08 Dec",
-          "o": 231.92,
-          "h": 232.74,
-          "l": 228.0,
-          "c": 228.87
-        },
-        {
-          "d": "09 Dec",
-          "o": 229.0,
-          "h": 241.79,
-          "l": 228.19,
-          "c": 240.28
-        },
-        {
-          "d": "10 Dec",
-          "o": 239.46,
-          "h": 239.5,
-          "l": 230.03,
-          "c": 230.7
-        }
-      ]
-    },
-    {
-      "symbol": "CHOLAHLDNG",
-      "tier": "BROADER",
-      "pattern": "marubozu",
-      "pattern_name": "Marubozu",
-      "direction": "neutral",
-      "close": 1388.8,
-      "change_pct": -1.89,
-      "volume_ratio": 1.23,
-      "volume_confirmed": true,
-      "turnover_cr": 14.8,
-      "rsi14": 48.4,
-      "atr14": 45.42,
-      "above_sma50": true,
-      "strength": "confirmed",
-      "bars": [
-        {
-          "d": "04 Dec",
-          "o": 1385.8,
-          "h": 1390.0,
-          "l": 1361.4,
-          "c": 1382.4
-        },
-        {
-          "d": "07 Dec",
-          "o": 1382.4,
-          "h": 1406.6,
-          "l": 1370.9,
-          "c": 1401.6
-        },
-        {
-          "d": "08 Dec",
-          "o": 1401.6,
-          "h": 1425.0,
-          "l": 1398.0,
-          "c": 1421.5
-        },
-        {
-          "d": "09 Dec",
-          "o": 1415.0,
-          "h": 1429.0,
-          "l": 1398.8,
-          "c": 1415.6
-        },
-        {
-          "d": "10 Dec",
-          "o": 1432.8,
-          "h": 1432.8,
-          "l": 1385.4,
-          "c": 1388.8
-        }
-      ]
-    },
     {
       "symbol": "POLYMED",
       "tier": "BROADER",
       "pattern": "marubozu",
       "pattern_name": "Marubozu",
       "direction": "neutral",
-      "close": 1545.4,
-      "change_pct": -2.83,
-      "volume_ratio": 1.54,
+      "close": 1679.0,
+      "change_pct": 8.4,
+      "volume_ratio": 1.43,
       "volume_confirmed": true,
-      "turnover_cr": 7.26,
-      "rsi14": 40.8,
-      "atr14": 46.53,
-      "above_sma50": false,
+      "turnover_cr": 8.18,
+      "rsi14": 60.2,
+      "atr14": 53.45,
+      "above_sma50": true,
       "strength": "confirmed",
       "bars": [
-        {
-          "d": "04 Dec",
-          "o": 1569.9,
-          "h": 1581.6,
-          "l": 1542.6,
-          "c": 1571.4
-        },
-        {
-          "d": "07 Dec",
-          "o": 1568.7,
-          "h": 1652.0,
-          "l": 1568.6,
-          "c": 1640.2
-        },
         {
           "d": "08 Dec",
           "o": 1632.0,
@@ -225,907 +50,762 @@
           "h": 1591.8,
           "l": 1542.5,
           "c": 1545.4
+        },
+        {
+          "d": "11 Dec",
+          "o": 1540.1,
+          "h": 1586.0,
+          "l": 1525.1,
+          "c": 1548.9
+        },
+        {
+          "d": "15 Dec",
+          "o": 1603.0,
+          "h": 1679.0,
+          "l": 1601.0,
+          "c": 1679.0
         }
       ]
     },
     {
-      "symbol": "HCLTECH",
+      "symbol": "ADANIENT",
       "tier": "NIFTY 50",
       "pattern": "marubozu",
       "pattern_name": "Marubozu",
       "direction": "neutral",
-      "close": 1556.5,
-      "change_pct": -3.0,
-      "volume_ratio": 0.99,
+      "close": 2462.4,
+      "change_pct": -0.53,
+      "volume_ratio": 0.42,
       "volume_confirmed": false,
-      "turnover_cr": 474.92,
-      "rsi14": 65.1,
-      "atr14": 48.6,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "04 Dec",
-          "o": 1392.3,
-          "h": 1441.0,
-          "l": 1392.3,
-          "c": 1438.8
-        },
-        {
-          "d": "07 Dec",
-          "o": 1448.0,
-          "h": 1516.4,
-          "l": 1448.0,
-          "c": 1512.0
-        },
-        {
-          "d": "08 Dec",
-          "o": 1516.0,
-          "h": 1558.8,
-          "l": 1485.2,
-          "c": 1555.0
-        },
-        {
-          "d": "09 Dec",
-          "o": 1550.0,
-          "h": 1604.8,
-          "l": 1540.2,
-          "c": 1604.6
-        },
-        {
-          "d": "10 Dec",
-          "o": 1597.0,
-          "h": 1597.6,
-          "l": 1556.5,
-          "c": 1556.5
-        }
-      ]
-    },
-    {
-      "symbol": "MUTHOOTFIN",
-      "tier": "NIFTY 100",
-      "pattern": "marubozu",
-      "pattern_name": "Marubozu",
-      "direction": "neutral",
-      "close": 2567.3,
-      "change_pct": -2.0,
-      "volume_ratio": 0.73,
-      "volume_confirmed": false,
-      "turnover_cr": 301.28,
-      "rsi14": 47.0,
-      "atr14": 83.91,
+      "turnover_cr": 369.13,
+      "rsi14": 28.5,
+      "atr14": 66.37,
       "above_sma50": false,
       "strength": "unconfirmed",
       "bars": [
         {
-          "d": "04 Dec",
-          "o": 2535.0,
-          "h": 2535.1,
-          "l": 2472.3,
-          "c": 2485.2
-        },
-        {
-          "d": "07 Dec",
-          "o": 2523.9,
-          "h": 2592.4,
-          "l": 2506.9,
-          "c": 2548.4
-        },
-        {
           "d": "08 Dec",
-          "o": 2554.9,
-          "h": 2636.2,
-          "l": 2548.9,
-          "c": 2620.0
+          "o": 2614.9,
+          "h": 2630.4,
+          "l": 2547.1,
+          "c": 2566.8
         },
         {
           "d": "09 Dec",
-          "o": 2620.1,
-          "h": 2649.0,
-          "l": 2586.6,
-          "c": 2619.6
+          "o": 2555.0,
+          "h": 2577.5,
+          "l": 2506.6,
+          "c": 2514.0
         },
         {
           "d": "10 Dec",
-          "o": 2602.0,
-          "h": 2609.0,
-          "l": 2561.7,
-          "c": 2567.3
+          "o": 2526.0,
+          "h": 2561.0,
+          "l": 2501.0,
+          "c": 2512.7
+        },
+        {
+          "d": "11 Dec",
+          "o": 2502.0,
+          "h": 2506.0,
+          "l": 2455.1,
+          "c": 2475.4
+        },
+        {
+          "d": "15 Dec",
+          "o": 2490.0,
+          "h": 2490.3,
+          "l": 2458.7,
+          "c": 2462.4
         }
       ]
     },
     {
-      "symbol": "VEDL",
-      "tier": "NIFTY 100",
+      "symbol": "ADANIPORTS",
+      "tier": "NIFTY 50",
       "pattern": "marubozu",
       "pattern_name": "Marubozu",
       "direction": "neutral",
-      "close": 237.27,
-      "change_pct": -2.36,
-      "volume_ratio": 0.67,
-      "volume_confirmed": false,
-      "turnover_cr": 225.01,
-      "rsi14": 42.7,
-      "atr14": 6.59,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "04 Dec",
-          "o": 240.0,
-          "h": 240.0,
-          "l": 236.25,
-          "c": 237.9
-        },
-        {
-          "d": "07 Dec",
-          "o": 239.4,
-          "h": 246.18,
-          "l": 237.81,
-          "c": 246.0
-        },
-        {
-          "d": "08 Dec",
-          "o": 245.1,
-          "h": 248.0,
-          "l": 242.35,
-          "c": 242.35
-        },
-        {
-          "d": "09 Dec",
-          "o": 243.35,
-          "h": 246.15,
-          "l": 241.72,
-          "c": 243.0
-        },
-        {
-          "d": "10 Dec",
-          "o": 243.0,
-          "h": 243.5,
-          "l": 237.27,
-          "c": 237.27
-        }
-      ]
-    },
-    {
-      "symbol": "HINDZINC",
-      "tier": "NIFTY 100",
-      "pattern": "marubozu",
-      "pattern_name": "Marubozu",
-      "direction": "neutral",
-      "close": 541.0,
-      "change_pct": -2.7,
-      "volume_ratio": 0.7,
-      "volume_confirmed": false,
-      "turnover_cr": 170.49,
-      "rsi14": 49.1,
-      "atr14": 14.95,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "04 Dec",
-          "o": 543.7,
-          "h": 544.45,
-          "l": 535.35,
-          "c": 538.1
-        },
-        {
-          "d": "07 Dec",
-          "o": 545.0,
-          "h": 553.2,
-          "l": 543.95,
-          "c": 552.8
-        },
-        {
-          "d": "08 Dec",
-          "o": 554.0,
-          "h": 558.2,
-          "l": 548.3,
-          "c": 548.3
-        },
-        {
-          "d": "09 Dec",
-          "o": 546.0,
-          "h": 556.0,
-          "l": 546.0,
-          "c": 556.0
-        },
-        {
-          "d": "10 Dec",
-          "o": 550.0,
-          "h": 550.0,
-          "l": 540.7,
-          "c": 541.0
-        }
-      ]
-    },
-    {
-      "symbol": "LICHSGFIN",
-      "tier": "BROADER",
-      "pattern": "marubozu",
-      "pattern_name": "Marubozu",
-      "direction": "neutral",
-      "close": 575.5,
-      "change_pct": -2.51,
-      "volume_ratio": 0.61,
-      "volume_confirmed": false,
-      "turnover_cr": 194.75,
-      "rsi14": 47.1,
-      "atr14": 19.04,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "04 Dec",
-          "o": 596.0,
-          "h": 618.65,
-          "l": 591.5,
-          "c": 604.0
-        },
-        {
-          "d": "07 Dec",
-          "o": 602.55,
-          "h": 613.3,
-          "l": 595.8,
-          "c": 612.55
-        },
-        {
-          "d": "08 Dec",
-          "o": 614.1,
-          "h": 617.05,
-          "l": 601.65,
-          "c": 603.75
-        },
-        {
-          "d": "09 Dec",
-          "o": 608.0,
-          "h": 608.05,
-          "l": 587.4,
-          "c": 590.3
-        },
-        {
-          "d": "10 Dec",
-          "o": 590.3,
-          "h": 590.3,
-          "l": 574.4,
-          "c": 575.5
-        }
-      ]
-    },
-    {
-      "symbol": "AMBER",
-      "tier": "BROADER",
-      "pattern": "marubozu",
-      "pattern_name": "Marubozu",
-      "direction": "neutral",
-      "close": 6780.0,
-      "change_pct": -2.73,
-      "volume_ratio": 0.34,
-      "volume_confirmed": false,
-      "turnover_cr": 185.67,
-      "rsi14": 52.5,
-      "atr14": 237.35,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "04 Dec",
-          "o": 6780.0,
-          "h": 6799.0,
-          "l": 6676.5,
-          "c": 6750.0
-        },
-        {
-          "d": "07 Dec",
-          "o": 6752.0,
-          "h": 6890.0,
-          "l": 6690.0,
-          "c": 6834.0
-        },
-        {
-          "d": "08 Dec",
-          "o": 6852.5,
-          "h": 7167.0,
-          "l": 6815.0,
-          "c": 7100.0
-        },
-        {
-          "d": "09 Dec",
-          "o": 7195.0,
-          "h": 7195.0,
-          "l": 6875.0,
-          "c": 6970.0
-        },
-        {
-          "d": "10 Dec",
-          "o": 6970.0,
-          "h": 6970.0,
-          "l": 6780.0,
-          "c": 6780.0
-        }
-      ]
-    },
-    {
-      "symbol": "CUB",
-      "tier": "BROADER",
-      "pattern": "marubozu",
-      "pattern_name": "Marubozu",
-      "direction": "neutral",
-      "close": 210.1,
-      "change_pct": -2.96,
-      "volume_ratio": 0.62,
-      "volume_confirmed": false,
-      "turnover_cr": 93.53,
-      "rsi14": 38.7,
-      "atr14": 9.74,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "04 Dec",
-          "o": 224.8,
-          "h": 224.8,
-          "l": 210.64,
-          "c": 212.5
-        },
-        {
-          "d": "07 Dec",
-          "o": 214.0,
-          "h": 221.6,
-          "l": 213.43,
-          "c": 219.0
-        },
-        {
-          "d": "08 Dec",
-          "o": 219.0,
-          "h": 221.99,
-          "l": 214.09,
-          "c": 214.85
-        },
-        {
-          "d": "09 Dec",
-          "o": 216.6,
-          "h": 221.03,
-          "l": 213.76,
-          "c": 216.5
-        },
-        {
-          "d": "10 Dec",
-          "o": 216.5,
-          "h": 216.51,
-          "l": 209.6,
-          "c": 210.1
-        }
-      ]
-    },
-    {
-      "symbol": "ASTERDM",
-      "tier": "BROADER",
-      "pattern": "marubozu",
-      "pattern_name": "Marubozu",
-      "direction": "neutral",
-      "close": 775.1,
-      "change_pct": -2.07,
-      "volume_ratio": 0.92,
-      "volume_confirmed": false,
-      "turnover_cr": 78.55,
-      "rsi14": 57.7,
-      "atr14": 24.67,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "04 Dec",
-          "o": 776.95,
-          "h": 777.9,
-          "l": 757.8,
-          "c": 771.95
-        },
-        {
-          "d": "07 Dec",
-          "o": 774.3,
-          "h": 775.0,
-          "l": 754.1,
-          "c": 767.0
-        },
-        {
-          "d": "08 Dec",
-          "o": 765.0,
-          "h": 788.0,
-          "l": 764.0,
-          "c": 773.75
-        },
-        {
-          "d": "09 Dec",
-          "o": 777.0,
-          "h": 797.85,
-          "l": 772.95,
-          "c": 791.45
-        },
-        {
-          "d": "10 Dec",
-          "o": 792.1,
-          "h": 793.0,
-          "l": 773.6,
-          "c": 775.1
-        }
-      ]
-    },
-    {
-      "symbol": "PATANJALI",
-      "tier": "BROADER",
-      "pattern": "marubozu",
-      "pattern_name": "Marubozu",
-      "direction": "neutral",
-      "close": 394.55,
-      "change_pct": -0.64,
-      "volume_ratio": 0.75,
-      "volume_confirmed": false,
-      "turnover_cr": 76.85,
-      "rsi14": 48.9,
-      "atr14": 10.75,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "04 Dec",
-          "o": 399.0,
-          "h": 411.85,
-          "l": 392.5,
-          "c": 393.0
-        },
-        {
-          "d": "07 Dec",
-          "o": 394.0,
-          "h": 401.0,
-          "l": 388.25,
-          "c": 400.8
-        },
-        {
-          "d": "08 Dec",
-          "o": 399.8,
-          "h": 402.65,
-          "l": 398.5,
-          "c": 399.15
-        },
-        {
-          "d": "09 Dec",
-          "o": 399.15,
-          "h": 401.4,
-          "l": 396.75,
-          "c": 397.1
-        },
-        {
-          "d": "10 Dec",
-          "o": 399.45,
-          "h": 400.25,
-          "l": 393.55,
-          "c": 394.55
-        }
-      ]
-    },
-    {
-      "symbol": "MRPL",
-      "tier": "BROADER",
-      "pattern": "marubozu",
-      "pattern_name": "Marubozu",
-      "direction": "neutral",
-      "close": 160.01,
-      "change_pct": -1.1,
-      "volume_ratio": 0.54,
-      "volume_confirmed": false,
-      "turnover_cr": 48.45,
-      "rsi14": 37.0,
-      "atr14": 4.86,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "04 Dec",
-          "o": 163.4,
-          "h": 163.82,
-          "l": 161.05,
-          "c": 161.41
-        },
-        {
-          "d": "07 Dec",
-          "o": 161.15,
-          "h": 165.0,
-          "l": 160.6,
-          "c": 163.86
-        },
-        {
-          "d": "08 Dec",
-          "o": 164.3,
-          "h": 165.97,
-          "l": 162.1,
-          "c": 162.37
-        },
-        {
-          "d": "09 Dec",
-          "o": 162.89,
-          "h": 163.13,
-          "l": 161.5,
-          "c": 161.79
-        },
-        {
-          "d": "10 Dec",
-          "o": 161.85,
-          "h": 162.0,
-          "l": 159.74,
-          "c": 160.01
-        }
-      ]
-    },
-    {
-      "symbol": "COLPAL",
-      "tier": "BROADER",
-      "pattern": "marubozu",
-      "pattern_name": "Marubozu",
-      "direction": "neutral",
-      "close": 1712.7,
-      "change_pct": -1.0,
-      "volume_ratio": 0.48,
-      "volume_confirmed": false,
-      "turnover_cr": 43.94,
-      "rsi14": 45.5,
-      "atr14": 41.21,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "04 Dec",
-          "o": 1749.0,
-          "h": 1769.0,
-          "l": 1730.9,
-          "c": 1743.8
-        },
-        {
-          "d": "07 Dec",
-          "o": 1743.0,
-          "h": 1753.4,
-          "l": 1727.1,
-          "c": 1730.0
-        },
-        {
-          "d": "08 Dec",
-          "o": 1734.1,
-          "h": 1759.7,
-          "l": 1725.0,
-          "c": 1730.0
-        },
-        {
-          "d": "09 Dec",
-          "o": 1730.0,
-          "h": 1735.0,
-          "l": 1706.2,
-          "c": 1730.0
-        },
-        {
-          "d": "10 Dec",
-          "o": 1734.7,
-          "h": 1737.4,
-          "l": 1711.0,
-          "c": 1712.7
-        }
-      ]
-    },
-    {
-      "symbol": "INTELLECT",
-      "tier": "BROADER",
-      "pattern": "marubozu",
-      "pattern_name": "Marubozu",
-      "direction": "neutral",
-      "close": 564.7,
-      "change_pct": -2.44,
-      "volume_ratio": 0.28,
-      "volume_confirmed": false,
-      "turnover_cr": 37.9,
-      "rsi14": 49.7,
-      "atr14": 29.19,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "04 Dec",
-          "o": 542.85,
-          "h": 551.8,
-          "l": 521.0,
-          "c": 530.45
-        },
-        {
-          "d": "07 Dec",
-          "o": 531.85,
-          "h": 602.7,
-          "l": 531.85,
-          "c": 589.7
-        },
-        {
-          "d": "08 Dec",
-          "o": 590.75,
-          "h": 600.85,
-          "l": 574.5,
-          "c": 579.4
-        },
-        {
-          "d": "09 Dec",
-          "o": 577.45,
-          "h": 592.4,
-          "l": 559.0,
-          "c": 578.8
-        },
-        {
-          "d": "10 Dec",
-          "o": 585.0,
-          "h": 585.95,
-          "l": 563.5,
-          "c": 564.7
-        }
-      ]
-    },
-    {
-      "symbol": "COROMANDEL",
-      "tier": "BROADER",
-      "pattern": "marubozu",
-      "pattern_name": "Marubozu",
-      "direction": "neutral",
-      "close": 2028.3,
-      "change_pct": 2.15,
-      "volume_ratio": 1.15,
-      "volume_confirmed": false,
-      "turnover_cr": 32.99,
-      "rsi14": 63.2,
-      "atr14": 54.12,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "04 Dec",
-          "o": 1958.0,
-          "h": 1972.0,
-          "l": 1935.6,
-          "c": 1952.0
-        },
-        {
-          "d": "07 Dec",
-          "o": 1961.0,
-          "h": 2003.0,
-          "l": 1952.0,
-          "c": 1985.2
-        },
-        {
-          "d": "08 Dec",
-          "o": 1980.6,
-          "h": 2018.8,
-          "l": 1974.6,
-          "c": 2000.0
-        },
-        {
-          "d": "09 Dec",
-          "o": 1999.8,
-          "h": 1999.8,
-          "l": 1955.7,
-          "c": 1985.6
-        },
-        {
-          "d": "10 Dec",
-          "o": 1970.0,
-          "h": 2028.3,
-          "l": 1966.8,
-          "c": 2028.3
-        }
-      ]
-    },
-    {
-      "symbol": "HUDCO",
-      "tier": "BROADER",
-      "pattern": "marubozu",
-      "pattern_name": "Marubozu",
-      "direction": "neutral",
-      "close": 149.49,
-      "change_pct": -2.15,
+      "close": 1839.9,
+      "change_pct": -1.21,
       "volume_ratio": 0.47,
       "volume_confirmed": false,
-      "turnover_cr": 32.25,
-      "rsi14": 39.1,
-      "atr14": 4.9,
+      "turnover_cr": 364.36,
+      "rsi14": 41.3,
+      "atr14": 41.66,
       "above_sma50": false,
       "strength": "unconfirmed",
       "bars": [
         {
-          "d": "04 Dec",
-          "o": 151.25,
-          "h": 151.74,
-          "l": 149.37,
-          "c": 151.14
-        },
-        {
-          "d": "07 Dec",
-          "o": 151.14,
-          "h": 151.94,
-          "l": 150.25,
-          "c": 151.04
-        },
-        {
-          "d": "08 Dec",
-          "o": 151.0,
-          "h": 152.42,
-          "l": 148.97,
-          "c": 149.6
-        },
-        {
           "d": "09 Dec",
-          "o": 153.8,
-          "h": 157.0,
-          "l": 151.43,
-          "c": 152.78
+          "o": 1898.0,
+          "h": 1922.4,
+          "l": 1892.9,
+          "c": 1909.0
         },
         {
           "d": "10 Dec",
-          "o": 152.78,
-          "h": 153.0,
-          "l": 149.11,
-          "c": 149.49
+          "o": 1909.0,
+          "h": 1917.0,
+          "l": 1882.0,
+          "c": 1882.8
+        },
+        {
+          "d": "11 Dec",
+          "o": 1879.8,
+          "h": 1889.9,
+          "l": 1862.1,
+          "c": 1872.6
+        },
+        {
+          "d": "14 Dec",
+          "o": 1885.0,
+          "h": 1895.4,
+          "l": 1848.1,
+          "c": 1862.5
+        },
+        {
+          "d": "15 Dec",
+          "o": 1878.5,
+          "h": 1879.6,
+          "l": 1838.0,
+          "c": 1839.9
         }
       ]
     },
     {
-      "symbol": "NEWGEN",
+      "symbol": "IIFL",
       "tier": "BROADER",
       "pattern": "marubozu",
       "pattern_name": "Marubozu",
       "direction": "neutral",
-      "close": 421.9,
-      "change_pct": -3.82,
-      "volume_ratio": 0.81,
+      "close": 525.4,
+      "change_pct": -1.31,
+      "volume_ratio": 0.16,
       "volume_confirmed": false,
-      "turnover_cr": 20.22,
-      "rsi14": 44.9,
-      "atr14": 14.69,
+      "turnover_cr": 180.24,
+      "rsi14": 33.9,
+      "atr14": 22.88,
       "above_sma50": false,
       "strength": "unconfirmed",
       "bars": [
         {
-          "d": "04 Dec",
-          "o": 411.1,
-          "h": 426.3,
-          "l": 408.3,
-          "c": 410.75
-        },
-        {
-          "d": "07 Dec",
-          "o": 410.5,
-          "h": 433.5,
-          "l": 409.1,
-          "c": 431.85
-        },
-        {
-          "d": "08 Dec",
-          "o": 434.7,
-          "h": 434.7,
-          "l": 424.5,
-          "c": 430.0
-        },
-        {
           "d": "09 Dec",
-          "o": 433.0,
-          "h": 442.9,
-          "l": 430.05,
-          "c": 438.65
+          "o": 535.0,
+          "h": 539.7,
+          "l": 530.3,
+          "c": 536.25
         },
         {
           "d": "10 Dec",
-          "o": 435.45,
-          "h": 435.6,
-          "l": 420.85,
-          "c": 421.9
+          "o": 535.0,
+          "h": 545.1,
+          "l": 525.5,
+          "c": 533.65
+        },
+        {
+          "d": "11 Dec",
+          "o": 527.0,
+          "h": 544.0,
+          "l": 525.0,
+          "c": 539.45
+        },
+        {
+          "d": "14 Dec",
+          "o": 540.5,
+          "h": 542.65,
+          "l": 530.0,
+          "c": 532.35
+        },
+        {
+          "d": "15 Dec",
+          "o": 535.0,
+          "h": 536.9,
+          "l": 524.0,
+          "c": 525.4
         }
       ]
     },
     {
-      "symbol": "SARDAEN",
+      "symbol": "TATACHEM",
       "tier": "BROADER",
       "pattern": "marubozu",
       "pattern_name": "Marubozu",
       "direction": "neutral",
-      "close": 446.7,
-      "change_pct": -2.3,
-      "volume_ratio": 0.45,
+      "close": 688.45,
+      "change_pct": -2.34,
+      "volume_ratio": 0.13,
       "volume_confirmed": false,
-      "turnover_cr": 9.15,
-      "rsi14": 41.6,
-      "atr14": 13.05,
-      "above_sma50": false,
+      "turnover_cr": 111.3,
+      "rsi14": 56.6,
+      "atr14": 25.64,
+      "above_sma50": true,
       "strength": "unconfirmed",
       "bars": [
         {
-          "d": "04 Dec",
-          "o": 464.8,
-          "h": 466.0,
-          "l": 457.0,
-          "c": 458.1
-        },
-        {
-          "d": "07 Dec",
-          "o": 458.55,
-          "h": 461.95,
-          "l": 457.0,
-          "c": 459.75
-        },
-        {
-          "d": "08 Dec",
-          "o": 460.25,
-          "h": 463.75,
-          "l": 458.85,
-          "c": 461.05
-        },
-        {
           "d": "09 Dec",
-          "o": 463.0,
-          "h": 466.2,
-          "l": 451.75,
-          "c": 457.2
+          "o": 700.85,
+          "h": 710.8,
+          "l": 697.9,
+          "c": 700.95
         },
         {
           "d": "10 Dec",
-          "o": 457.2,
-          "h": 457.95,
-          "l": 445.85,
-          "c": 446.7
+          "o": 703.0,
+          "h": 728.8,
+          "l": 696.7,
+          "c": 707.15
+        },
+        {
+          "d": "11 Dec",
+          "o": 710.0,
+          "h": 714.0,
+          "l": 698.5,
+          "c": 705.9
+        },
+        {
+          "d": "14 Dec",
+          "o": 706.0,
+          "h": 710.8,
+          "l": 694.0,
+          "c": 704.95
+        },
+        {
+          "d": "15 Dec",
+          "o": 708.05,
+          "h": 708.1,
+          "l": 687.05,
+          "c": 688.45
         }
       ]
     },
     {
-      "symbol": "LATENTVIEW",
+      "symbol": "PAGEIND",
       "tier": "BROADER",
       "pattern": "marubozu",
       "pattern_name": "Marubozu",
       "direction": "neutral",
-      "close": 202.16,
-      "change_pct": -3.43,
-      "volume_ratio": 1.03,
+      "close": 31420.0,
+      "change_pct": -0.17,
+      "volume_ratio": 0.18,
       "volume_confirmed": false,
-      "turnover_cr": 8.14,
-      "rsi14": 48.1,
-      "atr14": 8.47,
+      "turnover_cr": 106.65,
+      "rsi14": 41.7,
+      "atr14": 770.72,
       "above_sma50": false,
       "strength": "unconfirmed",
       "bars": [
         {
-          "d": "04 Dec",
-          "o": 193.7,
-          "h": 195.95,
-          "l": 192.4,
-          "c": 193.34
-        },
-        {
-          "d": "07 Dec",
-          "o": 193.34,
-          "h": 203.0,
-          "l": 193.3,
-          "c": 199.96
-        },
-        {
           "d": "08 Dec",
-          "o": 201.0,
-          "h": 211.0,
-          "l": 197.7,
-          "c": 206.07
+          "o": 31640.0,
+          "h": 32075.0,
+          "l": 31505.0,
+          "c": 31895.0
         },
         {
           "d": "09 Dec",
-          "o": 207.0,
-          "h": 213.85,
-          "l": 202.51,
-          "c": 209.33
+          "o": 31750.0,
+          "h": 31995.0,
+          "l": 31450.0,
+          "c": 31705.0
         },
         {
           "d": "10 Dec",
-          "o": 209.45,
-          "h": 209.45,
-          "l": 201.6,
-          "c": 202.16
+          "o": 31705.0,
+          "h": 31790.0,
+          "l": 31500.0,
+          "c": 31525.0
+        },
+        {
+          "d": "11 Dec",
+          "o": 31295.0,
+          "h": 31730.0,
+          "l": 31235.0,
+          "c": 31475.0
+        },
+        {
+          "d": "15 Dec",
+          "o": 31850.0,
+          "h": 31870.0,
+          "l": 31370.0,
+          "c": 31420.0
+        }
+      ]
+    },
+    {
+      "symbol": "GESHIP",
+      "tier": "BROADER",
+      "pattern": "marubozu",
+      "pattern_name": "Marubozu",
+      "direction": "neutral",
+      "close": 1590.7,
+      "change_pct": -3.01,
+      "volume_ratio": 0.34,
+      "volume_confirmed": false,
+      "turnover_cr": 87.52,
+      "rsi14": 49.8,
+      "atr14": 62.7,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "09 Dec",
+          "o": 1655.0,
+          "h": 1744.7,
+          "l": 1640.6,
+          "c": 1725.9
+        },
+        {
+          "d": "10 Dec",
+          "o": 1715.0,
+          "h": 1720.5,
+          "l": 1616.1,
+          "c": 1624.0
+        },
+        {
+          "d": "11 Dec",
+          "o": 1599.9,
+          "h": 1638.1,
+          "l": 1571.0,
+          "c": 1582.9
+        },
+        {
+          "d": "14 Dec",
+          "o": 1604.0,
+          "h": 1650.2,
+          "l": 1597.0,
+          "c": 1640.0
+        },
+        {
+          "d": "15 Dec",
+          "o": 1640.0,
+          "h": 1643.4,
+          "l": 1589.0,
+          "c": 1590.7
+        }
+      ]
+    },
+    {
+      "symbol": "FINCABLES",
+      "tier": "BROADER",
+      "pattern": "marubozu",
+      "pattern_name": "Marubozu",
+      "direction": "neutral",
+      "close": 1156.8,
+      "change_pct": -3.14,
+      "volume_ratio": 0.34,
+      "volume_confirmed": false,
+      "turnover_cr": 62.84,
+      "rsi14": 41.8,
+      "atr14": 49.52,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "08 Dec",
+          "o": 1181.0,
+          "h": 1216.6,
+          "l": 1168.0,
+          "c": 1179.4
+        },
+        {
+          "d": "09 Dec",
+          "o": 1194.1,
+          "h": 1258.0,
+          "l": 1192.1,
+          "c": 1198.4
+        },
+        {
+          "d": "10 Dec",
+          "o": 1193.0,
+          "h": 1218.6,
+          "l": 1186.0,
+          "c": 1200.7
+        },
+        {
+          "d": "11 Dec",
+          "o": 1200.3,
+          "h": 1212.3,
+          "l": 1182.4,
+          "c": 1194.3
+        },
+        {
+          "d": "15 Dec",
+          "o": 1188.4,
+          "h": 1191.9,
+          "l": 1156.3,
+          "c": 1156.8
+        }
+      ]
+    },
+    {
+      "symbol": "HSCL",
+      "tier": "BROADER",
+      "pattern": "marubozu",
+      "pattern_name": "Marubozu",
+      "direction": "neutral",
+      "close": 590.45,
+      "change_pct": -1.68,
+      "volume_ratio": 0.18,
+      "volume_confirmed": false,
+      "turnover_cr": 53.66,
+      "rsi14": 56.1,
+      "atr14": 20.23,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "09 Dec",
+          "o": 620.0,
+          "h": 627.95,
+          "l": 603.05,
+          "c": 610.5
+        },
+        {
+          "d": "10 Dec",
+          "o": 612.8,
+          "h": 619.7,
+          "l": 601.0,
+          "c": 603.45
+        },
+        {
+          "d": "11 Dec",
+          "o": 598.0,
+          "h": 607.35,
+          "l": 593.0,
+          "c": 599.9
+        },
+        {
+          "d": "14 Dec",
+          "o": 601.0,
+          "h": 608.05,
+          "l": 597.15,
+          "c": 600.55
+        },
+        {
+          "d": "15 Dec",
+          "o": 602.9,
+          "h": 604.9,
+          "l": 590.0,
+          "c": 590.45
+        }
+      ]
+    },
+    {
+      "symbol": "AFCONS",
+      "tier": "BROADER",
+      "pattern": "marubozu",
+      "pattern_name": "Marubozu",
+      "direction": "neutral",
+      "close": 199.11,
+      "change_pct": -3.48,
+      "volume_ratio": 0.24,
+      "volume_confirmed": false,
+      "turnover_cr": 28.41,
+      "rsi14": 36.2,
+      "atr14": 10.4,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "09 Dec",
+          "o": 226.43,
+          "h": 227.75,
+          "l": 220.72,
+          "c": 221.72
+        },
+        {
+          "d": "10 Dec",
+          "o": 221.6,
+          "h": 221.65,
+          "l": 217.11,
+          "c": 217.73
+        },
+        {
+          "d": "11 Dec",
+          "o": 220.0,
+          "h": 224.36,
+          "l": 213.6,
+          "c": 216.16
+        },
+        {
+          "d": "14 Dec",
+          "o": 216.16,
+          "h": 216.3,
+          "l": 204.06,
+          "c": 206.29
+        },
+        {
+          "d": "15 Dec",
+          "o": 206.75,
+          "h": 206.75,
+          "l": 198.31,
+          "c": 199.11
+        }
+      ]
+    },
+    {
+      "symbol": "FIVESTAR",
+      "tier": "BROADER",
+      "pattern": "marubozu",
+      "pattern_name": "Marubozu",
+      "direction": "neutral",
+      "close": 349.7,
+      "change_pct": -1.73,
+      "volume_ratio": 0.71,
+      "volume_confirmed": false,
+      "turnover_cr": 26.48,
+      "rsi14": 21.4,
+      "atr14": 14.18,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "08 Dec",
+          "o": 370.5,
+          "h": 372.8,
+          "l": 366.2,
+          "c": 368.7
+        },
+        {
+          "d": "09 Dec",
+          "o": 369.75,
+          "h": 373.35,
+          "l": 366.2,
+          "c": 370.15
+        },
+        {
+          "d": "10 Dec",
+          "o": 370.0,
+          "h": 377.95,
+          "l": 367.0,
+          "c": 368.9
+        },
+        {
+          "d": "11 Dec",
+          "o": 365.7,
+          "h": 365.7,
+          "l": 353.0,
+          "c": 355.85
+        },
+        {
+          "d": "15 Dec",
+          "o": 359.0,
+          "h": 359.75,
+          "l": 349.3,
+          "c": 349.7
+        }
+      ]
+    },
+    {
+      "symbol": "NLCINDIA",
+      "tier": "BROADER",
+      "pattern": "marubozu",
+      "pattern_name": "Marubozu",
+      "direction": "neutral",
+      "close": 222.91,
+      "change_pct": -1.38,
+      "volume_ratio": 0.25,
+      "volume_confirmed": false,
+      "turnover_cr": 24.13,
+      "rsi14": 39.5,
+      "atr14": 6.15,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "09 Dec",
+          "o": 229.5,
+          "h": 233.75,
+          "l": 228.3,
+          "c": 230.27
+        },
+        {
+          "d": "10 Dec",
+          "o": 230.8,
+          "h": 231.1,
+          "l": 226.2,
+          "c": 226.75
+        },
+        {
+          "d": "11 Dec",
+          "o": 228.0,
+          "h": 228.45,
+          "l": 223.4,
+          "c": 224.02
+        },
+        {
+          "d": "14 Dec",
+          "o": 226.2,
+          "h": 227.3,
+          "l": 223.11,
+          "c": 226.04
+        },
+        {
+          "d": "15 Dec",
+          "o": 226.98,
+          "h": 226.98,
+          "l": 222.56,
+          "c": 222.91
+        }
+      ]
+    },
+    {
+      "symbol": "CONCORDBIO",
+      "tier": "BROADER",
+      "pattern": "marubozu",
+      "pattern_name": "Marubozu",
+      "direction": "neutral",
+      "close": 586.8,
+      "change_pct": -1.36,
+      "volume_ratio": 0.34,
+      "volume_confirmed": false,
+      "turnover_cr": 16.22,
+      "rsi14": 50.8,
+      "atr14": 23.61,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "08 Dec",
+          "o": 559.15,
+          "h": 579.5,
+          "l": 555.0,
+          "c": 569.95
+        },
+        {
+          "d": "09 Dec",
+          "o": 572.0,
+          "h": 579.85,
+          "l": 564.3,
+          "c": 571.9
+        },
+        {
+          "d": "10 Dec",
+          "o": 574.8,
+          "h": 590.8,
+          "l": 570.35,
+          "c": 583.7
+        },
+        {
+          "d": "11 Dec",
+          "o": 584.05,
+          "h": 604.0,
+          "l": 577.3,
+          "c": 594.9
+        },
+        {
+          "d": "15 Dec",
+          "o": 609.8,
+          "h": 611.75,
+          "l": 585.3,
+          "c": 586.8
+        }
+      ]
+    },
+    {
+      "symbol": "JUBLINGREA",
+      "tier": "BROADER",
+      "pattern": "marubozu",
+      "pattern_name": "Marubozu",
+      "direction": "neutral",
+      "close": 567.85,
+      "change_pct": -2.04,
+      "volume_ratio": 0.4,
+      "volume_confirmed": false,
+      "turnover_cr": 10.39,
+      "rsi14": 40.8,
+      "atr14": 17.83,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "08 Dec",
+          "o": 597.65,
+          "h": 618.0,
+          "l": 595.0,
+          "c": 599.5
+        },
+        {
+          "d": "09 Dec",
+          "o": 599.9,
+          "h": 604.25,
+          "l": 587.5,
+          "c": 594.65
+        },
+        {
+          "d": "10 Dec",
+          "o": 594.05,
+          "h": 603.0,
+          "l": 587.85,
+          "c": 595.55
+        },
+        {
+          "d": "11 Dec",
+          "o": 590.4,
+          "h": 594.0,
+          "l": 577.1,
+          "c": 579.65
+        },
+        {
+          "d": "15 Dec",
+          "o": 583.0,
+          "h": 583.55,
+          "l": 566.6,
+          "c": 567.85
+        }
+      ]
+    },
+    {
+      "symbol": "RITES",
+      "tier": "BROADER",
+      "pattern": "marubozu",
+      "pattern_name": "Marubozu",
+      "direction": "neutral",
+      "close": 178.61,
+      "change_pct": -0.75,
+      "volume_ratio": 0.51,
+      "volume_confirmed": false,
+      "turnover_cr": 7.78,
+      "rsi14": 30.3,
+      "atr14": 4.32,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "09 Dec",
+          "o": 183.35,
+          "h": 186.4,
+          "l": 181.27,
+          "c": 181.93
+        },
+        {
+          "d": "10 Dec",
+          "o": 182.3,
+          "h": 184.35,
+          "l": 181.28,
+          "c": 182.64
+        },
+        {
+          "d": "11 Dec",
+          "o": 182.0,
+          "h": 182.23,
+          "l": 179.56,
+          "c": 179.99
+        },
+        {
+          "d": "14 Dec",
+          "o": 181.24,
+          "h": 181.47,
+          "l": 179.02,
+          "c": 179.96
+        },
+        {
+          "d": "15 Dec",
+          "o": 182.8,
+          "h": 182.8,
+          "l": 178.31,
+          "c": 178.61
         }
       ]
     }
