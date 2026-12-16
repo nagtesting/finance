@@ -1,69 +1,2456 @@
 {
-  "session_date": "2026-12-15",
-  "generated_at": "2026-12-15T15:52:24.614000+05:30",
+  "session_date": "2026-12-16",
+  "generated_at": "2026-12-16T10:16:50.118304+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
-  "symbols_scanned": 500,
+  "symbols_scanned": 499,
   "symbols_requested": 500,
-  "symbols_missing": [],
+  "symbols_missing": [
+    "AMBER"
+  ],
   "min_turnover_cr": 2.0,
-  "total_signals": 197,
+  "total_signals": 260,
   "pattern": "inverted-hammer",
   "pattern_name": "Inverted Hammer",
   "direction": "bullish",
-  "count": 1,
+  "count": 46,
   "truncated": false,
   "signals": [
     {
-      "symbol": "APLAPOLLO",
+      "symbol": "BHARTIARTL",
+      "tier": "NIFTY 50",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 2010.4,
+      "change_pct": -0.53,
+      "volume_ratio": 0.1,
+      "volume_confirmed": false,
+      "turnover_cr": 1234.22,
+      "rsi14": 44.3,
+      "atr14": 42.69,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "10 Dec",
+          "o": 2022.0,
+          "h": 2038.0,
+          "l": 1988.2,
+          "c": 2000.0
+        },
+        {
+          "d": "11 Dec",
+          "o": 1985.1,
+          "h": 2028.1,
+          "l": 1980.7,
+          "c": 2024.0
+        },
+        {
+          "d": "14 Dec",
+          "o": 2022.0,
+          "h": 2022.0,
+          "l": 1993.3,
+          "c": 2016.3
+        },
+        {
+          "d": "15 Dec",
+          "o": 2022.9,
+          "h": 2044.5,
+          "l": 2003.5,
+          "c": 2021.2
+        },
+        {
+          "d": "16 Dec",
+          "o": 2004.6,
+          "h": 2020.0,
+          "l": 2002.5,
+          "c": 2010.4
+        }
+      ]
+    },
+    {
+      "symbol": "ADANIPORTS",
+      "tier": "NIFTY 50",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 1826.1,
+      "change_pct": -0.64,
+      "volume_ratio": 0.07,
+      "volume_confirmed": false,
+      "turnover_cr": 366.97,
+      "rsi14": 39.0,
+      "atr14": 40.17,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "10 Dec",
+          "o": 1909.0,
+          "h": 1917.0,
+          "l": 1882.0,
+          "c": 1882.8
+        },
+        {
+          "d": "11 Dec",
+          "o": 1879.8,
+          "h": 1889.9,
+          "l": 1862.1,
+          "c": 1872.6
+        },
+        {
+          "d": "14 Dec",
+          "o": 1885.0,
+          "h": 1895.4,
+          "l": 1848.1,
+          "c": 1862.5
+        },
+        {
+          "d": "15 Dec",
+          "o": 1878.5,
+          "h": 1879.6,
+          "l": 1834.0,
+          "c": 1837.9
+        },
+        {
+          "d": "16 Dec",
+          "o": 1828.0,
+          "h": 1842.0,
+          "l": 1825.0,
+          "c": 1826.1
+        }
+      ]
+    },
+    {
+      "symbol": "ADANIENT",
+      "tier": "NIFTY 50",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 2439.5,
+      "change_pct": -0.21,
+      "volume_ratio": 0.26,
+      "volume_confirmed": false,
+      "turnover_cr": 361.68,
+      "rsi14": 26.7,
+      "atr14": 64.64,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "10 Dec",
+          "o": 2526.0,
+          "h": 2561.0,
+          "l": 2501.0,
+          "c": 2512.7
+        },
+        {
+          "d": "11 Dec",
+          "o": 2502.0,
+          "h": 2506.0,
+          "l": 2455.1,
+          "c": 2475.4
+        },
+        {
+          "d": "14 Dec",
+          "o": 2490.0,
+          "h": 2518.7,
+          "l": 2460.1,
+          "c": 2466.0
+        },
+        {
+          "d": "15 Dec",
+          "o": 2490.0,
+          "h": 2490.3,
+          "l": 2443.0,
+          "c": 2444.7
+        },
+        {
+          "d": "16 Dec",
+          "o": 2444.0,
+          "h": 2473.5,
+          "l": 2436.9,
+          "c": 2439.5
+        }
+      ]
+    },
+    {
+      "symbol": "ADANIPOWER",
+      "tier": "NIFTY 100",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 191.26,
+      "change_pct": -0.59,
+      "volume_ratio": 0.15,
+      "volume_confirmed": false,
+      "turnover_cr": 397.4,
+      "rsi14": 42.1,
+      "atr14": 5.52,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "10 Dec",
+          "o": 187.98,
+          "h": 193.0,
+          "l": 187.01,
+          "c": 189.5
+        },
+        {
+          "d": "11 Dec",
+          "o": 189.0,
+          "h": 189.9,
+          "l": 187.01,
+          "c": 188.49
+        },
+        {
+          "d": "14 Dec",
+          "o": 189.65,
+          "h": 191.75,
+          "l": 188.69,
+          "c": 190.79
+        },
+        {
+          "d": "15 Dec",
+          "o": 192.0,
+          "h": 193.0,
+          "l": 189.4,
+          "c": 192.39
+        },
+        {
+          "d": "16 Dec",
+          "o": 190.49,
+          "h": 192.98,
+          "l": 190.21,
+          "c": 191.26
+        }
+      ]
+    },
+    {
+      "symbol": "ADANIGREEN",
+      "tier": "NIFTY 100",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 1142.5,
+      "change_pct": -0.41,
+      "volume_ratio": 0.1,
+      "volume_confirmed": false,
+      "turnover_cr": 325.91,
+      "rsi14": 27.2,
+      "atr14": 38.08,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "10 Dec",
+          "o": 1186.0,
+          "h": 1198.4,
+          "l": 1172.9,
+          "c": 1185.0
+        },
+        {
+          "d": "11 Dec",
+          "o": 1193.6,
+          "h": 1193.6,
+          "l": 1145.2,
+          "c": 1158.0
+        },
+        {
+          "d": "14 Dec",
+          "o": 1159.4,
+          "h": 1169.7,
+          "l": 1135.2,
+          "c": 1145.6
+        },
+        {
+          "d": "15 Dec",
+          "o": 1150.0,
+          "h": 1155.8,
+          "l": 1135.3,
+          "c": 1147.2
+        },
+        {
+          "d": "16 Dec",
+          "o": 1140.0,
+          "h": 1153.0,
+          "l": 1137.2,
+          "c": 1142.5
+        }
+      ]
+    },
+    {
+      "symbol": "GAIL",
+      "tier": "NIFTY 100",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 186.2,
+      "change_pct": -0.24,
+      "volume_ratio": 0.22,
+      "volume_confirmed": false,
+      "turnover_cr": 240.48,
+      "rsi14": 45.0,
+      "atr14": 5.05,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "10 Dec",
+          "o": 199.5,
+          "h": 202.15,
+          "l": 198.89,
+          "c": 201.38
+        },
+        {
+          "d": "11 Dec",
+          "o": 201.02,
+          "h": 202.9,
+          "l": 198.12,
+          "c": 201.72
+        },
+        {
+          "d": "14 Dec",
+          "o": 201.5,
+          "h": 201.7,
+          "l": 196.28,
+          "c": 200.88
+        },
+        {
+          "d": "15 Dec",
+          "o": 197.3,
+          "h": 197.3,
+          "l": 186.65,
+          "c": 186.65
+        },
+        {
+          "d": "16 Dec",
+          "o": 184.95,
+          "h": 188.31,
+          "l": 184.66,
+          "c": 186.2
+        }
+      ]
+    },
+    {
+      "symbol": "BRITANNIA",
+      "tier": "NIFTY 100",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 4878.9,
+      "change_pct": -0.39,
+      "volume_ratio": 0.04,
+      "volume_confirmed": false,
+      "turnover_cr": 172.54,
+      "rsi14": 49.2,
+      "atr14": 114.65,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "09 Dec",
+          "o": 4908.9,
+          "h": 4967.0,
+          "l": 4852.8,
+          "c": 4944.0
+        },
+        {
+          "d": "10 Dec",
+          "o": 4929.7,
+          "h": 4948.0,
+          "l": 4850.0,
+          "c": 4895.0
+        },
+        {
+          "d": "11 Dec",
+          "o": 4886.0,
+          "h": 4959.2,
+          "l": 4867.5,
+          "c": 4959.0
+        },
+        {
+          "d": "14 Dec",
+          "o": 4978.9,
+          "h": 4995.0,
+          "l": 4876.0,
+          "c": 4898.0
+        },
+        {
+          "d": "16 Dec",
+          "o": 4864.9,
+          "h": 4908.0,
+          "l": 4864.9,
+          "c": 4878.9
+        }
+      ]
+    },
+    {
+      "symbol": "PAYTM",
       "tier": "BROADER",
       "pattern": "inverted-hammer",
       "pattern_name": "Inverted Hammer",
       "direction": "bullish",
-      "close": 1590.5,
-      "change_pct": -0.96,
-      "volume_ratio": 0.35,
+      "close": 1643.6,
+      "change_pct": -0.33,
+      "volume_ratio": 0.12,
       "volume_confirmed": false,
-      "turnover_cr": 612.74,
-      "rsi14": 33.0,
-      "atr14": 68.53,
+      "turnover_cr": 566.76,
+      "rsi14": 38.7,
+      "atr14": 58.0,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "10 Dec",
+          "o": 1718.0,
+          "h": 1734.6,
+          "l": 1697.0,
+          "c": 1703.8
+        },
+        {
+          "d": "11 Dec",
+          "o": 1692.0,
+          "h": 1731.2,
+          "l": 1690.0,
+          "c": 1705.0
+        },
+        {
+          "d": "14 Dec",
+          "o": 1687.0,
+          "h": 1699.8,
+          "l": 1638.4,
+          "c": 1653.5
+        },
+        {
+          "d": "15 Dec",
+          "o": 1654.2,
+          "h": 1662.0,
+          "l": 1625.0,
+          "c": 1649.0
+        },
+        {
+          "d": "16 Dec",
+          "o": 1642.0,
+          "h": 1663.8,
+          "l": 1639.5,
+          "c": 1643.6
+        }
+      ]
+    },
+    {
+      "symbol": "DIXON",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 12600.0,
+      "change_pct": -0.04,
+      "volume_ratio": 0.14,
+      "volume_confirmed": false,
+      "turnover_cr": 439.86,
+      "rsi14": 46.6,
+      "atr14": 427.58,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "10 Dec",
+          "o": 12850.0,
+          "h": 12920.0,
+          "l": 12550.0,
+          "c": 12550.0
+        },
+        {
+          "d": "11 Dec",
+          "o": 12450.0,
+          "h": 12548.0,
+          "l": 12222.0,
+          "c": 12421.0
+        },
+        {
+          "d": "14 Dec",
+          "o": 12532.0,
+          "h": 12570.0,
+          "l": 12333.0,
+          "c": 12570.0
+        },
+        {
+          "d": "15 Dec",
+          "o": 12616.0,
+          "h": 12824.0,
+          "l": 12528.0,
+          "c": 12605.0
+        },
+        {
+          "d": "16 Dec",
+          "o": 12580.0,
+          "h": 12695.0,
+          "l": 12538.0,
+          "c": 12600.0
+        }
+      ]
+    },
+    {
+      "symbol": "FEDERALBNK",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 346.9,
+      "change_pct": -0.96,
+      "volume_ratio": 0.1,
+      "volume_confirmed": false,
+      "turnover_cr": 227.06,
+      "rsi14": 45.1,
+      "atr14": 9.08,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "10 Dec",
+          "o": 354.0,
+          "h": 354.6,
+          "l": 351.05,
+          "c": 352.0
+        },
+        {
+          "d": "11 Dec",
+          "o": 349.0,
+          "h": 349.6,
+          "l": 339.95,
+          "c": 345.9
+        },
+        {
+          "d": "14 Dec",
+          "o": 348.0,
+          "h": 350.35,
+          "l": 343.05,
+          "c": 350.35
+        },
+        {
+          "d": "15 Dec",
+          "o": 351.0,
+          "h": 354.4,
+          "l": 346.2,
+          "c": 350.25
+        },
+        {
+          "d": "16 Dec",
+          "o": 346.5,
+          "h": 350.85,
+          "l": 346.1,
+          "c": 346.9
+        }
+      ]
+    },
+    {
+      "symbol": "CDSL",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 1405.5,
+      "change_pct": -0.88,
+      "volume_ratio": 0.13,
+      "volume_confirmed": false,
+      "turnover_cr": 200.85,
+      "rsi14": 50.3,
+      "atr14": 41.47,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "10 Dec",
+          "o": 1431.7,
+          "h": 1456.0,
+          "l": 1418.0,
+          "c": 1433.9
+        },
+        {
+          "d": "11 Dec",
+          "o": 1423.0,
+          "h": 1423.0,
+          "l": 1357.0,
+          "c": 1391.2
+        },
+        {
+          "d": "14 Dec",
+          "o": 1396.0,
+          "h": 1438.7,
+          "l": 1386.1,
+          "c": 1426.9
+        },
+        {
+          "d": "15 Dec",
+          "o": 1437.0,
+          "h": 1439.7,
+          "l": 1400.5,
+          "c": 1418.0
+        },
+        {
+          "d": "16 Dec",
+          "o": 1403.7,
+          "h": 1423.1,
+          "l": 1403.7,
+          "c": 1405.5
+        }
+      ]
+    },
+    {
+      "symbol": "RVNL",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 182.58,
+      "change_pct": -0.7,
+      "volume_ratio": 0.17,
+      "volume_confirmed": false,
+      "turnover_cr": 103.75,
+      "rsi14": 39.4,
+      "atr14": 5.48,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "10 Dec",
+          "o": 187.0,
+          "h": 193.5,
+          "l": 186.81,
+          "c": 188.2
+        },
+        {
+          "d": "11 Dec",
+          "o": 186.0,
+          "h": 187.97,
+          "l": 184.38,
+          "c": 187.25
+        },
+        {
+          "d": "14 Dec",
+          "o": 188.44,
+          "h": 189.64,
+          "l": 184.0,
+          "c": 185.34
+        },
+        {
+          "d": "15 Dec",
+          "o": 185.35,
+          "h": 186.17,
+          "l": 182.01,
+          "c": 183.86
+        },
+        {
+          "d": "16 Dec",
+          "o": 183.0,
+          "h": 186.09,
+          "l": 182.2,
+          "c": 182.58
+        }
+      ]
+    },
+    {
+      "symbol": "WAAREEENER",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 2347.8,
+      "change_pct": -1.19,
+      "volume_ratio": 0.66,
+      "volume_confirmed": false,
+      "turnover_cr": 100.36,
+      "rsi14": 44.7,
+      "atr14": 66.74,
       "above_sma50": false,
       "strength": "unconfirmed",
       "bars": [
         {
           "d": "09 Dec",
-          "o": 1590.0,
-          "h": 1632.0,
-          "l": 1586.9,
-          "c": 1615.2
+          "o": 2456.0,
+          "h": 2456.4,
+          "l": 2380.0,
+          "c": 2380.0
         },
         {
           "d": "10 Dec",
-          "o": 1626.6,
-          "h": 1633.1,
-          "l": 1605.6,
-          "c": 1613.0
+          "o": 2380.9,
+          "h": 2436.0,
+          "l": 2378.0,
+          "c": 2384.0
         },
         {
           "d": "11 Dec",
-          "o": 1606.0,
-          "h": 1615.0,
-          "l": 1593.0,
-          "c": 1597.1
+          "o": 2368.0,
+          "h": 2387.3,
+          "l": 2357.6,
+          "c": 2379.3
         },
         {
           "d": "14 Dec",
-          "o": 1606.0,
-          "h": 1614.0,
-          "l": 1592.8,
-          "c": 1605.9
+          "o": 2379.3,
+          "h": 2392.3,
+          "l": 2356.6,
+          "c": 2376.0
+        },
+        {
+          "d": "16 Dec",
+          "o": 2342.0,
+          "h": 2421.0,
+          "l": 2339.7,
+          "c": 2347.8
+        }
+      ]
+    },
+    {
+      "symbol": "COCHINSHIP",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 1101.3,
+      "change_pct": -1.14,
+      "volume_ratio": 0.16,
+      "volume_confirmed": false,
+      "turnover_cr": 93.17,
+      "rsi14": 37.8,
+      "atr14": 30.84,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "10 Dec",
+          "o": 1143.2,
+          "h": 1166.6,
+          "l": 1131.1,
+          "c": 1136.0
+        },
+        {
+          "d": "11 Dec",
+          "o": 1125.0,
+          "h": 1130.7,
+          "l": 1117.2,
+          "c": 1124.5
+        },
+        {
+          "d": "14 Dec",
+          "o": 1125.9,
+          "h": 1140.6,
+          "l": 1108.0,
+          "c": 1114.9
         },
         {
           "d": "15 Dec",
-          "o": 1605.0,
-          "h": 1632.9,
-          "l": 1590.5,
-          "c": 1590.5
+          "o": 1119.0,
+          "h": 1123.2,
+          "l": 1100.2,
+          "c": 1114.0
+        },
+        {
+          "d": "16 Dec",
+          "o": 1107.0,
+          "h": 1122.2,
+          "l": 1100.4,
+          "c": 1101.3
+        }
+      ]
+    },
+    {
+      "symbol": "PREMIERENE",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 790.8,
+      "change_pct": -0.79,
+      "volume_ratio": 0.18,
+      "volume_confirmed": false,
+      "turnover_cr": 76.74,
+      "rsi14": 35.7,
+      "atr14": 23.67,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "09 Dec",
+          "o": 846.0,
+          "h": 848.6,
+          "l": 834.0,
+          "c": 834.0
+        },
+        {
+          "d": "10 Dec",
+          "o": 833.9,
+          "h": 849.3,
+          "l": 831.35,
+          "c": 836.75
+        },
+        {
+          "d": "11 Dec",
+          "o": 831.05,
+          "h": 833.0,
+          "l": 811.0,
+          "c": 815.5
+        },
+        {
+          "d": "14 Dec",
+          "o": 815.5,
+          "h": 820.0,
+          "l": 792.9,
+          "c": 797.1
+        },
+        {
+          "d": "16 Dec",
+          "o": 785.0,
+          "h": 803.85,
+          "l": 784.0,
+          "c": 790.8
+        }
+      ]
+    },
+    {
+      "symbol": "TIINDIA",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 2134.2,
+      "change_pct": -0.71,
+      "volume_ratio": 0.12,
+      "volume_confirmed": false,
+      "turnover_cr": 45.82,
+      "rsi14": 38.5,
+      "atr14": 60.57,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "10 Dec",
+          "o": 2229.9,
+          "h": 2250.0,
+          "l": 2190.0,
+          "c": 2190.0
+        },
+        {
+          "d": "11 Dec",
+          "o": 2185.0,
+          "h": 2192.6,
+          "l": 2139.0,
+          "c": 2142.1
+        },
+        {
+          "d": "14 Dec",
+          "o": 2160.0,
+          "h": 2172.3,
+          "l": 2128.0,
+          "c": 2140.2
+        },
+        {
+          "d": "15 Dec",
+          "o": 2141.5,
+          "h": 2162.9,
+          "l": 2117.0,
+          "c": 2149.4
+        },
+        {
+          "d": "16 Dec",
+          "o": 2138.6,
+          "h": 2169.8,
+          "l": 2129.6,
+          "c": 2134.2
+        }
+      ]
+    },
+    {
+      "symbol": "KEC",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 296.5,
+      "change_pct": -0.47,
+      "volume_ratio": 0.05,
+      "volume_confirmed": false,
+      "turnover_cr": 44.52,
+      "rsi14": 42.9,
+      "atr14": 11.52,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "10 Dec",
+          "o": 295.0,
+          "h": 324.6,
+          "l": 292.3,
+          "c": 318.25
+        },
+        {
+          "d": "11 Dec",
+          "o": 311.3,
+          "h": 330.9,
+          "l": 309.55,
+          "c": 311.55
+        },
+        {
+          "d": "14 Dec",
+          "o": 311.55,
+          "h": 313.85,
+          "l": 297.4,
+          "c": 299.45
+        },
+        {
+          "d": "15 Dec",
+          "o": 301.0,
+          "h": 301.65,
+          "l": 296.45,
+          "c": 297.9
+        },
+        {
+          "d": "16 Dec",
+          "o": 295.3,
+          "h": 300.5,
+          "l": 295.05,
+          "c": 296.5
+        }
+      ]
+    },
+    {
+      "symbol": "NBCC",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 73.22,
+      "change_pct": -0.81,
+      "volume_ratio": 0.21,
+      "volume_confirmed": false,
+      "turnover_cr": 39.06,
+      "rsi14": 39.5,
+      "atr14": 2.07,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "10 Dec",
+          "o": 73.9,
+          "h": 75.99,
+          "l": 73.72,
+          "c": 74.0
+        },
+        {
+          "d": "11 Dec",
+          "o": 73.45,
+          "h": 74.7,
+          "l": 72.9,
+          "c": 73.95
+        },
+        {
+          "d": "14 Dec",
+          "o": 74.35,
+          "h": 76.99,
+          "l": 73.54,
+          "c": 74.11
+        },
+        {
+          "d": "15 Dec",
+          "o": 74.3,
+          "h": 74.5,
+          "l": 72.8,
+          "c": 73.82
+        },
+        {
+          "d": "16 Dec",
+          "o": 73.4,
+          "h": 74.18,
+          "l": 73.16,
+          "c": 73.22
+        }
+      ]
+    },
+    {
+      "symbol": "LEMONTREE",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 122.8,
+      "change_pct": -1.01,
+      "volume_ratio": 0.09,
+      "volume_confirmed": false,
+      "turnover_cr": 38.37,
+      "rsi14": 52.3,
+      "atr14": 2.99,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "09 Dec",
+          "o": 123.43,
+          "h": 124.65,
+          "l": 122.2,
+          "c": 123.17
+        },
+        {
+          "d": "10 Dec",
+          "o": 123.16,
+          "h": 124.78,
+          "l": 123.0,
+          "c": 123.58
+        },
+        {
+          "d": "11 Dec",
+          "o": 123.0,
+          "h": 124.66,
+          "l": 122.96,
+          "c": 124.12
+        },
+        {
+          "d": "14 Dec",
+          "o": 124.79,
+          "h": 127.87,
+          "l": 123.62,
+          "c": 124.05
+        },
+        {
+          "d": "16 Dec",
+          "o": 123.1,
+          "h": 123.7,
+          "l": 122.58,
+          "c": 122.8
+        }
+      ]
+    },
+    {
+      "symbol": "EMMVEE",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 245.5,
+      "change_pct": -0.61,
+      "volume_ratio": 0.35,
+      "volume_confirmed": false,
+      "turnover_cr": 33.17,
+      "rsi14": 34.8,
+      "atr14": 10.12,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "09 Dec",
+          "o": 266.45,
+          "h": 269.5,
+          "l": 260.75,
+          "c": 261.25
+        },
+        {
+          "d": "10 Dec",
+          "o": 261.05,
+          "h": 265.65,
+          "l": 255.5,
+          "c": 257.7
+        },
+        {
+          "d": "11 Dec",
+          "o": 255.1,
+          "h": 265.95,
+          "l": 255.05,
+          "c": 260.8
+        },
+        {
+          "d": "14 Dec",
+          "o": 256.9,
+          "h": 261.35,
+          "l": 245.0,
+          "c": 247.0
+        },
+        {
+          "d": "16 Dec",
+          "o": 242.0,
+          "h": 252.0,
+          "l": 242.0,
+          "c": 245.5
+        }
+      ]
+    },
+    {
+      "symbol": "GABRIEL",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 1468.0,
+      "change_pct": -0.31,
+      "volume_ratio": 0.2,
+      "volume_confirmed": false,
+      "turnover_cr": 33.17,
+      "rsi14": 49.3,
+      "atr14": 58.39,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "09 Dec",
+          "o": 1518.0,
+          "h": 1543.2,
+          "l": 1482.3,
+          "c": 1490.6
+        },
+        {
+          "d": "10 Dec",
+          "o": 1491.0,
+          "h": 1515.8,
+          "l": 1456.0,
+          "c": 1459.4
+        },
+        {
+          "d": "11 Dec",
+          "o": 1462.1,
+          "h": 1477.4,
+          "l": 1432.2,
+          "c": 1460.9
+        },
+        {
+          "d": "14 Dec",
+          "o": 1470.0,
+          "h": 1494.7,
+          "l": 1462.4,
+          "c": 1472.6
+        },
+        {
+          "d": "16 Dec",
+          "o": 1469.1,
+          "h": 1502.3,
+          "l": 1464.7,
+          "c": 1468.0
+        }
+      ]
+    },
+    {
+      "symbol": "ACMESOLAR",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 404.4,
+      "change_pct": -0.5,
+      "volume_ratio": 0.07,
+      "volume_confirmed": false,
+      "turnover_cr": 32.62,
+      "rsi14": 46.6,
+      "atr14": 12.55,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "10 Dec",
+          "o": 406.0,
+          "h": 408.6,
+          "l": 394.9,
+          "c": 399.55
+        },
+        {
+          "d": "11 Dec",
+          "o": 396.0,
+          "h": 405.8,
+          "l": 394.0,
+          "c": 402.1
+        },
+        {
+          "d": "14 Dec",
+          "o": 401.0,
+          "h": 413.9,
+          "l": 401.0,
+          "c": 412.5
+        },
+        {
+          "d": "15 Dec",
+          "o": 412.5,
+          "h": 417.4,
+          "l": 404.1,
+          "c": 406.45
+        },
+        {
+          "d": "16 Dec",
+          "o": 405.8,
+          "h": 407.5,
+          "l": 403.25,
+          "c": 404.4
+        }
+      ]
+    },
+    {
+      "symbol": "TITAGARH",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 712.65,
+      "change_pct": -0.79,
+      "volume_ratio": 0.14,
+      "volume_confirmed": false,
+      "turnover_cr": 32.32,
+      "rsi14": 41.5,
+      "atr14": 23.04,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "09 Dec",
+          "o": 726.0,
+          "h": 732.9,
+          "l": 715.0,
+          "c": 716.6
+        },
+        {
+          "d": "10 Dec",
+          "o": 719.3,
+          "h": 748.25,
+          "l": 716.15,
+          "c": 725.1
+        },
+        {
+          "d": "11 Dec",
+          "o": 720.9,
+          "h": 725.0,
+          "l": 709.6,
+          "c": 723.4
+        },
+        {
+          "d": "14 Dec",
+          "o": 726.95,
+          "h": 735.3,
+          "l": 717.05,
+          "c": 718.35
+        },
+        {
+          "d": "16 Dec",
+          "o": 708.0,
+          "h": 720.1,
+          "l": 708.0,
+          "c": 712.65
+        }
+      ]
+    },
+    {
+      "symbol": "TARIL",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 283.3,
+      "change_pct": -1.51,
+      "volume_ratio": 0.32,
+      "volume_confirmed": false,
+      "turnover_cr": 24.63,
+      "rsi14": 35.9,
+      "atr14": 8.8,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "09 Dec",
+          "o": 297.4,
+          "h": 303.0,
+          "l": 294.0,
+          "c": 294.45
+        },
+        {
+          "d": "10 Dec",
+          "o": 294.45,
+          "h": 299.0,
+          "l": 291.6,
+          "c": 292.65
+        },
+        {
+          "d": "11 Dec",
+          "o": 290.9,
+          "h": 290.9,
+          "l": 287.35,
+          "c": 289.9
+        },
+        {
+          "d": "14 Dec",
+          "o": 290.45,
+          "h": 294.35,
+          "l": 284.5,
+          "c": 287.65
+        },
+        {
+          "d": "16 Dec",
+          "o": 284.4,
+          "h": 287.4,
+          "l": 282.8,
+          "c": 283.3
+        }
+      ]
+    },
+    {
+      "symbol": "ESCORTS",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 2463.6,
+      "change_pct": -2.1,
+      "volume_ratio": 0.05,
+      "volume_confirmed": false,
+      "turnover_cr": 22.92,
+      "rsi14": 41.1,
+      "atr14": 75.14,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "09 Dec",
+          "o": 2567.3,
+          "h": 2600.0,
+          "l": 2544.0,
+          "c": 2563.8
+        },
+        {
+          "d": "10 Dec",
+          "o": 2563.8,
+          "h": 2607.9,
+          "l": 2560.0,
+          "c": 2579.3
+        },
+        {
+          "d": "11 Dec",
+          "o": 2569.4,
+          "h": 2583.2,
+          "l": 2533.2,
+          "c": 2574.0
+        },
+        {
+          "d": "14 Dec",
+          "o": 2586.0,
+          "h": 2586.0,
+          "l": 2507.1,
+          "c": 2516.4
+        },
+        {
+          "d": "16 Dec",
+          "o": 2460.0,
+          "h": 2495.5,
+          "l": 2460.0,
+          "c": 2463.6
+        }
+      ]
+    },
+    {
+      "symbol": "BRIGADE",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 590.5,
+      "change_pct": -0.93,
+      "volume_ratio": 0.04,
+      "volume_confirmed": false,
+      "turnover_cr": 21.35,
+      "rsi14": 49.2,
+      "atr14": 21.19,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "09 Dec",
+          "o": 626.3,
+          "h": 628.8,
+          "l": 609.2,
+          "c": 615.5
+        },
+        {
+          "d": "10 Dec",
+          "o": 612.3,
+          "h": 619.75,
+          "l": 600.0,
+          "c": 603.1
+        },
+        {
+          "d": "11 Dec",
+          "o": 601.0,
+          "h": 601.15,
+          "l": 589.35,
+          "c": 593.25
+        },
+        {
+          "d": "14 Dec",
+          "o": 596.0,
+          "h": 605.35,
+          "l": 592.5,
+          "c": 596.05
+        },
+        {
+          "d": "16 Dec",
+          "o": 588.8,
+          "h": 594.45,
+          "l": 588.05,
+          "c": 590.5
+        }
+      ]
+    },
+    {
+      "symbol": "AAVAS",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 1080.0,
+      "change_pct": -0.65,
+      "volume_ratio": 0.05,
+      "volume_confirmed": false,
+      "turnover_cr": 20.0,
+      "rsi14": 43.9,
+      "atr14": 32.71,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "09 Dec",
+          "o": 1056.0,
+          "h": 1068.8,
+          "l": 1045.1,
+          "c": 1057.6
+        },
+        {
+          "d": "10 Dec",
+          "o": 1058.0,
+          "h": 1132.9,
+          "l": 1058.0,
+          "c": 1120.7
+        },
+        {
+          "d": "11 Dec",
+          "o": 1109.5,
+          "h": 1121.0,
+          "l": 1092.0,
+          "c": 1106.1
+        },
+        {
+          "d": "14 Dec",
+          "o": 1111.6,
+          "h": 1119.3,
+          "l": 1084.3,
+          "c": 1087.1
+        },
+        {
+          "d": "16 Dec",
+          "o": 1081.0,
+          "h": 1089.9,
+          "l": 1078.8,
+          "c": 1080.0
+        }
+      ]
+    },
+    {
+      "symbol": "ATGL",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 522.2,
+      "change_pct": -2.14,
+      "volume_ratio": 0.42,
+      "volume_confirmed": false,
+      "turnover_cr": 18.3,
+      "rsi14": 27.2,
+      "atr14": 11.47,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "09 Dec",
+          "o": 546.15,
+          "h": 548.85,
+          "l": 541.05,
+          "c": 543.55
+        },
+        {
+          "d": "10 Dec",
+          "o": 545.0,
+          "h": 547.95,
+          "l": 538.0,
+          "c": 539.65
+        },
+        {
+          "d": "11 Dec",
+          "o": 536.1,
+          "h": 539.3,
+          "l": 532.15,
+          "c": 538.1
+        },
+        {
+          "d": "14 Dec",
+          "o": 541.5,
+          "h": 544.5,
+          "l": 531.3,
+          "c": 533.6
+        },
+        {
+          "d": "16 Dec",
+          "o": 525.0,
+          "h": 532.85,
+          "l": 521.55,
+          "c": 522.2
+        }
+      ]
+    },
+    {
+      "symbol": "IRCON",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 104.92,
+      "change_pct": -0.61,
+      "volume_ratio": 0.16,
+      "volume_confirmed": false,
+      "turnover_cr": 18.1,
+      "rsi14": 42.7,
+      "atr14": 3.14,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "10 Dec",
+          "o": 107.9,
+          "h": 111.58,
+          "l": 107.0,
+          "c": 108.02
+        },
+        {
+          "d": "11 Dec",
+          "o": 107.5,
+          "h": 108.25,
+          "l": 106.15,
+          "c": 107.28
+        },
+        {
+          "d": "14 Dec",
+          "o": 108.0,
+          "h": 108.87,
+          "l": 106.25,
+          "c": 106.47
+        },
+        {
+          "d": "15 Dec",
+          "o": 106.8,
+          "h": 107.09,
+          "l": 104.95,
+          "c": 105.56
+        },
+        {
+          "d": "16 Dec",
+          "o": 105.1,
+          "h": 106.35,
+          "l": 104.83,
+          "c": 104.92
+        }
+      ]
+    },
+    {
+      "symbol": "NCC",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 118.21,
+      "change_pct": -0.08,
+      "volume_ratio": 0.12,
+      "volume_confirmed": false,
+      "turnover_cr": 16.95,
+      "rsi14": 32.6,
+      "atr14": 3.49,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "10 Dec",
+          "o": 124.07,
+          "h": 127.16,
+          "l": 122.5,
+          "c": 122.8
+        },
+        {
+          "d": "11 Dec",
+          "o": 122.0,
+          "h": 122.3,
+          "l": 120.15,
+          "c": 120.53
+        },
+        {
+          "d": "14 Dec",
+          "o": 121.56,
+          "h": 123.28,
+          "l": 118.5,
+          "c": 119.01
+        },
+        {
+          "d": "15 Dec",
+          "o": 119.8,
+          "h": 120.37,
+          "l": 117.7,
+          "c": 118.3
+        },
+        {
+          "d": "16 Dec",
+          "o": 117.9,
+          "h": 119.49,
+          "l": 117.9,
+          "c": 118.21
+        }
+      ]
+    },
+    {
+      "symbol": "ARE&M",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 721.4,
+      "change_pct": -0.69,
+      "volume_ratio": 0.15,
+      "volume_confirmed": false,
+      "turnover_cr": 16.38,
+      "rsi14": 46.1,
+      "atr14": 15.15,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "10 Dec",
+          "o": 720.3,
+          "h": 725.0,
+          "l": 711.1,
+          "c": 713.75
+        },
+        {
+          "d": "11 Dec",
+          "o": 712.05,
+          "h": 717.6,
+          "l": 706.0,
+          "c": 716.2
+        },
+        {
+          "d": "14 Dec",
+          "o": 716.2,
+          "h": 739.0,
+          "l": 716.2,
+          "c": 728.2
+        },
+        {
+          "d": "15 Dec",
+          "o": 731.85,
+          "h": 738.85,
+          "l": 721.0,
+          "c": 726.4
+        },
+        {
+          "d": "16 Dec",
+          "o": 723.5,
+          "h": 728.8,
+          "l": 720.55,
+          "c": 721.4
+        }
+      ]
+    },
+    {
+      "symbol": "ABFRL",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 34.22,
+      "change_pct": -1.84,
+      "volume_ratio": 0.08,
+      "volume_confirmed": false,
+      "turnover_cr": 15.01,
+      "rsi14": 27.7,
+      "atr14": 1.37,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "09 Dec",
+          "o": 38.21,
+          "h": 38.49,
+          "l": 37.81,
+          "c": 37.93
+        },
+        {
+          "d": "10 Dec",
+          "o": 37.93,
+          "h": 38.3,
+          "l": 37.26,
+          "c": 37.4
+        },
+        {
+          "d": "11 Dec",
+          "o": 37.19,
+          "h": 37.2,
+          "l": 36.2,
+          "c": 36.33
+        },
+        {
+          "d": "14 Dec",
+          "o": 36.7,
+          "h": 36.78,
+          "l": 34.81,
+          "c": 34.86
+        },
+        {
+          "d": "16 Dec",
+          "o": 34.51,
+          "h": 34.9,
+          "l": 34.15,
+          "c": 34.22
+        }
+      ]
+    },
+    {
+      "symbol": "RAILTEL",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 232.36,
+      "change_pct": -0.98,
+      "volume_ratio": 0.18,
+      "volume_confirmed": false,
+      "turnover_cr": 14.57,
+      "rsi14": 36.9,
+      "atr14": 8.43,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "10 Dec",
+          "o": 246.95,
+          "h": 251.9,
+          "l": 242.21,
+          "c": 242.95
+        },
+        {
+          "d": "11 Dec",
+          "o": 240.31,
+          "h": 253.29,
+          "l": 238.55,
+          "c": 242.97
+        },
+        {
+          "d": "14 Dec",
+          "o": 245.0,
+          "h": 247.78,
+          "l": 241.51,
+          "c": 241.93
+        },
+        {
+          "d": "15 Dec",
+          "o": 243.0,
+          "h": 243.6,
+          "l": 232.67,
+          "c": 234.66
+        },
+        {
+          "d": "16 Dec",
+          "o": 231.91,
+          "h": 235.11,
+          "l": 231.8,
+          "c": 232.36
+        }
+      ]
+    },
+    {
+      "symbol": "ELECON",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 428.05,
+      "change_pct": -0.56,
+      "volume_ratio": 0.09,
+      "volume_confirmed": false,
+      "turnover_cr": 14.07,
+      "rsi14": 42.5,
+      "atr14": 15.01,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "10 Dec",
+          "o": 449.8,
+          "h": 480.0,
+          "l": 436.1,
+          "c": 440.05
+        },
+        {
+          "d": "11 Dec",
+          "o": 439.05,
+          "h": 443.65,
+          "l": 434.2,
+          "c": 437.85
+        },
+        {
+          "d": "14 Dec",
+          "o": 438.35,
+          "h": 446.4,
+          "l": 433.05,
+          "c": 435.1
+        },
+        {
+          "d": "15 Dec",
+          "o": 435.95,
+          "h": 437.45,
+          "l": 427.0,
+          "c": 430.45
+        },
+        {
+          "d": "16 Dec",
+          "o": 428.1,
+          "h": 434.6,
+          "l": 426.65,
+          "c": 428.05
+        }
+      ]
+    },
+    {
+      "symbol": "JMFINANCIL",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 109.06,
+      "change_pct": -1.03,
+      "volume_ratio": 0.2,
+      "volume_confirmed": false,
+      "turnover_cr": 14.03,
+      "rsi14": 43.4,
+      "atr14": 3.08,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "09 Dec",
+          "o": 108.31,
+          "h": 109.67,
+          "l": 107.9,
+          "c": 108.63
+        },
+        {
+          "d": "10 Dec",
+          "o": 108.5,
+          "h": 109.44,
+          "l": 106.85,
+          "c": 108.18
+        },
+        {
+          "d": "11 Dec",
+          "o": 107.75,
+          "h": 110.9,
+          "l": 106.0,
+          "c": 109.79
+        },
+        {
+          "d": "14 Dec",
+          "o": 110.0,
+          "h": 111.98,
+          "l": 107.99,
+          "c": 110.2
+        },
+        {
+          "d": "16 Dec",
+          "o": 109.5,
+          "h": 111.0,
+          "l": 109.03,
+          "c": 109.06
+        }
+      ]
+    },
+    {
+      "symbol": "PCBL",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 258.6,
+      "change_pct": -2.05,
+      "volume_ratio": 0.2,
+      "volume_confirmed": false,
+      "turnover_cr": 13.66,
+      "rsi14": 38.9,
+      "atr14": 9.32,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "09 Dec",
+          "o": 281.95,
+          "h": 285.3,
+          "l": 273.6,
+          "c": 274.6
+        },
+        {
+          "d": "10 Dec",
+          "o": 275.2,
+          "h": 277.0,
+          "l": 271.0,
+          "c": 271.5
+        },
+        {
+          "d": "11 Dec",
+          "o": 269.8,
+          "h": 271.5,
+          "l": 264.95,
+          "c": 269.5
+        },
+        {
+          "d": "14 Dec",
+          "o": 271.0,
+          "h": 273.4,
+          "l": 263.0,
+          "c": 264.0
+        },
+        {
+          "d": "16 Dec",
+          "o": 259.95,
+          "h": 262.9,
+          "l": 258.1,
+          "c": 258.6
+        }
+      ]
+    },
+    {
+      "symbol": "BLUEJET",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 482.0,
+      "change_pct": -2.2,
+      "volume_ratio": 0.17,
+      "volume_confirmed": false,
+      "turnover_cr": 12.79,
+      "rsi14": 38.4,
+      "atr14": 18.16,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "09 Dec",
+          "o": 509.0,
+          "h": 509.7,
+          "l": 497.0,
+          "c": 498.2
+        },
+        {
+          "d": "10 Dec",
+          "o": 497.0,
+          "h": 515.5,
+          "l": 496.0,
+          "c": 507.8
+        },
+        {
+          "d": "11 Dec",
+          "o": 505.0,
+          "h": 506.9,
+          "l": 495.0,
+          "c": 498.55
+        },
+        {
+          "d": "14 Dec",
+          "o": 499.0,
+          "h": 504.4,
+          "l": 491.6,
+          "c": 492.85
+        },
+        {
+          "d": "16 Dec",
+          "o": 480.0,
+          "h": 492.0,
+          "l": 480.0,
+          "c": 482.0
+        }
+      ]
+    },
+    {
+      "symbol": "KPIL",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 1294.0,
+      "change_pct": -0.48,
+      "volume_ratio": 0.31,
+      "volume_confirmed": false,
+      "turnover_cr": 12.0,
+      "rsi14": 36.9,
+      "atr14": 33.29,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "09 Dec",
+          "o": 1323.1,
+          "h": 1347.8,
+          "l": 1315.9,
+          "c": 1321.7
+        },
+        {
+          "d": "10 Dec",
+          "o": 1325.8,
+          "h": 1351.3,
+          "l": 1317.0,
+          "c": 1319.9
+        },
+        {
+          "d": "11 Dec",
+          "o": 1315.1,
+          "h": 1315.6,
+          "l": 1300.0,
+          "c": 1303.4
+        },
+        {
+          "d": "14 Dec",
+          "o": 1309.0,
+          "h": 1329.9,
+          "l": 1292.1,
+          "c": 1300.3
+        },
+        {
+          "d": "16 Dec",
+          "o": 1285.0,
+          "h": 1312.0,
+          "l": 1285.0,
+          "c": 1294.0
+        }
+      ]
+    },
+    {
+      "symbol": "JBMA",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 449.05,
+      "change_pct": -1.01,
+      "volume_ratio": 0.33,
+      "volume_confirmed": false,
+      "turnover_cr": 10.61,
+      "rsi14": 28.3,
+      "atr14": 11.95,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "10 Dec",
+          "o": 473.5,
+          "h": 476.9,
+          "l": 465.4,
+          "c": 466.5
+        },
+        {
+          "d": "11 Dec",
+          "o": 462.0,
+          "h": 469.05,
+          "l": 460.0,
+          "c": 466.4
+        },
+        {
+          "d": "14 Dec",
+          "o": 469.5,
+          "h": 471.2,
+          "l": 460.0,
+          "c": 460.5
+        },
+        {
+          "d": "15 Dec",
+          "o": 460.6,
+          "h": 465.65,
+          "l": 452.0,
+          "c": 453.65
+        },
+        {
+          "d": "16 Dec",
+          "o": 453.0,
+          "h": 457.5,
+          "l": 449.0,
+          "c": 449.05
+        }
+      ]
+    },
+    {
+      "symbol": "JUBLINGREA",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 565.4,
+      "change_pct": -1.97,
+      "volume_ratio": 0.25,
+      "volume_confirmed": false,
+      "turnover_cr": 10.37,
+      "rsi14": 39.8,
+      "atr14": 17.26,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "09 Dec",
+          "o": 599.9,
+          "h": 604.25,
+          "l": 587.5,
+          "c": 594.65
+        },
+        {
+          "d": "10 Dec",
+          "o": 594.05,
+          "h": 603.0,
+          "l": 587.85,
+          "c": 595.55
+        },
+        {
+          "d": "11 Dec",
+          "o": 590.4,
+          "h": 594.0,
+          "l": 577.1,
+          "c": 579.65
+        },
+        {
+          "d": "14 Dec",
+          "o": 583.0,
+          "h": 585.9,
+          "l": 571.05,
+          "c": 576.75
+        },
+        {
+          "d": "16 Dec",
+          "o": 568.75,
+          "h": 573.2,
+          "l": 565.0,
+          "c": 565.4
+        }
+      ]
+    },
+    {
+      "symbol": "CANFINHOME",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 756.2,
+      "change_pct": -1.29,
+      "volume_ratio": 0.09,
+      "volume_confirmed": false,
+      "turnover_cr": 8.81,
+      "rsi14": 44.4,
+      "atr14": 18.05,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "09 Dec",
+          "o": 778.95,
+          "h": 781.95,
+          "l": 770.1,
+          "c": 774.45
+        },
+        {
+          "d": "10 Dec",
+          "o": 770.6,
+          "h": 771.95,
+          "l": 757.5,
+          "c": 764.55
+        },
+        {
+          "d": "11 Dec",
+          "o": 760.9,
+          "h": 775.0,
+          "l": 753.15,
+          "c": 764.2
+        },
+        {
+          "d": "14 Dec",
+          "o": 767.75,
+          "h": 772.85,
+          "l": 762.05,
+          "c": 766.05
+        },
+        {
+          "d": "16 Dec",
+          "o": 760.0,
+          "h": 764.75,
+          "l": 755.0,
+          "c": 756.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSLNISP",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 35.67,
+      "change_pct": -0.53,
+      "volume_ratio": 0.32,
+      "volume_confirmed": false,
+      "turnover_cr": 7.47,
+      "rsi14": 26.1,
+      "atr14": 0.8,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "10 Dec",
+          "o": 36.9,
+          "h": 36.94,
+          "l": 36.45,
+          "c": 36.61
+        },
+        {
+          "d": "11 Dec",
+          "o": 36.51,
+          "h": 36.97,
+          "l": 36.2,
+          "c": 36.65
+        },
+        {
+          "d": "14 Dec",
+          "o": 36.97,
+          "h": 36.97,
+          "l": 36.02,
+          "c": 36.13
+        },
+        {
+          "d": "15 Dec",
+          "o": 36.24,
+          "h": 36.35,
+          "l": 35.7,
+          "c": 35.86
+        },
+        {
+          "d": "16 Dec",
+          "o": 35.71,
+          "h": 36.01,
+          "l": 35.61,
+          "c": 35.67
+        }
+      ]
+    },
+    {
+      "symbol": "NAVA",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 528.05,
+      "change_pct": -1.5,
+      "volume_ratio": 0.26,
+      "volume_confirmed": false,
+      "turnover_cr": 7.42,
+      "rsi14": 44.5,
+      "atr14": 16.86,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "09 Dec",
+          "o": 539.8,
+          "h": 556.9,
+          "l": 538.1,
+          "c": 545.85
+        },
+        {
+          "d": "10 Dec",
+          "o": 548.0,
+          "h": 550.5,
+          "l": 536.45,
+          "c": 540.55
+        },
+        {
+          "d": "11 Dec",
+          "o": 539.0,
+          "h": 547.7,
+          "l": 535.1,
+          "c": 542.9
+        },
+        {
+          "d": "14 Dec",
+          "o": 545.55,
+          "h": 547.5,
+          "l": 535.0,
+          "c": 536.1
+        },
+        {
+          "d": "16 Dec",
+          "o": 532.0,
+          "h": 539.0,
+          "l": 527.0,
+          "c": 528.05
+        }
+      ]
+    },
+    {
+      "symbol": "ZYDUSWELL",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 422.25,
+      "change_pct": -1.24,
+      "volume_ratio": 0.17,
+      "volume_confirmed": false,
+      "turnover_cr": 4.35,
+      "rsi14": 29.7,
+      "atr14": 13.91,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "09 Dec",
+          "o": 455.65,
+          "h": 457.2,
+          "l": 445.0,
+          "c": 446.3
+        },
+        {
+          "d": "10 Dec",
+          "o": 446.6,
+          "h": 451.55,
+          "l": 439.3,
+          "c": 441.15
+        },
+        {
+          "d": "11 Dec",
+          "o": 439.0,
+          "h": 442.8,
+          "l": 428.35,
+          "c": 430.05
+        },
+        {
+          "d": "14 Dec",
+          "o": 432.6,
+          "h": 439.6,
+          "l": 425.95,
+          "c": 427.55
+        },
+        {
+          "d": "16 Dec",
+          "o": 421.6,
+          "h": 427.25,
+          "l": 421.6,
+          "c": 422.25
+        }
+      ]
+    },
+    {
+      "symbol": "AIIL",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 523.55,
+      "change_pct": -0.65,
+      "volume_ratio": 0.72,
+      "volume_confirmed": false,
+      "turnover_cr": 3.78,
+      "rsi14": 38.8,
+      "atr14": 15.92,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "09 Dec",
+          "o": 558.8,
+          "h": 561.75,
+          "l": 546.9,
+          "c": 548.7
+        },
+        {
+          "d": "10 Dec",
+          "o": 547.0,
+          "h": 553.0,
+          "l": 532.0,
+          "c": 534.75
+        },
+        {
+          "d": "11 Dec",
+          "o": 532.45,
+          "h": 539.7,
+          "l": 525.2,
+          "c": 534.8
+        },
+        {
+          "d": "14 Dec",
+          "o": 535.0,
+          "h": 538.3,
+          "l": 522.1,
+          "c": 526.95
+        },
+        {
+          "d": "16 Dec",
+          "o": 526.3,
+          "h": 531.0,
+          "l": 522.4,
+          "c": 523.55
+        }
+      ]
+    },
+    {
+      "symbol": "TRAVELFOOD",
+      "tier": "BROADER",
+      "pattern": "inverted-hammer",
+      "pattern_name": "Inverted Hammer",
+      "direction": "bullish",
+      "close": 1108.7,
+      "change_pct": -0.57,
+      "volume_ratio": 0.16,
+      "volume_confirmed": false,
+      "turnover_cr": 2.44,
+      "rsi14": 37.2,
+      "atr14": 28.87,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "09 Dec",
+          "o": 1127.0,
+          "h": 1133.8,
+          "l": 1116.5,
+          "c": 1127.6
+        },
+        {
+          "d": "10 Dec",
+          "o": 1127.6,
+          "h": 1137.0,
+          "l": 1118.6,
+          "c": 1129.7
+        },
+        {
+          "d": "11 Dec",
+          "o": 1129.0,
+          "h": 1143.9,
+          "l": 1105.0,
+          "c": 1132.8
+        },
+        {
+          "d": "14 Dec",
+          "o": 1132.8,
+          "h": 1147.0,
+          "l": 1109.3,
+          "c": 1115.1
+        },
+        {
+          "d": "16 Dec",
+          "o": 1114.0,
+          "h": 1130.0,
+          "l": 1108.1,
+          "c": 1108.7
         }
       ]
     }
