@@ -1,15 +1,15 @@
 {
   "session_date": "2026-12-16",
-  "generated_at": "2026-12-16T10:16:50.118304+05:30",
+  "generated_at": "2026-12-16T11:39:24.121441+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
   "symbols_scanned": 499,
   "symbols_requested": 500,
   "symbols_missing": [
-    "AMBER"
+    "ASTERDM"
   ],
   "min_turnover_cr": 2.0,
-  "total_signals": 260,
+  "total_signals": 232,
   "pattern": "piercing-pattern",
   "pattern_name": "Piercing Pattern",
   "direction": "bullish",
@@ -17,55 +17,55 @@
   "truncated": false,
   "signals": [
     {
-      "symbol": "JINDALSTEL",
-      "tier": "NIFTY 100",
+      "symbol": "TATASTEEL",
+      "tier": "NIFTY 50",
       "pattern": "piercing-pattern",
       "pattern_name": "Piercing Pattern",
       "direction": "bullish",
-      "close": 1113.2,
-      "change_pct": 1.16,
-      "volume_ratio": 0.23,
+      "close": 161.78,
+      "change_pct": 1.11,
+      "volume_ratio": 0.38,
       "volume_confirmed": false,
-      "turnover_cr": 91.95,
-      "rsi14": 48.4,
-      "atr14": 28.44,
-      "above_sma50": true,
+      "turnover_cr": 446.75,
+      "rsi14": 39.9,
+      "atr14": 3.91,
+      "above_sma50": false,
       "strength": "unconfirmed",
       "bars": [
         {
-          "d": "09 Dec",
-          "o": 1146.9,
-          "h": 1151.9,
-          "l": 1138.3,
-          "c": 1148.5
-        },
-        {
           "d": "10 Dec",
-          "o": 1148.0,
-          "h": 1148.0,
-          "l": 1116.9,
-          "c": 1122.3
+          "o": 163.75,
+          "h": 164.0,
+          "l": 161.38,
+          "c": 162.16
         },
         {
           "d": "11 Dec",
-          "o": 1114.7,
-          "h": 1114.7,
-          "l": 1092.9,
-          "c": 1109.0
+          "o": 160.54,
+          "h": 161.5,
+          "l": 159.5,
+          "c": 161.3
         },
         {
           "d": "14 Dec",
-          "o": 1115.0,
-          "h": 1117.7,
-          "l": 1091.1,
-          "c": 1100.4
+          "o": 162.27,
+          "h": 162.98,
+          "l": 160.34,
+          "c": 161.0
+        },
+        {
+          "d": "15 Dec",
+          "o": 162.0,
+          "h": 162.09,
+          "l": 159.95,
+          "c": 160.0
         },
         {
           "d": "16 Dec",
-          "o": 1090.0,
-          "h": 1114.6,
-          "l": 1087.9,
-          "c": 1113.2
+          "o": 159.9,
+          "h": 163.3,
+          "l": 159.75,
+          "c": 161.78
         }
       ]
     }

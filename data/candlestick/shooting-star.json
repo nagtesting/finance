@@ -1,139 +1,33 @@
 {
   "session_date": "2026-12-16",
-  "generated_at": "2026-12-16T10:16:50.118304+05:30",
+  "generated_at": "2026-12-16T11:39:24.121441+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
   "symbols_scanned": 499,
   "symbols_requested": 500,
   "symbols_missing": [
-    "AMBER"
+    "ASTERDM"
   ],
   "min_turnover_cr": 2.0,
-  "total_signals": 260,
+  "total_signals": 232,
   "pattern": "shooting-star",
   "pattern_name": "Shooting Star",
   "direction": "bearish",
-  "count": 6,
+  "count": 3,
   "truncated": false,
   "signals": [
-    {
-      "symbol": "HINDALCO",
-      "tier": "NIFTY 50",
-      "pattern": "shooting-star",
-      "pattern_name": "Shooting Star",
-      "direction": "bearish",
-      "close": 927.8,
-      "change_pct": 0.42,
-      "volume_ratio": 0.18,
-      "volume_confirmed": false,
-      "turnover_cr": 605.98,
-      "rsi14": 52.6,
-      "atr14": 20.66,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "10 Dec",
-          "o": 926.0,
-          "h": 928.2,
-          "l": 910.4,
-          "c": 910.4
-        },
-        {
-          "d": "11 Dec",
-          "o": 899.0,
-          "h": 910.95,
-          "l": 891.45,
-          "c": 905.45
-        },
-        {
-          "d": "14 Dec",
-          "o": 910.0,
-          "h": 928.05,
-          "l": 909.0,
-          "c": 924.7
-        },
-        {
-          "d": "15 Dec",
-          "o": 919.85,
-          "h": 930.6,
-          "l": 911.25,
-          "c": 923.95
-        },
-        {
-          "d": "16 Dec",
-          "o": 924.0,
-          "h": 932.5,
-          "l": 924.0,
-          "c": 927.8
-        }
-      ]
-    },
-    {
-      "symbol": "CUMMINSIND",
-      "tier": "NIFTY 100",
-      "pattern": "shooting-star",
-      "pattern_name": "Shooting Star",
-      "direction": "bearish",
-      "close": 4272.7,
-      "change_pct": 0.75,
-      "volume_ratio": 0.08,
-      "volume_confirmed": false,
-      "turnover_cr": 233.54,
-      "rsi14": 48.6,
-      "atr14": 120.51,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "09 Dec",
-          "o": 4298.9,
-          "h": 4325.0,
-          "l": 4272.9,
-          "c": 4295.0
-        },
-        {
-          "d": "10 Dec",
-          "o": 4295.0,
-          "h": 4379.0,
-          "l": 4226.0,
-          "c": 4227.9
-        },
-        {
-          "d": "11 Dec",
-          "o": 4170.0,
-          "h": 4270.8,
-          "l": 4158.0,
-          "c": 4251.0
-        },
-        {
-          "d": "14 Dec",
-          "o": 4265.7,
-          "h": 4300.8,
-          "l": 4217.2,
-          "c": 4241.0
-        },
-        {
-          "d": "16 Dec",
-          "o": 4300.0,
-          "h": 4349.5,
-          "l": 4270.0,
-          "c": 4272.7
-        }
-      ]
-    },
     {
       "symbol": "ABB",
       "tier": "NIFTY 100",
       "pattern": "shooting-star",
       "pattern_name": "Shooting Star",
       "direction": "bearish",
-      "close": 7463.0,
-      "change_pct": 0.57,
-      "volume_ratio": 0.37,
+      "close": 7436.0,
+      "change_pct": 0.21,
+      "volume_ratio": 0.51,
       "volume_confirmed": false,
       "turnover_cr": 168.15,
-      "rsi14": 61.6,
+      "rsi14": 60.7,
       "atr14": 187.87,
       "above_sma50": true,
       "strength": "unconfirmed",
@@ -170,61 +64,8 @@
           "d": "16 Dec",
           "o": 7434.0,
           "h": 7625.0,
-          "l": 7430.0,
-          "c": 7463.0
-        }
-      ]
-    },
-    {
-      "symbol": "BALKRISIND",
-      "tier": "BROADER",
-      "pattern": "shooting-star",
-      "pattern_name": "Shooting Star",
-      "direction": "bearish",
-      "close": 2398.2,
-      "change_pct": 0.22,
-      "volume_ratio": 0.14,
-      "volume_confirmed": false,
-      "turnover_cr": 28.75,
-      "rsi14": 59.7,
-      "atr14": 60.14,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "09 Dec",
-          "o": 2354.0,
-          "h": 2375.0,
-          "l": 2323.2,
-          "c": 2334.6
-        },
-        {
-          "d": "10 Dec",
-          "o": 2330.0,
-          "h": 2342.9,
-          "l": 2302.4,
-          "c": 2308.6
-        },
-        {
-          "d": "11 Dec",
-          "o": 2300.0,
-          "h": 2364.6,
-          "l": 2292.1,
-          "c": 2357.0
-        },
-        {
-          "d": "14 Dec",
-          "o": 2380.0,
-          "h": 2428.6,
-          "l": 2360.2,
-          "c": 2393.0
-        },
-        {
-          "d": "16 Dec",
-          "o": 2402.3,
-          "h": 2408.4,
-          "l": 2392.5,
-          "c": 2398.2
+          "l": 7423.5,
+          "c": 7436.0
         }
       ]
     },
@@ -234,12 +75,12 @@
       "pattern": "shooting-star",
       "pattern_name": "Shooting Star",
       "direction": "bearish",
-      "close": 1112.7,
-      "change_pct": 1.26,
-      "volume_ratio": 0.7,
+      "close": 1111.7,
+      "change_pct": 1.16,
+      "volume_ratio": 0.85,
       "volume_confirmed": false,
       "turnover_cr": 14.18,
-      "rsi14": 62.0,
+      "rsi14": 61.8,
       "atr14": 38.84,
       "above_sma50": true,
       "strength": "unconfirmed",
@@ -277,7 +118,7 @@
           "o": 1104.0,
           "h": 1124.0,
           "l": 1103.0,
-          "c": 1112.7
+          "c": 1111.7
         }
       ]
     },
@@ -287,12 +128,12 @@
       "pattern": "shooting-star",
       "pattern_name": "Shooting Star",
       "direction": "bearish",
-      "close": 798.5,
-      "change_pct": 0.57,
-      "volume_ratio": 0.1,
+      "close": 796.5,
+      "change_pct": 0.31,
+      "volume_ratio": 0.13,
       "volume_confirmed": false,
       "turnover_cr": 5.48,
-      "rsi14": 58.7,
+      "rsi14": 58.1,
       "atr14": 26.09,
       "above_sma50": true,
       "strength": "unconfirmed",
@@ -330,7 +171,7 @@
           "o": 797.0,
           "h": 808.85,
           "l": 795.8,
-          "c": 798.5
+          "c": 796.5
         }
       ]
     }

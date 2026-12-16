@@ -1,15 +1,15 @@
 {
   "session_date": "2026-12-16",
-  "generated_at": "2026-12-16T10:16:50.118304+05:30",
+  "generated_at": "2026-12-16T11:39:24.121441+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
   "symbols_scanned": 499,
   "symbols_requested": 500,
   "symbols_missing": [
-    "AMBER"
+    "ASTERDM"
   ],
   "min_turnover_cr": 2.0,
-  "total_signals": 260,
+  "total_signals": 232,
   "pattern": "three-black-crows",
   "pattern_name": "Three Black Crows",
   "direction": "bearish",

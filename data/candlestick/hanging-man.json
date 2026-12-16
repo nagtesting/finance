@@ -1,73 +1,19 @@
 {
   "session_date": "2026-12-16",
-  "generated_at": "2026-12-16T10:16:50.118304+05:30",
+  "generated_at": "2026-12-16T11:39:24.121441+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
   "symbols_scanned": 499,
   "symbols_requested": 500,
   "symbols_missing": [
-    "AMBER"
+    "ASTERDM"
   ],
   "min_turnover_cr": 2.0,
-  "total_signals": 260,
+  "total_signals": 232,
   "pattern": "hanging-man",
   "pattern_name": "Hanging Man",
   "direction": "bearish",
-  "count": 1,
+  "count": 0,
   "truncated": false,
-  "signals": [
-    {
-      "symbol": "SAILIFE",
-      "tier": "BROADER",
-      "pattern": "hanging-man",
-      "pattern_name": "Hanging Man",
-      "direction": "bearish",
-      "close": 2077.8,
-      "change_pct": 2.38,
-      "volume_ratio": 0.22,
-      "volume_confirmed": false,
-      "turnover_cr": 122.89,
-      "rsi14": 77.4,
-      "atr14": 62.6,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "09 Dec",
-          "o": 2004.7,
-          "h": 2031.3,
-          "l": 1984.6,
-          "c": 2004.2
-        },
-        {
-          "d": "10 Dec",
-          "o": 1990.1,
-          "h": 2050.0,
-          "l": 1985.3,
-          "c": 2031.9
-        },
-        {
-          "d": "11 Dec",
-          "o": 2020.0,
-          "h": 2050.0,
-          "l": 2003.9,
-          "c": 2014.2
-        },
-        {
-          "d": "14 Dec",
-          "o": 2037.2,
-          "h": 2059.0,
-          "l": 2013.8,
-          "c": 2029.5
-        },
-        {
-          "d": "16 Dec",
-          "o": 2075.0,
-          "h": 2079.9,
-          "l": 2049.0,
-          "c": 2077.8
-        }
-      ]
-    }
-  ]
+  "signals": []
 }
