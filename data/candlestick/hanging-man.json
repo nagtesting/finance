@@ -1,19 +1,71 @@
 {
-  "session_date": "2026-12-16",
-  "generated_at": "2026-12-16T11:39:24.121441+05:30",
+  "session_date": "2026-12-17",
+  "generated_at": "2026-12-17T22:10:18.981049+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
-  "symbols_scanned": 499,
+  "symbols_scanned": 500,
   "symbols_requested": 500,
-  "symbols_missing": [
-    "ASTERDM"
-  ],
+  "symbols_missing": [],
   "min_turnover_cr": 2.0,
-  "total_signals": 232,
+  "total_signals": 192,
   "pattern": "hanging-man",
   "pattern_name": "Hanging Man",
   "direction": "bearish",
-  "count": 0,
+  "count": 1,
   "truncated": false,
-  "signals": []
+  "signals": [
+    {
+      "symbol": "KPRMILL",
+      "tier": "BROADER",
+      "pattern": "hanging-man",
+      "pattern_name": "Hanging Man",
+      "direction": "bearish",
+      "close": 1258.2,
+      "change_pct": 1.32,
+      "volume_ratio": 1.12,
+      "volume_confirmed": false,
+      "turnover_cr": 51.33,
+      "rsi14": 66.2,
+      "atr14": 39.74,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "11 Dec",
+          "o": 1245.4,
+          "h": 1250.0,
+          "l": 1215.0,
+          "c": 1241.2
+        },
+        {
+          "d": "14 Dec",
+          "o": 1259.9,
+          "h": 1274.5,
+          "l": 1239.1,
+          "c": 1249.0
+        },
+        {
+          "d": "15 Dec",
+          "o": 1271.1,
+          "h": 1273.9,
+          "l": 1229.0,
+          "c": 1237.8
+        },
+        {
+          "d": "16 Dec",
+          "o": 1242.0,
+          "h": 1246.0,
+          "l": 1207.7,
+          "c": 1241.8
+        },
+        {
+          "d": "17 Dec",
+          "o": 1249.1,
+          "h": 1262.4,
+          "l": 1231.7,
+          "c": 1258.2
+        }
+      ]
+    }
+  ]
 }

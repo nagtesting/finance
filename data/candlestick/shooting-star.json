@@ -1,177 +1,69 @@
 {
-  "session_date": "2026-12-16",
-  "generated_at": "2026-12-16T11:39:24.121441+05:30",
+  "session_date": "2026-12-17",
+  "generated_at": "2026-12-17T22:10:18.981049+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
-  "symbols_scanned": 499,
+  "symbols_scanned": 500,
   "symbols_requested": 500,
-  "symbols_missing": [
-    "ASTERDM"
-  ],
+  "symbols_missing": [],
   "min_turnover_cr": 2.0,
-  "total_signals": 232,
+  "total_signals": 192,
   "pattern": "shooting-star",
   "pattern_name": "Shooting Star",
   "direction": "bearish",
-  "count": 3,
+  "count": 1,
   "truncated": false,
   "signals": [
     {
-      "symbol": "ABB",
-      "tier": "NIFTY 100",
-      "pattern": "shooting-star",
-      "pattern_name": "Shooting Star",
-      "direction": "bearish",
-      "close": 7436.0,
-      "change_pct": 0.21,
-      "volume_ratio": 0.51,
-      "volume_confirmed": false,
-      "turnover_cr": 168.15,
-      "rsi14": 60.7,
-      "atr14": 187.87,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "09 Dec",
-          "o": 7472.0,
-          "h": 7518.0,
-          "l": 7290.0,
-          "c": 7291.0
-        },
-        {
-          "d": "10 Dec",
-          "o": 7328.0,
-          "h": 7506.0,
-          "l": 7328.0,
-          "c": 7419.0
-        },
-        {
-          "d": "11 Dec",
-          "o": 7325.0,
-          "h": 7427.0,
-          "l": 7288.0,
-          "c": 7343.0
-        },
-        {
-          "d": "14 Dec",
-          "o": 7422.0,
-          "h": 7531.0,
-          "l": 7402.0,
-          "c": 7420.5
-        },
-        {
-          "d": "16 Dec",
-          "o": 7434.0,
-          "h": 7625.0,
-          "l": 7423.5,
-          "c": 7436.0
-        }
-      ]
-    },
-    {
-      "symbol": "GODREJIND",
+      "symbol": "PTCIL",
       "tier": "BROADER",
       "pattern": "shooting-star",
       "pattern_name": "Shooting Star",
       "direction": "bearish",
-      "close": 1111.7,
-      "change_pct": 1.16,
-      "volume_ratio": 0.85,
+      "close": 25475.0,
+      "change_pct": 0.83,
+      "volume_ratio": 0.64,
       "volume_confirmed": false,
-      "turnover_cr": 14.18,
-      "rsi14": 61.8,
-      "atr14": 38.84,
+      "turnover_cr": 70.39,
+      "rsi14": 53.9,
+      "atr14": 1061.11,
       "above_sma50": true,
       "strength": "unconfirmed",
       "bars": [
         {
-          "d": "10 Dec",
-          "o": 1065.0,
-          "h": 1099.0,
-          "l": 1061.0,
-          "c": 1072.0
-        },
-        {
           "d": "11 Dec",
-          "o": 1067.8,
-          "h": 1070.3,
-          "l": 1051.0,
-          "c": 1054.4
+          "o": 24145.0,
+          "h": 25220.0,
+          "l": 23980.0,
+          "c": 24950.0
         },
         {
           "d": "14 Dec",
-          "o": 1054.4,
-          "h": 1073.6,
-          "l": 1043.3,
-          "c": 1051.4
+          "o": 24945.0,
+          "h": 25295.0,
+          "l": 24860.0,
+          "c": 24980.0
         },
         {
           "d": "15 Dec",
-          "o": 1051.1,
-          "h": 1109.0,
-          "l": 1044.0,
-          "c": 1098.9
+          "o": 25010.0,
+          "h": 25290.0,
+          "l": 24240.0,
+          "c": 24875.0
         },
         {
           "d": "16 Dec",
-          "o": 1104.0,
-          "h": 1124.0,
-          "l": 1103.0,
-          "c": 1111.7
-        }
-      ]
-    },
-    {
-      "symbol": "FACT",
-      "tier": "BROADER",
-      "pattern": "shooting-star",
-      "pattern_name": "Shooting Star",
-      "direction": "bearish",
-      "close": 796.5,
-      "change_pct": 0.31,
-      "volume_ratio": 0.13,
-      "volume_confirmed": false,
-      "turnover_cr": 5.48,
-      "rsi14": 58.1,
-      "atr14": 26.09,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "09 Dec",
-          "o": 786.65,
-          "h": 792.3,
-          "l": 779.6,
-          "c": 781.45
+          "o": 24850.0,
+          "h": 25845.0,
+          "l": 24205.0,
+          "c": 25265.0
         },
         {
-          "d": "10 Dec",
-          "o": 781.45,
-          "h": 807.6,
-          "l": 780.0,
-          "c": 787.5
-        },
-        {
-          "d": "11 Dec",
-          "o": 779.05,
-          "h": 781.85,
-          "l": 773.15,
-          "c": 778.9
-        },
-        {
-          "d": "14 Dec",
-          "o": 778.9,
-          "h": 832.0,
-          "l": 778.15,
-          "c": 794.0
-        },
-        {
-          "d": "16 Dec",
-          "o": 797.0,
-          "h": 808.85,
-          "l": 795.8,
-          "c": 796.5
+          "d": "17 Dec",
+          "o": 25270.0,
+          "h": 25720.0,
+          "l": 25270.0,
+          "c": 25475.0
         }
       ]
     }
