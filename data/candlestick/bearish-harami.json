@@ -1,17 +1,19 @@
 {
   "session_date": "2026-12-17",
-  "generated_at": "2026-12-17T22:10:18.981049+05:30",
+  "generated_at": "2026-12-17T23:36:18.403252+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
-  "symbols_scanned": 500,
+  "symbols_scanned": 499,
   "symbols_requested": 500,
-  "symbols_missing": [],
+  "symbols_missing": [
+    "ASTERDM"
+  ],
   "min_turnover_cr": 2.0,
-  "total_signals": 192,
+  "total_signals": 191,
   "pattern": "bearish-harami",
   "pattern_name": "Bearish Harami",
   "direction": "bearish",
-  "count": 11,
+  "count": 10,
   "truncated": false,
   "signals": [
     {
@@ -382,59 +384,6 @@
           "h": 1446.8,
           "l": 1411.3,
           "c": 1421.3
-        }
-      ]
-    },
-    {
-      "symbol": "ASTERDM",
-      "tier": "BROADER",
-      "pattern": "bearish-harami",
-      "pattern_name": "Bearish Harami",
-      "direction": "bearish",
-      "close": 860.4,
-      "change_pct": -1.43,
-      "volume_ratio": 0.7,
-      "volume_confirmed": false,
-      "turnover_cr": 87.91,
-      "rsi14": 70.1,
-      "atr14": 26.58,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "11 Dec",
-          "o": 773.0,
-          "h": 797.95,
-          "l": 772.6,
-          "c": 793.55
-        },
-        {
-          "d": "14 Dec",
-          "o": 799.0,
-          "h": 832.85,
-          "l": 796.4,
-          "c": 825.75
-        },
-        {
-          "d": "15 Dec",
-          "o": 826.4,
-          "h": 859.7,
-          "l": 823.5,
-          "c": 856.1
-        },
-        {
-          "d": "16 Dec",
-          "o": 856.1,
-          "h": 885.0,
-          "l": 853.05,
-          "c": 872.85
-        },
-        {
-          "d": "17 Dec",
-          "o": 870.0,
-          "h": 872.75,
-          "l": 850.4,
-          "c": 860.4
         }
       ]
     },
