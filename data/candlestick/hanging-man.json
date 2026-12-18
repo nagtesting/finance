@@ -1,44 +1,247 @@
 {
-  "session_date": "2026-12-17",
-  "generated_at": "2026-12-17T23:36:18.403252+05:30",
+  "session_date": "2026-12-18",
+  "generated_at": "2026-12-18T21:50:08.512941+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
-  "symbols_scanned": 499,
+  "symbols_scanned": 500,
   "symbols_requested": 500,
-  "symbols_missing": [
-    "ASTERDM"
-  ],
+  "symbols_missing": [],
   "min_turnover_cr": 2.0,
-  "total_signals": 191,
+  "total_signals": 168,
   "pattern": "hanging-man",
   "pattern_name": "Hanging Man",
   "direction": "bearish",
-  "count": 1,
+  "count": 11,
   "truncated": false,
   "signals": [
+    {
+      "symbol": "COROMANDEL",
+      "tier": "BROADER",
+      "pattern": "hanging-man",
+      "pattern_name": "Hanging Man",
+      "direction": "bearish",
+      "close": 2120.0,
+      "change_pct": 1.17,
+      "volume_ratio": 3.46,
+      "volume_confirmed": true,
+      "turnover_cr": 39.33,
+      "rsi14": 65.6,
+      "atr14": 68.37,
+      "above_sma50": true,
+      "strength": "confirmed",
+      "bars": [
+        {
+          "d": "14 Dec",
+          "o": 2005.7,
+          "h": 2049.5,
+          "l": 1963.8,
+          "c": 2049.5
+        },
+        {
+          "d": "15 Dec",
+          "o": 2049.0,
+          "h": 2124.0,
+          "l": 2020.3,
+          "c": 2109.5
+        },
+        {
+          "d": "16 Dec",
+          "o": 2097.9,
+          "h": 2135.0,
+          "l": 2013.0,
+          "c": 2055.9
+        },
+        {
+          "d": "17 Dec",
+          "o": 2055.0,
+          "h": 2105.6,
+          "l": 2035.0,
+          "c": 2095.5
+        },
+        {
+          "d": "18 Dec",
+          "o": 2092.0,
+          "h": 2120.0,
+          "l": 2004.6,
+          "c": 2120.0
+        }
+      ]
+    },
+    {
+      "symbol": "MAXHEALTH",
+      "tier": "NIFTY 50",
+      "pattern": "hanging-man",
+      "pattern_name": "Hanging Man",
+      "direction": "bearish",
+      "close": 1142.9,
+      "change_pct": 1.41,
+      "volume_ratio": 0.85,
+      "volume_confirmed": false,
+      "turnover_cr": 233.13,
+      "rsi14": 71.2,
+      "atr14": 30.38,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "14 Dec",
+          "o": 1081.9,
+          "h": 1103.0,
+          "l": 1081.9,
+          "c": 1094.3
+        },
+        {
+          "d": "15 Dec",
+          "o": 1104.0,
+          "h": 1109.8,
+          "l": 1081.6,
+          "c": 1096.4
+        },
+        {
+          "d": "16 Dec",
+          "o": 1096.1,
+          "h": 1129.5,
+          "l": 1091.1,
+          "c": 1106.5
+        },
+        {
+          "d": "17 Dec",
+          "o": 1119.1,
+          "h": 1133.0,
+          "l": 1109.0,
+          "c": 1127.0
+        },
+        {
+          "d": "18 Dec",
+          "o": 1131.5,
+          "h": 1142.9,
+          "l": 1113.5,
+          "c": 1142.9
+        }
+      ]
+    },
+    {
+      "symbol": "ANGELONE",
+      "tier": "BROADER",
+      "pattern": "hanging-man",
+      "pattern_name": "Hanging Man",
+      "direction": "bearish",
+      "close": 402.7,
+      "change_pct": 1.03,
+      "volume_ratio": 0.52,
+      "volume_confirmed": false,
+      "turnover_cr": 310.33,
+      "rsi14": 68.2,
+      "atr14": 14.31,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "14 Dec",
+          "o": 390.0,
+          "h": 410.85,
+          "l": 386.2,
+          "c": 406.0
+        },
+        {
+          "d": "15 Dec",
+          "o": 407.25,
+          "h": 410.5,
+          "l": 396.75,
+          "c": 402.0
+        },
+        {
+          "d": "16 Dec",
+          "o": 400.0,
+          "h": 404.2,
+          "l": 391.8,
+          "c": 393.5
+        },
+        {
+          "d": "17 Dec",
+          "o": 393.75,
+          "h": 401.25,
+          "l": 389.3,
+          "c": 398.6
+        },
+        {
+          "d": "18 Dec",
+          "o": 400.0,
+          "h": 403.7,
+          "l": 393.65,
+          "c": 402.7
+        }
+      ]
+    },
+    {
+      "symbol": "SRF",
+      "tier": "BROADER",
+      "pattern": "hanging-man",
+      "pattern_name": "Hanging Man",
+      "direction": "bearish",
+      "close": 2666.5,
+      "change_pct": -0.06,
+      "volume_ratio": 1.01,
+      "volume_confirmed": false,
+      "turnover_cr": 66.01,
+      "rsi14": 59.7,
+      "atr14": 62.59,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "14 Dec",
+          "o": 2681.1,
+          "h": 2704.6,
+          "l": 2594.8,
+          "c": 2636.0
+        },
+        {
+          "d": "15 Dec",
+          "o": 2660.0,
+          "h": 2687.9,
+          "l": 2629.3,
+          "c": 2670.3
+        },
+        {
+          "d": "16 Dec",
+          "o": 2668.7,
+          "h": 2674.8,
+          "l": 2613.0,
+          "c": 2629.0
+        },
+        {
+          "d": "17 Dec",
+          "o": 2640.0,
+          "h": 2670.6,
+          "l": 2608.2,
+          "c": 2668.0
+        },
+        {
+          "d": "18 Dec",
+          "o": 2680.0,
+          "h": 2680.0,
+          "l": 2620.8,
+          "c": 2666.5
+        }
+      ]
+    },
     {
       "symbol": "KPRMILL",
       "tier": "BROADER",
       "pattern": "hanging-man",
       "pattern_name": "Hanging Man",
       "direction": "bearish",
-      "close": 1258.2,
-      "change_pct": 1.32,
-      "volume_ratio": 1.12,
+      "close": 1258.9,
+      "change_pct": 0.06,
+      "volume_ratio": 0.6,
       "volume_confirmed": false,
-      "turnover_cr": 51.33,
-      "rsi14": 66.2,
-      "atr14": 39.74,
+      "turnover_cr": 48.65,
+      "rsi14": 66.3,
+      "atr14": 38.94,
       "above_sma50": true,
       "strength": "unconfirmed",
       "bars": [
-        {
-          "d": "11 Dec",
-          "o": 1245.4,
-          "h": 1250.0,
-          "l": 1215.0,
-          "c": 1241.2
-        },
         {
           "d": "14 Dec",
           "o": 1259.9,
@@ -66,6 +269,331 @@
           "h": 1262.4,
           "l": 1231.7,
           "c": 1258.2
+        },
+        {
+          "d": "18 Dec",
+          "o": 1260.1,
+          "h": 1260.9,
+          "l": 1232.4,
+          "c": 1258.9
+        }
+      ]
+    },
+    {
+      "symbol": "MSUMI",
+      "tier": "BROADER",
+      "pattern": "hanging-man",
+      "pattern_name": "Hanging Man",
+      "direction": "bearish",
+      "close": 42.71,
+      "change_pct": 0.35,
+      "volume_ratio": 0.55,
+      "volume_confirmed": false,
+      "turnover_cr": 30.13,
+      "rsi14": 64.7,
+      "atr14": 1.16,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "14 Dec",
+          "o": 41.5,
+          "h": 42.83,
+          "l": 41.43,
+          "c": 42.56
+        },
+        {
+          "d": "15 Dec",
+          "o": 42.8,
+          "h": 43.05,
+          "l": 42.13,
+          "c": 42.86
+        },
+        {
+          "d": "16 Dec",
+          "o": 42.7,
+          "h": 43.07,
+          "l": 42.02,
+          "c": 42.51
+        },
+        {
+          "d": "17 Dec",
+          "o": 42.3,
+          "h": 42.7,
+          "l": 41.64,
+          "c": 42.56
+        },
+        {
+          "d": "18 Dec",
+          "o": 42.56,
+          "h": 42.8,
+          "l": 41.77,
+          "c": 42.71
+        }
+      ]
+    },
+    {
+      "symbol": "TRITURBINE",
+      "tier": "BROADER",
+      "pattern": "hanging-man",
+      "pattern_name": "Hanging Man",
+      "direction": "bearish",
+      "close": 485.4,
+      "change_pct": 0.88,
+      "volume_ratio": 0.26,
+      "volume_confirmed": false,
+      "turnover_cr": 29.26,
+      "rsi14": 56.0,
+      "atr14": 16.64,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "14 Dec",
+          "o": 461.05,
+          "h": 477.15,
+          "l": 461.05,
+          "c": 470.25
+        },
+        {
+          "d": "15 Dec",
+          "o": 473.95,
+          "h": 481.0,
+          "l": 459.5,
+          "c": 464.65
+        },
+        {
+          "d": "16 Dec",
+          "o": 465.0,
+          "h": 477.8,
+          "l": 463.8,
+          "c": 474.0
+        },
+        {
+          "d": "17 Dec",
+          "o": 476.0,
+          "h": 483.65,
+          "l": 474.35,
+          "c": 481.15
+        },
+        {
+          "d": "18 Dec",
+          "o": 484.35,
+          "h": 486.0,
+          "l": 477.5,
+          "c": 485.4
+        }
+      ]
+    },
+    {
+      "symbol": "AJANTPHARM",
+      "tier": "BROADER",
+      "pattern": "hanging-man",
+      "pattern_name": "Hanging Man",
+      "direction": "bearish",
+      "close": 3357.3,
+      "change_pct": 0.83,
+      "volume_ratio": 0.88,
+      "volume_confirmed": false,
+      "turnover_cr": 27.89,
+      "rsi14": 53.3,
+      "atr14": 82.56,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "14 Dec",
+          "o": 3307.9,
+          "h": 3415.0,
+          "l": 3307.9,
+          "c": 3337.9
+        },
+        {
+          "d": "15 Dec",
+          "o": 3345.8,
+          "h": 3389.0,
+          "l": 3322.0,
+          "c": 3342.2
+        },
+        {
+          "d": "16 Dec",
+          "o": 3345.0,
+          "h": 3376.2,
+          "l": 3262.0,
+          "c": 3284.7
+        },
+        {
+          "d": "17 Dec",
+          "o": 3270.0,
+          "h": 3344.6,
+          "l": 3236.7,
+          "c": 3329.7
+        },
+        {
+          "d": "18 Dec",
+          "o": 3345.9,
+          "h": 3365.0,
+          "l": 3313.0,
+          "c": 3357.3
+        }
+      ]
+    },
+    {
+      "symbol": "CHALET",
+      "tier": "BROADER",
+      "pattern": "hanging-man",
+      "pattern_name": "Hanging Man",
+      "direction": "bearish",
+      "close": 920.05,
+      "change_pct": 1.04,
+      "volume_ratio": 0.57,
+      "volume_confirmed": false,
+      "turnover_cr": 19.75,
+      "rsi14": 68.9,
+      "atr14": 24.11,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "14 Dec",
+          "o": 882.0,
+          "h": 911.85,
+          "l": 879.0,
+          "c": 886.15
+        },
+        {
+          "d": "15 Dec",
+          "o": 887.0,
+          "h": 891.55,
+          "l": 870.9,
+          "c": 879.9
+        },
+        {
+          "d": "16 Dec",
+          "o": 886.45,
+          "h": 886.45,
+          "l": 874.05,
+          "c": 880.9
+        },
+        {
+          "d": "17 Dec",
+          "o": 892.4,
+          "h": 915.0,
+          "l": 881.5,
+          "c": 910.6
+        },
+        {
+          "d": "18 Dec",
+          "o": 915.15,
+          "h": 922.0,
+          "l": 900.0,
+          "c": 920.05
+        }
+      ]
+    },
+    {
+      "symbol": "ABREL",
+      "tier": "BROADER",
+      "pattern": "hanging-man",
+      "pattern_name": "Hanging Man",
+      "direction": "bearish",
+      "close": 1263.6,
+      "change_pct": 0.06,
+      "volume_ratio": 0.55,
+      "volume_confirmed": false,
+      "turnover_cr": 17.37,
+      "rsi14": 57.7,
+      "atr14": 45.39,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "14 Dec",
+          "o": 1230.1,
+          "h": 1252.0,
+          "l": 1211.8,
+          "c": 1217.6
+        },
+        {
+          "d": "15 Dec",
+          "o": 1236.0,
+          "h": 1264.9,
+          "l": 1220.5,
+          "c": 1242.0
+        },
+        {
+          "d": "16 Dec",
+          "o": 1236.8,
+          "h": 1268.4,
+          "l": 1225.0,
+          "c": 1237.9
+        },
+        {
+          "d": "17 Dec",
+          "o": 1234.0,
+          "h": 1269.3,
+          "l": 1220.1,
+          "c": 1262.9
+        },
+        {
+          "d": "18 Dec",
+          "o": 1270.0,
+          "h": 1274.0,
+          "l": 1246.1,
+          "c": 1263.6
+        }
+      ]
+    },
+    {
+      "symbol": "BAYERCROP",
+      "tier": "BROADER",
+      "pattern": "hanging-man",
+      "pattern_name": "Hanging Man",
+      "direction": "bearish",
+      "close": 3445.0,
+      "change_pct": 0.37,
+      "volume_ratio": 0.46,
+      "volume_confirmed": false,
+      "turnover_cr": 8.49,
+      "rsi14": 58.1,
+      "atr14": 71.59,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "14 Dec",
+          "o": 3348.0,
+          "h": 3359.0,
+          "l": 3304.0,
+          "c": 3316.9
+        },
+        {
+          "d": "15 Dec",
+          "o": 3316.9,
+          "h": 3367.0,
+          "l": 3302.0,
+          "c": 3341.4
+        },
+        {
+          "d": "16 Dec",
+          "o": 3341.4,
+          "h": 3431.8,
+          "l": 3321.4,
+          "c": 3404.7
+        },
+        {
+          "d": "17 Dec",
+          "o": 3404.7,
+          "h": 3443.9,
+          "l": 3370.0,
+          "c": 3432.2
+        },
+        {
+          "d": "18 Dec",
+          "o": 3432.2,
+          "h": 3449.4,
+          "l": 3402.4,
+          "c": 3445.0
         }
       ]
     }

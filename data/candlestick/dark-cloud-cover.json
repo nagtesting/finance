@@ -1,19 +1,71 @@
 {
-  "session_date": "2026-12-17",
-  "generated_at": "2026-12-17T23:36:18.403252+05:30",
+  "session_date": "2026-12-18",
+  "generated_at": "2026-12-18T21:50:08.512941+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
-  "symbols_scanned": 499,
+  "symbols_scanned": 500,
   "symbols_requested": 500,
-  "symbols_missing": [
-    "ASTERDM"
-  ],
+  "symbols_missing": [],
   "min_turnover_cr": 2.0,
-  "total_signals": 191,
+  "total_signals": 168,
   "pattern": "dark-cloud-cover",
   "pattern_name": "Dark Cloud Cover",
   "direction": "bearish",
-  "count": 0,
+  "count": 1,
   "truncated": false,
-  "signals": []
+  "signals": [
+    {
+      "symbol": "SAILIFE",
+      "tier": "BROADER",
+      "pattern": "dark-cloud-cover",
+      "pattern_name": "Dark Cloud Cover",
+      "direction": "bearish",
+      "close": 2112.3,
+      "change_pct": -2.07,
+      "volume_ratio": 1.17,
+      "volume_confirmed": false,
+      "turnover_cr": 140.31,
+      "rsi14": 72.8,
+      "atr14": 69.21,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "14 Dec",
+          "o": 2037.2,
+          "h": 2059.0,
+          "l": 2013.8,
+          "c": 2029.5
+        },
+        {
+          "d": "15 Dec",
+          "o": 2050.0,
+          "h": 2100.0,
+          "l": 2024.0,
+          "c": 2076.3
+        },
+        {
+          "d": "16 Dec",
+          "o": 2075.0,
+          "h": 2097.8,
+          "l": 2049.0,
+          "c": 2068.8
+        },
+        {
+          "d": "17 Dec",
+          "o": 2070.0,
+          "h": 2168.7,
+          "l": 2045.7,
+          "c": 2157.0
+        },
+        {
+          "d": "18 Dec",
+          "o": 2171.0,
+          "h": 2184.0,
+          "l": 2093.5,
+          "c": 2112.3
+        }
+      ]
+    }
+  ]
 }
