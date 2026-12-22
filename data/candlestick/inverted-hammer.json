@@ -1,175 +1,69 @@
 {
-  "session_date": "2026-12-18",
-  "generated_at": "2026-12-18T23:25:19.017143+05:30",
+  "session_date": "2026-12-22",
+  "generated_at": "2026-12-22T23:05:43.277544+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
   "symbols_scanned": 500,
   "symbols_requested": 500,
   "symbols_missing": [],
   "min_turnover_cr": 2.0,
-  "total_signals": 168,
+  "total_signals": 159,
   "pattern": "inverted-hammer",
   "pattern_name": "Inverted Hammer",
   "direction": "bullish",
-  "count": 3,
+  "count": 1,
   "truncated": false,
   "signals": [
     {
-      "symbol": "MPHASIS",
+      "symbol": "SIGNATURE",
       "tier": "BROADER",
       "pattern": "inverted-hammer",
       "pattern_name": "Inverted Hammer",
       "direction": "bullish",
-      "close": 2394.6,
-      "change_pct": -0.84,
-      "volume_ratio": 2.39,
-      "volume_confirmed": true,
-      "turnover_cr": 231.96,
-      "rsi14": 45.9,
-      "atr14": 82.89,
-      "above_sma50": false,
-      "strength": "confirmed",
-      "bars": [
-        {
-          "d": "14 Dec",
-          "o": 2410.0,
-          "h": 2460.0,
-          "l": 2390.1,
-          "c": 2420.0
-        },
-        {
-          "d": "15 Dec",
-          "o": 2450.0,
-          "h": 2532.7,
-          "l": 2429.3,
-          "c": 2524.8
-        },
-        {
-          "d": "16 Dec",
-          "o": 2510.0,
-          "h": 2510.4,
-          "l": 2447.6,
-          "c": 2462.0
-        },
-        {
-          "d": "17 Dec",
-          "o": 2444.7,
-          "h": 2460.4,
-          "l": 2410.0,
-          "c": 2415.0
-        },
-        {
-          "d": "18 Dec",
-          "o": 2399.2,
-          "h": 2450.9,
-          "l": 2394.6,
-          "c": 2394.6
-        }
-      ]
-    },
-    {
-      "symbol": "NHPC",
-      "tier": "BROADER",
-      "pattern": "inverted-hammer",
-      "pattern_name": "Inverted Hammer",
-      "direction": "bullish",
-      "close": 76.2,
-      "change_pct": -0.21,
-      "volume_ratio": 1.61,
-      "volume_confirmed": true,
-      "turnover_cr": 50.54,
-      "rsi14": 45.8,
-      "atr14": 1.57,
-      "above_sma50": true,
-      "strength": "confirmed",
-      "bars": [
-        {
-          "d": "14 Dec",
-          "o": 77.36,
-          "h": 77.75,
-          "l": 76.48,
-          "c": 76.77
-        },
-        {
-          "d": "15 Dec",
-          "o": 76.77,
-          "h": 77.4,
-          "l": 76.15,
-          "c": 76.21
-        },
-        {
-          "d": "16 Dec",
-          "o": 76.2,
-          "h": 77.14,
-          "l": 75.86,
-          "c": 76.28
-        },
-        {
-          "d": "17 Dec",
-          "o": 76.28,
-          "h": 76.6,
-          "l": 75.8,
-          "c": 76.36
-        },
-        {
-          "d": "18 Dec",
-          "o": 76.2,
-          "h": 77.2,
-          "l": 76.2,
-          "c": 76.2
-        }
-      ]
-    },
-    {
-      "symbol": "ADANIPOWER",
-      "tier": "NIFTY 100",
-      "pattern": "inverted-hammer",
-      "pattern_name": "Inverted Hammer",
-      "direction": "bullish",
-      "close": 190.12,
-      "change_pct": -0.73,
-      "volume_ratio": 0.97,
+      "close": 811.5,
+      "change_pct": -0.62,
+      "volume_ratio": 0.65,
       "volume_confirmed": false,
-      "turnover_cr": 439.15,
-      "rsi14": 40.6,
-      "atr14": 5.35,
-      "above_sma50": false,
+      "turnover_cr": 27.4,
+      "rsi14": 44.1,
+      "atr14": 32.57,
+      "above_sma50": true,
       "strength": "unconfirmed",
       "bars": [
         {
-          "d": "14 Dec",
-          "o": 189.65,
-          "h": 191.75,
-          "l": 188.69,
-          "c": 190.79
-        },
-        {
-          "d": "15 Dec",
-          "o": 192.0,
-          "h": 193.0,
-          "l": 189.4,
-          "c": 192.39
-        },
-        {
           "d": "16 Dec",
-          "o": 190.49,
-          "h": 192.98,
-          "l": 189.69,
-          "c": 191.58
+          "o": 843.2,
+          "h": 844.95,
+          "l": 827.95,
+          "c": 836.65
         },
         {
           "d": "17 Dec",
-          "o": 191.07,
-          "h": 192.3,
-          "l": 189.14,
-          "c": 191.52
+          "o": 836.65,
+          "h": 874.0,
+          "l": 834.0,
+          "c": 869.35
         },
         {
           "d": "18 Dec",
-          "o": 191.0,
-          "h": 194.52,
-          "l": 189.7,
-          "c": 190.12
+          "o": 865.6,
+          "h": 875.85,
+          "l": 836.95,
+          "c": 840.65
+        },
+        {
+          "d": "21 Dec",
+          "o": 841.0,
+          "h": 844.45,
+          "l": 808.6,
+          "c": 816.55
+        },
+        {
+          "d": "22 Dec",
+          "o": 816.4,
+          "h": 829.85,
+          "l": 810.5,
+          "c": 811.5
         }
       ]
     }
