@@ -1,124 +1,17 @@
 {
-  "session_date": "2026-12-22",
-  "generated_at": "2026-12-22T23:05:43.277544+05:30",
+  "session_date": "2026-12-23",
+  "generated_at": "2026-12-23T22:55:33.699034+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
   "symbols_scanned": 500,
   "symbols_requested": 500,
   "symbols_missing": [],
   "min_turnover_cr": 2.0,
-  "total_signals": 159,
+  "total_signals": 224,
   "pattern": "evening-star",
   "pattern_name": "Evening Star",
   "direction": "bearish",
-  "count": 2,
+  "count": 0,
   "truncated": false,
-  "signals": [
-    {
-      "symbol": "BLS",
-      "tier": "BROADER",
-      "pattern": "evening-star",
-      "pattern_name": "Evening Star",
-      "direction": "bearish",
-      "close": 277.44,
-      "change_pct": -5.77,
-      "volume_ratio": 1.43,
-      "volume_confirmed": true,
-      "turnover_cr": 14.79,
-      "rsi14": 68.9,
-      "atr14": 12.68,
-      "above_sma50": true,
-      "strength": "confirmed",
-      "bars": [
-        {
-          "d": "16 Dec",
-          "o": 234.75,
-          "h": 258.9,
-          "l": 234.0,
-          "c": 248.37
-        },
-        {
-          "d": "17 Dec",
-          "o": 254.95,
-          "h": 289.0,
-          "l": 253.37,
-          "c": 280.5
-        },
-        {
-          "d": "18 Dec",
-          "o": 281.4,
-          "h": 295.01,
-          "l": 276.25,
-          "c": 290.2
-        },
-        {
-          "d": "21 Dec",
-          "o": 293.0,
-          "h": 297.59,
-          "l": 287.55,
-          "c": 294.43
-        },
-        {
-          "d": "22 Dec",
-          "o": 290.0,
-          "h": 298.56,
-          "l": 268.5,
-          "c": 277.44
-        }
-      ]
-    },
-    {
-      "symbol": "SARDAEN",
-      "tier": "BROADER",
-      "pattern": "evening-star",
-      "pattern_name": "Evening Star",
-      "direction": "bearish",
-      "close": 452.8,
-      "change_pct": -2.39,
-      "volume_ratio": 0.62,
-      "volume_confirmed": false,
-      "turnover_cr": 8.44,
-      "rsi14": 46.9,
-      "atr14": 12.86,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "16 Dec",
-          "o": 448.0,
-          "h": 452.95,
-          "l": 443.1,
-          "c": 444.15
-        },
-        {
-          "d": "17 Dec",
-          "o": 445.0,
-          "h": 461.95,
-          "l": 440.95,
-          "c": 452.9
-        },
-        {
-          "d": "18 Dec",
-          "o": 449.9,
-          "h": 464.85,
-          "l": 447.5,
-          "c": 461.2
-        },
-        {
-          "d": "21 Dec",
-          "o": 461.4,
-          "h": 466.0,
-          "l": 455.0,
-          "c": 463.9
-        },
-        {
-          "d": "22 Dec",
-          "o": 463.85,
-          "h": 463.9,
-          "l": 450.3,
-          "c": 452.8
-        }
-      ]
-    }
-  ]
+  "signals": []
 }

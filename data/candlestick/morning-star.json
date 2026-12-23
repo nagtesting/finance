@@ -1,175 +1,228 @@
 {
-  "session_date": "2026-12-22",
-  "generated_at": "2026-12-22T23:05:43.277544+05:30",
+  "session_date": "2026-12-23",
+  "generated_at": "2026-12-23T22:55:33.699034+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
   "symbols_scanned": 500,
   "symbols_requested": 500,
   "symbols_missing": [],
   "min_turnover_cr": 2.0,
-  "total_signals": 159,
+  "total_signals": 224,
   "pattern": "morning-star",
   "pattern_name": "Morning Star",
   "direction": "bullish",
-  "count": 3,
+  "count": 4,
   "truncated": false,
   "signals": [
     {
-      "symbol": "ICICIGI",
+      "symbol": "ADANIPOWER",
+      "tier": "NIFTY 100",
+      "pattern": "morning-star",
+      "pattern_name": "Morning Star",
+      "direction": "bullish",
+      "close": 189.26,
+      "change_pct": 1.33,
+      "volume_ratio": 0.63,
+      "volume_confirmed": false,
+      "turnover_cr": 382.82,
+      "rsi14": 41.5,
+      "atr14": 5.11,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "17 Dec",
+          "o": 191.07,
+          "h": 192.3,
+          "l": 189.14,
+          "c": 191.52
+        },
+        {
+          "d": "18 Dec",
+          "o": 191.0,
+          "h": 194.52,
+          "l": 189.7,
+          "c": 190.12
+        },
+        {
+          "d": "21 Dec",
+          "o": 191.1,
+          "h": 191.77,
+          "l": 186.1,
+          "c": 186.83
+        },
+        {
+          "d": "22 Dec",
+          "o": 186.8,
+          "h": 188.49,
+          "l": 184.8,
+          "c": 186.78
+        },
+        {
+          "d": "23 Dec",
+          "o": 187.0,
+          "h": 190.07,
+          "l": 187.0,
+          "c": 189.26
+        }
+      ]
+    },
+    {
+      "symbol": "PAYTM",
       "tier": "BROADER",
       "pattern": "morning-star",
       "pattern_name": "Morning Star",
       "direction": "bullish",
-      "close": 1655.4,
-      "change_pct": 1.06,
-      "volume_ratio": 1.8,
-      "volume_confirmed": true,
-      "turnover_cr": 77.45,
-      "rsi14": 45.9,
-      "atr14": 37.56,
+      "close": 1676.5,
+      "change_pct": 2.73,
+      "volume_ratio": 0.91,
+      "volume_confirmed": false,
+      "turnover_cr": 512.39,
+      "rsi14": 45.6,
+      "atr14": 52.89,
       "above_sma50": false,
-      "strength": "confirmed",
+      "strength": "unconfirmed",
       "bars": [
-        {
-          "d": "16 Dec",
-          "o": 1659.5,
-          "h": 1677.4,
-          "l": 1640.2,
-          "c": 1660.0
-        },
         {
           "d": "17 Dec",
           "o": 1660.0,
-          "h": 1675.1,
-          "l": 1644.3,
-          "c": 1644.3
+          "h": 1662.4,
+          "l": 1626.0,
+          "c": 1660.8
         },
         {
           "d": "18 Dec",
-          "o": 1664.0,
-          "h": 1664.0,
-          "l": 1625.8,
-          "c": 1650.0
+          "o": 1660.8,
+          "h": 1680.0,
+          "l": 1645.0,
+          "c": 1680.0
         },
         {
           "d": "21 Dec",
-          "o": 1642.0,
-          "h": 1650.7,
-          "l": 1628.1,
-          "c": 1638.0
+          "o": 1671.5,
+          "h": 1680.0,
+          "l": 1636.4,
+          "c": 1643.0
         },
         {
           "d": "22 Dec",
-          "o": 1638.4,
-          "h": 1670.1,
-          "l": 1621.0,
-          "c": 1655.4
+          "o": 1639.9,
+          "h": 1640.0,
+          "l": 1606.2,
+          "c": 1632.0
+        },
+        {
+          "d": "23 Dec",
+          "o": 1632.0,
+          "h": 1676.5,
+          "l": 1625.0,
+          "c": 1676.5
         }
       ]
     },
     {
-      "symbol": "BHARTIHEXA",
+      "symbol": "LLOYDSME",
       "tier": "BROADER",
       "pattern": "morning-star",
       "pattern_name": "Morning Star",
       "direction": "bullish",
-      "close": 1508.4,
-      "change_pct": 2.25,
-      "volume_ratio": 1.92,
-      "volume_confirmed": true,
-      "turnover_cr": 19.02,
-      "rsi14": 44.0,
-      "atr14": 43.86,
+      "close": 1590.1,
+      "change_pct": 4.84,
+      "volume_ratio": 1.09,
+      "volume_confirmed": false,
+      "turnover_cr": 55.73,
+      "rsi14": 47.5,
+      "atr14": 52.56,
       "above_sma50": false,
-      "strength": "confirmed",
+      "strength": "unconfirmed",
       "bars": [
         {
-          "d": "16 Dec",
-          "o": 1492.0,
-          "h": 1517.0,
-          "l": 1472.7,
-          "c": 1510.6
-        },
-        {
           "d": "17 Dec",
-          "o": 1501.1,
-          "h": 1517.0,
-          "l": 1495.5,
-          "c": 1498.9
+          "o": 1579.1,
+          "h": 1596.7,
+          "l": 1557.7,
+          "c": 1575.1
         },
         {
           "d": "18 Dec",
-          "o": 1501.0,
-          "h": 1507.6,
-          "l": 1476.4,
-          "c": 1480.5
+          "o": 1577.0,
+          "h": 1634.5,
+          "l": 1527.0,
+          "c": 1557.5
         },
         {
           "d": "21 Dec",
-          "o": 1480.1,
-          "h": 1490.0,
-          "l": 1462.6,
-          "c": 1475.2
+          "o": 1557.6,
+          "h": 1565.0,
+          "l": 1525.0,
+          "c": 1530.5
         },
         {
           "d": "22 Dec",
-          "o": 1471.0,
-          "h": 1519.4,
-          "l": 1452.1,
-          "c": 1508.4
+          "o": 1523.0,
+          "h": 1533.5,
+          "l": 1493.6,
+          "c": 1516.7
+        },
+        {
+          "d": "23 Dec",
+          "o": 1544.0,
+          "h": 1600.4,
+          "l": 1538.0,
+          "c": 1590.1
         }
       ]
     },
     {
-      "symbol": "GPIL",
+      "symbol": "APOLLOTYRE",
       "tier": "BROADER",
       "pattern": "morning-star",
       "pattern_name": "Morning Star",
       "direction": "bullish",
-      "close": 212.64,
-      "change_pct": 2.75,
-      "volume_ratio": 3.57,
-      "volume_confirmed": true,
-      "turnover_cr": 13.65,
-      "rsi14": 51.0,
-      "atr14": 6.93,
+      "close": 439.6,
+      "change_pct": 1.97,
+      "volume_ratio": 0.75,
+      "volume_confirmed": false,
+      "turnover_cr": 36.22,
+      "rsi14": 55.7,
+      "atr14": 11.98,
       "above_sma50": true,
-      "strength": "confirmed",
+      "strength": "unconfirmed",
       "bars": [
         {
-          "d": "16 Dec",
-          "o": 211.26,
-          "h": 214.22,
-          "l": 208.5,
-          "c": 208.94
-        },
-        {
           "d": "17 Dec",
-          "o": 208.0,
-          "h": 213.43,
-          "l": 206.9,
-          "c": 211.27
+          "o": 444.0,
+          "h": 446.1,
+          "l": 438.05,
+          "c": 442.25
         },
         {
           "d": "18 Dec",
-          "o": 210.8,
-          "h": 212.73,
-          "l": 207.65,
-          "c": 209.17
+          "o": 440.35,
+          "h": 447.05,
+          "l": 436.5,
+          "c": 439.1
         },
         {
           "d": "21 Dec",
-          "o": 207.12,
-          "h": 209.75,
-          "l": 206.0,
-          "c": 206.95
+          "o": 442.0,
+          "h": 442.05,
+          "l": 431.85,
+          "c": 432.75
         },
         {
           "d": "22 Dec",
-          "o": 206.63,
-          "h": 216.87,
-          "l": 205.15,
-          "c": 212.64
+          "o": 432.5,
+          "h": 434.4,
+          "l": 426.65,
+          "c": 431.1
+        },
+        {
+          "d": "23 Dec",
+          "o": 429.25,
+          "h": 441.05,
+          "l": 423.0,
+          "c": 439.6
         }
       ]
     }

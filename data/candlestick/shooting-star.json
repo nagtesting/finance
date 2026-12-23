@@ -1,17 +1,71 @@
 {
-  "session_date": "2026-12-22",
-  "generated_at": "2026-12-22T23:05:43.277544+05:30",
+  "session_date": "2026-12-23",
+  "generated_at": "2026-12-23T22:55:33.699034+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
   "symbols_scanned": 500,
   "symbols_requested": 500,
   "symbols_missing": [],
   "min_turnover_cr": 2.0,
-  "total_signals": 159,
+  "total_signals": 224,
   "pattern": "shooting-star",
   "pattern_name": "Shooting Star",
   "direction": "bearish",
-  "count": 0,
+  "count": 1,
   "truncated": false,
-  "signals": []
+  "signals": [
+    {
+      "symbol": "NATCOPHARM",
+      "tier": "BROADER",
+      "pattern": "shooting-star",
+      "pattern_name": "Shooting Star",
+      "direction": "bearish",
+      "close": 861.1,
+      "change_pct": 2.36,
+      "volume_ratio": 6.82,
+      "volume_confirmed": true,
+      "turnover_cr": 29.95,
+      "rsi14": 60.3,
+      "atr14": 27.14,
+      "above_sma50": true,
+      "strength": "confirmed",
+      "bars": [
+        {
+          "d": "17 Dec",
+          "o": 824.5,
+          "h": 844.2,
+          "l": 816.75,
+          "c": 835.25
+        },
+        {
+          "d": "18 Dec",
+          "o": 836.0,
+          "h": 900.95,
+          "l": 835.25,
+          "c": 881.65
+        },
+        {
+          "d": "21 Dec",
+          "o": 865.0,
+          "h": 872.0,
+          "l": 851.05,
+          "c": 853.75
+        },
+        {
+          "d": "22 Dec",
+          "o": 854.5,
+          "h": 856.0,
+          "l": 830.85,
+          "c": 841.25
+        },
+        {
+          "d": "23 Dec",
+          "o": 856.0,
+          "h": 899.0,
+          "l": 856.0,
+          "c": 861.1
+        }
+      ]
+    }
+  ]
 }

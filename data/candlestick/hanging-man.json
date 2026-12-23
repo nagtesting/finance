@@ -1,17 +1,71 @@
 {
-  "session_date": "2026-12-22",
-  "generated_at": "2026-12-22T23:05:43.277544+05:30",
+  "session_date": "2026-12-23",
+  "generated_at": "2026-12-23T22:55:33.699034+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
   "symbols_scanned": 500,
   "symbols_requested": 500,
   "symbols_missing": [],
   "min_turnover_cr": 2.0,
-  "total_signals": 159,
+  "total_signals": 224,
   "pattern": "hanging-man",
   "pattern_name": "Hanging Man",
   "direction": "bearish",
-  "count": 0,
+  "count": 1,
   "truncated": false,
-  "signals": []
+  "signals": [
+    {
+      "symbol": "ENDURANCE",
+      "tier": "BROADER",
+      "pattern": "hanging-man",
+      "pattern_name": "Hanging Man",
+      "direction": "bearish",
+      "close": 2910.6,
+      "change_pct": -0.29,
+      "volume_ratio": 0.16,
+      "volume_confirmed": false,
+      "turnover_cr": 31.57,
+      "rsi14": 63.9,
+      "atr14": 99.28,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "17 Dec",
+          "o": 2992.0,
+          "h": 3014.9,
+          "l": 2881.8,
+          "c": 2914.3
+        },
+        {
+          "d": "18 Dec",
+          "o": 2914.3,
+          "h": 2938.8,
+          "l": 2870.0,
+          "c": 2925.3
+        },
+        {
+          "d": "21 Dec",
+          "o": 2911.1,
+          "h": 2918.5,
+          "l": 2845.5,
+          "c": 2861.7
+        },
+        {
+          "d": "22 Dec",
+          "o": 2861.7,
+          "h": 2928.0,
+          "l": 2825.0,
+          "c": 2919.2
+        },
+        {
+          "d": "23 Dec",
+          "o": 2916.0,
+          "h": 2920.0,
+          "l": 2862.3,
+          "c": 2910.6
+        }
+      ]
+    }
+  ]
 }

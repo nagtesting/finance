@@ -1,17 +1,71 @@
 {
-  "session_date": "2026-12-22",
-  "generated_at": "2026-12-22T23:05:43.277544+05:30",
+  "session_date": "2026-12-23",
+  "generated_at": "2026-12-23T22:55:33.699034+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
   "symbols_scanned": 500,
   "symbols_requested": 500,
   "symbols_missing": [],
   "min_turnover_cr": 2.0,
-  "total_signals": 159,
+  "total_signals": 224,
   "pattern": "dark-cloud-cover",
   "pattern_name": "Dark Cloud Cover",
   "direction": "bearish",
-  "count": 0,
+  "count": 1,
   "truncated": false,
-  "signals": []
+  "signals": [
+    {
+      "symbol": "FSL",
+      "tier": "BROADER",
+      "pattern": "dark-cloud-cover",
+      "pattern_name": "Dark Cloud Cover",
+      "direction": "bearish",
+      "close": 300.45,
+      "change_pct": -1.46,
+      "volume_ratio": 1.6,
+      "volume_confirmed": true,
+      "turnover_cr": 19.94,
+      "rsi14": 56.9,
+      "atr14": 9.55,
+      "above_sma50": true,
+      "strength": "confirmed",
+      "bars": [
+        {
+          "d": "17 Dec",
+          "o": 300.0,
+          "h": 300.0,
+          "l": 292.35,
+          "c": 293.85
+        },
+        {
+          "d": "18 Dec",
+          "o": 294.1,
+          "h": 300.5,
+          "l": 291.0,
+          "c": 295.95
+        },
+        {
+          "d": "21 Dec",
+          "o": 296.05,
+          "h": 301.95,
+          "l": 293.7,
+          "c": 299.0
+        },
+        {
+          "d": "22 Dec",
+          "o": 298.2,
+          "h": 305.7,
+          "l": 294.5,
+          "c": 304.9
+        },
+        {
+          "d": "23 Dec",
+          "o": 306.0,
+          "h": 310.15,
+          "l": 298.7,
+          "c": 300.45
+        }
+      ]
+    }
+  ]
 }
