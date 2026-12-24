@@ -1,69 +1,281 @@
 {
-  "session_date": "2026-12-23",
-  "generated_at": "2026-12-23T22:55:33.699034+05:30",
+  "session_date": "2026-12-24",
+  "generated_at": "2026-12-24T22:49:29.944808+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
   "symbols_scanned": 500,
   "symbols_requested": 500,
   "symbols_missing": [],
   "min_turnover_cr": 2.0,
-  "total_signals": 224,
+  "total_signals": 158,
   "pattern": "dark-cloud-cover",
   "pattern_name": "Dark Cloud Cover",
   "direction": "bearish",
-  "count": 1,
+  "count": 5,
   "truncated": false,
   "signals": [
     {
-      "symbol": "FSL",
+      "symbol": "PIDILITIND",
+      "tier": "NIFTY 100",
+      "pattern": "dark-cloud-cover",
+      "pattern_name": "Dark Cloud Cover",
+      "direction": "bearish",
+      "close": 1581.0,
+      "change_pct": -1.37,
+      "volume_ratio": 0.25,
+      "volume_confirmed": false,
+      "turnover_cr": 112.88,
+      "rsi14": 48.9,
+      "atr14": 35.92,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "18 Dec",
+          "o": 1599.0,
+          "h": 1620.0,
+          "l": 1581.2,
+          "c": 1602.3
+        },
+        {
+          "d": "21 Dec",
+          "o": 1600.7,
+          "h": 1612.0,
+          "l": 1590.0,
+          "c": 1598.6
+        },
+        {
+          "d": "22 Dec",
+          "o": 1595.0,
+          "h": 1600.9,
+          "l": 1569.8,
+          "c": 1580.5
+        },
+        {
+          "d": "23 Dec",
+          "o": 1576.0,
+          "h": 1602.9,
+          "l": 1559.8,
+          "c": 1602.9
+        },
+        {
+          "d": "24 Dec",
+          "o": 1603.2,
+          "h": 1626.0,
+          "l": 1580.2,
+          "c": 1581.0
+        }
+      ]
+    },
+    {
+      "symbol": "MANKIND",
       "tier": "BROADER",
       "pattern": "dark-cloud-cover",
       "pattern_name": "Dark Cloud Cover",
       "direction": "bearish",
-      "close": 300.45,
-      "change_pct": -1.46,
-      "volume_ratio": 1.6,
-      "volume_confirmed": true,
-      "turnover_cr": 19.94,
-      "rsi14": 56.9,
-      "atr14": 9.55,
+      "close": 2810.0,
+      "change_pct": -1.06,
+      "volume_ratio": 0.4,
+      "volume_confirmed": false,
+      "turnover_cr": 103.82,
+      "rsi14": 61.4,
+      "atr14": 56.79,
       "above_sma50": true,
-      "strength": "confirmed",
+      "strength": "unconfirmed",
       "bars": [
         {
-          "d": "17 Dec",
-          "o": 300.0,
-          "h": 300.0,
-          "l": 292.35,
-          "c": 293.85
-        },
-        {
           "d": "18 Dec",
-          "o": 294.1,
-          "h": 300.5,
-          "l": 291.0,
-          "c": 295.95
+          "o": 2816.8,
+          "h": 2864.7,
+          "l": 2804.6,
+          "c": 2832.5
         },
         {
           "d": "21 Dec",
-          "o": 296.05,
-          "h": 301.95,
-          "l": 293.7,
-          "c": 299.0
+          "o": 2830.0,
+          "h": 2839.9,
+          "l": 2777.4,
+          "c": 2796.6
         },
         {
           "d": "22 Dec",
-          "o": 298.2,
-          "h": 305.7,
-          "l": 294.5,
-          "c": 304.9
+          "o": 2795.0,
+          "h": 2800.0,
+          "l": 2750.5,
+          "c": 2791.8
         },
         {
           "d": "23 Dec",
-          "o": 306.0,
-          "h": 310.15,
-          "l": 298.7,
-          "c": 300.45
+          "o": 2783.5,
+          "h": 2840.0,
+          "l": 2782.3,
+          "c": 2840.0
+        },
+        {
+          "d": "24 Dec",
+          "o": 2851.4,
+          "h": 2860.9,
+          "l": 2810.0,
+          "c": 2810.0
+        }
+      ]
+    },
+    {
+      "symbol": "FLUOROCHEM",
+      "tier": "BROADER",
+      "pattern": "dark-cloud-cover",
+      "pattern_name": "Dark Cloud Cover",
+      "direction": "bearish",
+      "close": 5549.2,
+      "change_pct": -1.16,
+      "volume_ratio": 0.53,
+      "volume_confirmed": false,
+      "turnover_cr": 66.49,
+      "rsi14": 62.6,
+      "atr14": 173.18,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "18 Dec",
+          "o": 5580.9,
+          "h": 5655.0,
+          "l": 5538.0,
+          "c": 5607.5
+        },
+        {
+          "d": "21 Dec",
+          "o": 5640.0,
+          "h": 5654.3,
+          "l": 5430.0,
+          "c": 5543.9
+        },
+        {
+          "d": "22 Dec",
+          "o": 5538.7,
+          "h": 5555.0,
+          "l": 5369.2,
+          "c": 5465.8
+        },
+        {
+          "d": "23 Dec",
+          "o": 5500.0,
+          "h": 5630.0,
+          "l": 5484.2,
+          "c": 5614.2
+        },
+        {
+          "d": "24 Dec",
+          "o": 5640.0,
+          "h": 5648.9,
+          "l": 5510.0,
+          "c": 5549.2
+        }
+      ]
+    },
+    {
+      "symbol": "LLOYDSME",
+      "tier": "BROADER",
+      "pattern": "dark-cloud-cover",
+      "pattern_name": "Dark Cloud Cover",
+      "direction": "bearish",
+      "close": 1562.8,
+      "change_pct": -1.72,
+      "volume_ratio": 0.27,
+      "volume_confirmed": false,
+      "turnover_cr": 49.44,
+      "rsi14": 43.9,
+      "atr14": 51.91,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "18 Dec",
+          "o": 1577.0,
+          "h": 1634.5,
+          "l": 1527.0,
+          "c": 1557.5
+        },
+        {
+          "d": "21 Dec",
+          "o": 1557.6,
+          "h": 1565.0,
+          "l": 1525.0,
+          "c": 1530.5
+        },
+        {
+          "d": "22 Dec",
+          "o": 1523.0,
+          "h": 1533.5,
+          "l": 1493.6,
+          "c": 1516.7
+        },
+        {
+          "d": "23 Dec",
+          "o": 1544.0,
+          "h": 1600.4,
+          "l": 1538.0,
+          "c": 1590.1
+        },
+        {
+          "d": "24 Dec",
+          "o": 1603.5,
+          "h": 1603.5,
+          "l": 1560.0,
+          "c": 1562.8
+        }
+      ]
+    },
+    {
+      "symbol": "KPRMILL",
+      "tier": "BROADER",
+      "pattern": "dark-cloud-cover",
+      "pattern_name": "Dark Cloud Cover",
+      "direction": "bearish",
+      "close": 1231.8,
+      "change_pct": -1.27,
+      "volume_ratio": 0.3,
+      "volume_confirmed": false,
+      "turnover_cr": 43.62,
+      "rsi14": 54.4,
+      "atr14": 37.86,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "18 Dec",
+          "o": 1260.1,
+          "h": 1260.9,
+          "l": 1232.4,
+          "c": 1258.9
+        },
+        {
+          "d": "21 Dec",
+          "o": 1258.0,
+          "h": 1258.0,
+          "l": 1230.3,
+          "c": 1238.3
+        },
+        {
+          "d": "22 Dec",
+          "o": 1238.3,
+          "h": 1238.3,
+          "l": 1192.0,
+          "c": 1224.3
+        },
+        {
+          "d": "23 Dec",
+          "o": 1220.0,
+          "h": 1251.0,
+          "l": 1217.6,
+          "c": 1247.6
+        },
+        {
+          "d": "24 Dec",
+          "o": 1253.9,
+          "h": 1256.9,
+          "l": 1226.0,
+          "c": 1231.8
         }
       ]
     }

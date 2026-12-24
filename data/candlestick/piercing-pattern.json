@@ -1,124 +1,17 @@
 {
-  "session_date": "2026-12-23",
-  "generated_at": "2026-12-23T22:55:33.699034+05:30",
+  "session_date": "2026-12-24",
+  "generated_at": "2026-12-24T22:49:29.944808+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
   "symbols_scanned": 500,
   "symbols_requested": 500,
   "symbols_missing": [],
   "min_turnover_cr": 2.0,
-  "total_signals": 224,
+  "total_signals": 158,
   "pattern": "piercing-pattern",
   "pattern_name": "Piercing Pattern",
   "direction": "bullish",
-  "count": 2,
+  "count": 0,
   "truncated": false,
-  "signals": [
-    {
-      "symbol": "ASIANPAINT",
-      "tier": "NIFTY 50",
-      "pattern": "piercing-pattern",
-      "pattern_name": "Piercing Pattern",
-      "direction": "bullish",
-      "close": 2515.0,
-      "change_pct": 1.21,
-      "volume_ratio": 1.65,
-      "volume_confirmed": true,
-      "turnover_cr": 168.45,
-      "rsi14": 45.5,
-      "atr14": 57.1,
-      "above_sma50": true,
-      "strength": "confirmed",
-      "bars": [
-        {
-          "d": "17 Dec",
-          "o": 2572.1,
-          "h": 2575.0,
-          "l": 2532.0,
-          "c": 2559.4
-        },
-        {
-          "d": "18 Dec",
-          "o": 2547.7,
-          "h": 2563.8,
-          "l": 2512.7,
-          "c": 2536.7
-        },
-        {
-          "d": "21 Dec",
-          "o": 2536.7,
-          "h": 2556.6,
-          "l": 2521.0,
-          "c": 2550.0
-        },
-        {
-          "d": "22 Dec",
-          "o": 2541.9,
-          "h": 2548.7,
-          "l": 2482.4,
-          "c": 2485.0
-        },
-        {
-          "d": "23 Dec",
-          "o": 2479.9,
-          "h": 2539.0,
-          "l": 2452.2,
-          "c": 2515.0
-        }
-      ]
-    },
-    {
-      "symbol": "GMRAIRPORT",
-      "tier": "BROADER",
-      "pattern": "piercing-pattern",
-      "pattern_name": "Piercing Pattern",
-      "direction": "bullish",
-      "close": 91.96,
-      "change_pct": 1.56,
-      "volume_ratio": 0.68,
-      "volume_confirmed": false,
-      "turnover_cr": 155.08,
-      "rsi14": 39.4,
-      "atr14": 2.7,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "17 Dec",
-          "o": 94.2,
-          "h": 94.24,
-          "l": 92.35,
-          "c": 92.9
-        },
-        {
-          "d": "18 Dec",
-          "o": 93.19,
-          "h": 93.9,
-          "l": 91.95,
-          "c": 93.9
-        },
-        {
-          "d": "21 Dec",
-          "o": 92.7,
-          "h": 93.3,
-          "l": 91.61,
-          "c": 93.13
-        },
-        {
-          "d": "22 Dec",
-          "o": 92.58,
-          "h": 92.62,
-          "l": 89.9,
-          "c": 90.55
-        },
-        {
-          "d": "23 Dec",
-          "o": 89.47,
-          "h": 92.01,
-          "l": 89.44,
-          "c": 91.96
-        }
-      ]
-    }
-  ]
+  "signals": []
 }
