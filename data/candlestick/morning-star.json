@@ -1,71 +1,228 @@
 {
-  "session_date": "2026-12-24",
-  "generated_at": "2026-12-26T00:35:01.920307+05:30",
+  "session_date": "2026-12-29",
+  "generated_at": "2026-12-29T23:37:42.791957+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
-  "symbols_scanned": 499,
+  "symbols_scanned": 500,
   "symbols_requested": 500,
-  "symbols_missing": [
-    "ATUL"
-  ],
+  "symbols_missing": [],
   "min_turnover_cr": 2.0,
-  "total_signals": 158,
+  "total_signals": 203,
   "pattern": "morning-star",
   "pattern_name": "Morning Star",
   "direction": "bullish",
-  "count": 1,
+  "count": 4,
   "truncated": false,
   "signals": [
     {
-      "symbol": "HBLENGINE",
+      "symbol": "BRITANNIA",
+      "tier": "NIFTY 100",
+      "pattern": "morning-star",
+      "pattern_name": "Morning Star",
+      "direction": "bullish",
+      "close": 4713.8,
+      "change_pct": 1.59,
+      "volume_ratio": 1.16,
+      "volume_confirmed": false,
+      "turnover_cr": 153.24,
+      "rsi14": 42.2,
+      "atr14": 105.77,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "22 Dec",
+          "o": 4837.1,
+          "h": 4850.0,
+          "l": 4747.0,
+          "c": 4765.0
+        },
+        {
+          "d": "23 Dec",
+          "o": 4765.0,
+          "h": 4785.6,
+          "l": 4723.0,
+          "c": 4745.0
+        },
+        {
+          "d": "24 Dec",
+          "o": 4756.6,
+          "h": 4758.4,
+          "l": 4661.0,
+          "c": 4691.6
+        },
+        {
+          "d": "28 Dec",
+          "o": 4686.0,
+          "h": 4691.2,
+          "l": 4609.8,
+          "c": 4640.0
+        },
+        {
+          "d": "29 Dec",
+          "o": 4640.0,
+          "h": 4716.6,
+          "l": 4601.4,
+          "c": 4713.8
+        }
+      ]
+    },
+    {
+      "symbol": "REDINGTON",
       "tier": "BROADER",
       "pattern": "morning-star",
       "pattern_name": "Morning Star",
       "direction": "bullish",
-      "close": 726.15,
-      "change_pct": 1.96,
-      "volume_ratio": 1.2,
-      "volume_confirmed": true,
-      "turnover_cr": 35.63,
-      "rsi14": 43.3,
-      "atr14": 20.63,
+      "close": 314.6,
+      "change_pct": 2.16,
+      "volume_ratio": 0.51,
+      "volume_confirmed": false,
+      "turnover_cr": 63.67,
+      "rsi14": 46.2,
+      "atr14": 12.54,
       "above_sma50": false,
-      "strength": "confirmed",
+      "strength": "unconfirmed",
       "bars": [
         {
-          "d": "18 Dec",
-          "o": 737.9,
-          "h": 737.9,
-          "l": 720.0,
-          "c": 724.3
-        },
-        {
-          "d": "21 Dec",
-          "o": 726.1,
-          "h": 728.85,
-          "l": 718.2,
-          "c": 720.7
-        },
-        {
           "d": "22 Dec",
-          "o": 723.0,
-          "h": 723.0,
-          "l": 708.35,
-          "c": 714.35
+          "o": 306.0,
+          "h": 322.95,
+          "l": 302.25,
+          "c": 321.05
         },
         {
           "d": "23 Dec",
-          "o": 711.0,
-          "h": 716.85,
-          "l": 704.0,
-          "c": 712.2
+          "o": 317.85,
+          "h": 326.45,
+          "l": 312.4,
+          "c": 321.7
         },
         {
           "d": "24 Dec",
-          "o": 712.0,
-          "h": 733.0,
-          "l": 710.0,
-          "c": 726.15
+          "o": 320.3,
+          "h": 321.45,
+          "l": 309.2,
+          "c": 310.65
+        },
+        {
+          "d": "28 Dec",
+          "o": 310.0,
+          "h": 312.55,
+          "l": 304.95,
+          "c": 307.95
+        },
+        {
+          "d": "29 Dec",
+          "o": 309.15,
+          "h": 316.4,
+          "l": 307.0,
+          "c": 314.6
+        }
+      ]
+    },
+    {
+      "symbol": "DEEPAKNTR",
+      "tier": "BROADER",
+      "pattern": "morning-star",
+      "pattern_name": "Morning Star",
+      "direction": "bullish",
+      "close": 1582.2,
+      "change_pct": 1.64,
+      "volume_ratio": 0.68,
+      "volume_confirmed": false,
+      "turnover_cr": 20.43,
+      "rsi14": 49.0,
+      "atr14": 43.22,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "22 Dec",
+          "o": 1636.7,
+          "h": 1640.0,
+          "l": 1570.3,
+          "c": 1581.8
+        },
+        {
+          "d": "23 Dec",
+          "o": 1581.8,
+          "h": 1617.0,
+          "l": 1570.3,
+          "c": 1604.7
+        },
+        {
+          "d": "24 Dec",
+          "o": 1596.0,
+          "h": 1610.4,
+          "l": 1556.1,
+          "c": 1570.1
+        },
+        {
+          "d": "28 Dec",
+          "o": 1562.2,
+          "h": 1574.1,
+          "l": 1543.3,
+          "c": 1556.6
+        },
+        {
+          "d": "29 Dec",
+          "o": 1556.6,
+          "h": 1585.0,
+          "l": 1539.0,
+          "c": 1582.2
+        }
+      ]
+    },
+    {
+      "symbol": "JSWCEMENT",
+      "tier": "BROADER",
+      "pattern": "morning-star",
+      "pattern_name": "Morning Star",
+      "direction": "bullish",
+      "close": 123.54,
+      "change_pct": 1.49,
+      "volume_ratio": 0.19,
+      "volume_confirmed": false,
+      "turnover_cr": 8.56,
+      "rsi14": 49.5,
+      "atr14": 3.16,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "22 Dec",
+          "o": 123.57,
+          "h": 123.57,
+          "l": 121.75,
+          "c": 121.99
+        },
+        {
+          "d": "23 Dec",
+          "o": 122.0,
+          "h": 124.16,
+          "l": 121.63,
+          "c": 123.73
+        },
+        {
+          "d": "24 Dec",
+          "o": 123.7,
+          "h": 123.7,
+          "l": 122.07,
+          "c": 122.28
+        },
+        {
+          "d": "28 Dec",
+          "o": 122.2,
+          "h": 122.7,
+          "l": 121.17,
+          "c": 121.73
+        },
+        {
+          "d": "29 Dec",
+          "o": 121.7,
+          "h": 124.69,
+          "l": 120.0,
+          "c": 123.54
         }
       ]
     }

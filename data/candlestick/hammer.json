@@ -1,230 +1,440 @@
 {
-  "session_date": "2026-12-24",
-  "generated_at": "2026-12-26T00:35:01.920307+05:30",
+  "session_date": "2026-12-29",
+  "generated_at": "2026-12-29T23:37:42.791957+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
-  "symbols_scanned": 499,
+  "symbols_scanned": 500,
   "symbols_requested": 500,
-  "symbols_missing": [
-    "ATUL"
-  ],
+  "symbols_missing": [],
   "min_turnover_cr": 2.0,
-  "total_signals": 158,
+  "total_signals": 203,
   "pattern": "hammer",
   "pattern_name": "Hammer",
   "direction": "bullish",
-  "count": 4,
+  "count": 8,
   "truncated": false,
   "signals": [
     {
-      "symbol": "PAGEIND",
+      "symbol": "TATACONSUM",
+      "tier": "NIFTY 50",
+      "pattern": "hammer",
+      "pattern_name": "Hammer",
+      "direction": "bullish",
+      "close": 1095.8,
+      "change_pct": -2.58,
+      "volume_ratio": 3.71,
+      "volume_confirmed": true,
+      "turnover_cr": 102.04,
+      "rsi14": 42.5,
+      "atr14": 29.77,
+      "above_sma50": true,
+      "strength": "confirmed",
+      "bars": [
+        {
+          "d": "22 Dec",
+          "o": 1151.3,
+          "h": 1151.8,
+          "l": 1120.0,
+          "c": 1134.1
+        },
+        {
+          "d": "23 Dec",
+          "o": 1134.1,
+          "h": 1159.7,
+          "l": 1121.0,
+          "c": 1159.7
+        },
+        {
+          "d": "24 Dec",
+          "o": 1150.0,
+          "h": 1156.0,
+          "l": 1129.6,
+          "c": 1140.0
+        },
+        {
+          "d": "28 Dec",
+          "o": 1140.0,
+          "h": 1140.0,
+          "l": 1114.0,
+          "c": 1124.8
+        },
+        {
+          "d": "29 Dec",
+          "o": 1105.0,
+          "h": 1105.0,
+          "l": 1063.0,
+          "c": 1095.8
+        }
+      ]
+    },
+    {
+      "symbol": "COLPAL",
       "tier": "BROADER",
       "pattern": "hammer",
       "pattern_name": "Hammer",
       "direction": "bullish",
-      "close": 29500.0,
-      "change_pct": -0.34,
-      "volume_ratio": 1.62,
+      "close": 1593.8,
+      "change_pct": -0.57,
+      "volume_ratio": 1.7,
       "volume_confirmed": true,
-      "turnover_cr": 74.43,
-      "rsi14": 28.8,
-      "atr14": 730.57,
+      "turnover_cr": 48.94,
+      "rsi14": 33.1,
+      "atr14": 39.39,
       "above_sma50": false,
       "strength": "confirmed",
       "bars": [
         {
-          "d": "18 Dec",
-          "o": 30650.0,
-          "h": 30655.0,
-          "l": 30255.0,
-          "c": 30255.0
-        },
-        {
-          "d": "21 Dec",
-          "o": 30520.0,
-          "h": 30520.0,
-          "l": 30100.0,
-          "c": 30245.0
-        },
-        {
           "d": "22 Dec",
-          "o": 30145.0,
-          "h": 30245.0,
-          "l": 29490.0,
-          "c": 29900.0
+          "o": 1685.0,
+          "h": 1692.0,
+          "l": 1600.1,
+          "c": 1624.0
         },
         {
           "d": "23 Dec",
-          "o": 29900.0,
-          "h": 29985.0,
-          "l": 29450.0,
-          "c": 29600.0
+          "o": 1622.0,
+          "h": 1641.5,
+          "l": 1601.5,
+          "c": 1615.0
         },
         {
           "d": "24 Dec",
-          "o": 29700.0,
-          "h": 29700.0,
-          "l": 28800.0,
-          "c": 29500.0
+          "o": 1620.0,
+          "h": 1624.0,
+          "l": 1595.1,
+          "c": 1598.2
+        },
+        {
+          "d": "28 Dec",
+          "o": 1601.2,
+          "h": 1614.3,
+          "l": 1596.0,
+          "c": 1603.0
+        },
+        {
+          "d": "29 Dec",
+          "o": 1603.0,
+          "h": 1603.0,
+          "l": 1579.7,
+          "c": 1593.8
         }
       ]
     },
     {
-      "symbol": "SAMMAANCAP",
-      "tier": "BROADER",
+      "symbol": "ULTRACEMCO",
+      "tier": "NIFTY 50",
       "pattern": "hammer",
       "pattern_name": "Hammer",
       "direction": "bullish",
-      "close": 117.97,
-      "change_pct": -0.03,
-      "volume_ratio": 0.64,
+      "close": 11715.0,
+      "change_pct": -0.91,
+      "volume_ratio": 0.71,
       "volume_confirmed": false,
-      "turnover_cr": 73.65,
-      "rsi14": 38.2,
-      "atr14": 4.49,
+      "turnover_cr": 250.03,
+      "rsi14": 40.7,
+      "atr14": 243.8,
       "above_sma50": false,
       "strength": "unconfirmed",
       "bars": [
         {
-          "d": "18 Dec",
-          "o": 127.4,
-          "h": 130.15,
-          "l": 123.95,
-          "c": 127.03
-        },
-        {
-          "d": "21 Dec",
-          "o": 127.33,
-          "h": 127.33,
-          "l": 122.5,
-          "c": 124.73
-        },
-        {
           "d": "22 Dec",
-          "o": 124.01,
-          "h": 124.29,
-          "l": 118.18,
-          "c": 119.11
+          "o": 11780.0,
+          "h": 11844.0,
+          "l": 11670.0,
+          "c": 11844.0
         },
         {
           "d": "23 Dec",
-          "o": 119.2,
-          "h": 119.79,
-          "l": 117.45,
-          "c": 118.0
+          "o": 11840.0,
+          "h": 11930.0,
+          "l": 11714.0,
+          "c": 11930.0
         },
         {
           "d": "24 Dec",
-          "o": 118.69,
-          "h": 118.96,
-          "l": 116.7,
-          "c": 117.97
+          "o": 11917.0,
+          "h": 11917.0,
+          "l": 11701.0,
+          "c": 11797.0
+        },
+        {
+          "d": "28 Dec",
+          "o": 11797.0,
+          "h": 11823.0,
+          "l": 11703.0,
+          "c": 11823.0
+        },
+        {
+          "d": "29 Dec",
+          "o": 11775.0,
+          "h": 11797.0,
+          "l": 11611.0,
+          "c": 11715.0
         }
       ]
     },
     {
-      "symbol": "AFFLE",
+      "symbol": "MCX",
       "tier": "BROADER",
       "pattern": "hammer",
       "pattern_name": "Hammer",
       "direction": "bullish",
-      "close": 1519.3,
-      "change_pct": -0.48,
-      "volume_ratio": 0.14,
+      "close": 3869.0,
+      "change_pct": 1.08,
+      "volume_ratio": 0.75,
       "volume_confirmed": false,
-      "turnover_cr": 19.35,
-      "rsi14": 46.0,
-      "atr14": 56.32,
-      "above_sma50": false,
+      "turnover_cr": 786.19,
+      "rsi14": 47.9,
+      "atr14": 126.25,
+      "above_sma50": true,
       "strength": "unconfirmed",
       "bars": [
         {
-          "d": "18 Dec",
-          "o": 1460.5,
-          "h": 1464.6,
-          "l": 1415.0,
-          "c": 1444.9
-        },
-        {
-          "d": "21 Dec",
-          "o": 1471.2,
-          "h": 1599.0,
-          "l": 1471.2,
-          "c": 1581.3
-        },
-        {
           "d": "22 Dec",
-          "o": 1564.0,
-          "h": 1570.0,
-          "l": 1521.5,
-          "c": 1545.4
+          "o": 4060.0,
+          "h": 4071.9,
+          "l": 3931.8,
+          "c": 4000.0
         },
         {
           "d": "23 Dec",
-          "o": 1544.1,
-          "h": 1563.6,
-          "l": 1520.0,
-          "c": 1526.6
+          "o": 3975.0,
+          "h": 4055.0,
+          "l": 3969.0,
+          "c": 3995.0
         },
         {
           "d": "24 Dec",
-          "o": 1530.0,
-          "h": 1536.0,
-          "l": 1504.4,
-          "c": 1519.3
+          "o": 4010.1,
+          "h": 4037.3,
+          "l": 3934.1,
+          "c": 3940.0
+        },
+        {
+          "d": "28 Dec",
+          "o": 3908.0,
+          "h": 3942.2,
+          "l": 3820.0,
+          "c": 3827.8
+        },
+        {
+          "d": "29 Dec",
+          "o": 3840.0,
+          "h": 3879.0,
+          "l": 3801.3,
+          "c": 3869.0
         }
       ]
     },
     {
-      "symbol": "LATENTVIEW",
+      "symbol": "LICHSGFIN",
       "tier": "BROADER",
       "pattern": "hammer",
       "pattern_name": "Hammer",
       "direction": "bullish",
-      "close": 180.9,
-      "change_pct": -0.46,
-      "volume_ratio": 0.47,
+      "close": 560.05,
+      "change_pct": -0.44,
+      "volume_ratio": 0.61,
       "volume_confirmed": false,
-      "turnover_cr": 6.08,
-      "rsi14": 33.6,
-      "atr14": 7.22,
+      "turnover_cr": 112.01,
+      "rsi14": 47.0,
+      "atr14": 18.29,
       "above_sma50": false,
       "strength": "unconfirmed",
       "bars": [
         {
-          "d": "18 Dec",
-          "o": 191.25,
-          "h": 193.51,
-          "l": 183.0,
-          "c": 183.6
-        },
-        {
-          "d": "21 Dec",
-          "o": 184.11,
-          "h": 186.58,
-          "l": 183.06,
-          "c": 185.03
-        },
-        {
           "d": "22 Dec",
-          "o": 185.61,
-          "h": 185.85,
-          "l": 176.15,
-          "c": 180.82
+          "o": 549.5,
+          "h": 551.95,
+          "l": 529.8,
+          "c": 529.8
         },
         {
           "d": "23 Dec",
-          "o": 181.0,
-          "h": 184.56,
-          "l": 180.34,
-          "c": 181.73
+          "o": 530.95,
+          "h": 546.9,
+          "l": 528.65,
+          "c": 540.5
         },
         {
           "d": "24 Dec",
-          "o": 181.57,
-          "h": 182.0,
-          "l": 178.75,
-          "c": 180.9
+          "o": 543.0,
+          "h": 572.95,
+          "l": 540.0,
+          "c": 572.0
+        },
+        {
+          "d": "28 Dec",
+          "o": 572.25,
+          "h": 580.85,
+          "l": 559.5,
+          "c": 562.5
+        },
+        {
+          "d": "29 Dec",
+          "o": 562.5,
+          "h": 563.45,
+          "l": 555.8,
+          "c": 560.05
+        }
+      ]
+    },
+    {
+      "symbol": "CAMS",
+      "tier": "BROADER",
+      "pattern": "hammer",
+      "pattern_name": "Hammer",
+      "direction": "bullish",
+      "close": 704.5,
+      "change_pct": -0.71,
+      "volume_ratio": 0.77,
+      "volume_confirmed": false,
+      "turnover_cr": 83.82,
+      "rsi14": 41.7,
+      "atr14": 21.47,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "22 Dec",
+          "o": 742.0,
+          "h": 743.0,
+          "l": 717.8,
+          "c": 720.3
+        },
+        {
+          "d": "23 Dec",
+          "o": 721.7,
+          "h": 749.5,
+          "l": 719.0,
+          "c": 733.35
+        },
+        {
+          "d": "24 Dec",
+          "o": 735.1,
+          "h": 736.2,
+          "l": 716.5,
+          "c": 720.5
+        },
+        {
+          "d": "28 Dec",
+          "o": 717.9,
+          "h": 721.0,
+          "l": 703.5,
+          "c": 709.55
+        },
+        {
+          "d": "29 Dec",
+          "o": 709.55,
+          "h": 710.0,
+          "l": 694.4,
+          "c": 704.5
+        }
+      ]
+    },
+    {
+      "symbol": "CONCOR",
+      "tier": "BROADER",
+      "pattern": "hammer",
+      "pattern_name": "Hammer",
+      "direction": "bullish",
+      "close": 394.0,
+      "change_pct": -0.98,
+      "volume_ratio": 0.92,
+      "volume_confirmed": false,
+      "turnover_cr": 48.12,
+      "rsi14": 33.0,
+      "atr14": 8.7,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "22 Dec",
+          "o": 400.3,
+          "h": 406.25,
+          "l": 393.85,
+          "c": 405.8
+        },
+        {
+          "d": "23 Dec",
+          "o": 404.85,
+          "h": 407.6,
+          "l": 398.95,
+          "c": 401.0
+        },
+        {
+          "d": "24 Dec",
+          "o": 403.5,
+          "h": 404.0,
+          "l": 399.0,
+          "c": 400.0
+        },
+        {
+          "d": "28 Dec",
+          "o": 398.2,
+          "h": 399.6,
+          "l": 394.75,
+          "c": 397.9
+        },
+        {
+          "d": "29 Dec",
+          "o": 396.2,
+          "h": 396.9,
+          "l": 390.5,
+          "c": 394.0
+        }
+      ]
+    },
+    {
+      "symbol": "BATAINDIA",
+      "tier": "BROADER",
+      "pattern": "hammer",
+      "pattern_name": "Hammer",
+      "direction": "bullish",
+      "close": 579.0,
+      "change_pct": -0.14,
+      "volume_ratio": 1.06,
+      "volume_confirmed": false,
+      "turnover_cr": 6.87,
+      "rsi14": 28.2,
+      "atr14": 11.33,
+      "above_sma50": false,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "22 Dec",
+          "o": 595.5,
+          "h": 595.65,
+          "l": 581.95,
+          "c": 584.5
+        },
+        {
+          "d": "23 Dec",
+          "o": 584.8,
+          "h": 588.9,
+          "l": 581.1,
+          "c": 584.2
+        },
+        {
+          "d": "24 Dec",
+          "o": 584.3,
+          "h": 590.95,
+          "l": 581.8,
+          "c": 583.05
+        },
+        {
+          "d": "28 Dec",
+          "o": 583.05,
+          "h": 593.7,
+          "l": 578.0,
+          "c": 579.8
+        },
+        {
+          "d": "29 Dec",
+          "o": 580.0,
+          "h": 580.95,
+          "l": 573.25,
+          "c": 579.0
         }
       ]
     }
