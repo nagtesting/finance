@@ -1,122 +1,69 @@
 {
-  "session_date": "2026-12-29",
-  "generated_at": "2026-12-29T23:37:42.791957+05:30",
+  "session_date": "2026-12-30",
+  "generated_at": "2026-12-30T23:13:48.972701+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
   "symbols_scanned": 500,
   "symbols_requested": 500,
   "symbols_missing": [],
   "min_turnover_cr": 2.0,
-  "total_signals": 203,
+  "total_signals": 96,
   "pattern": "dark-cloud-cover",
   "pattern_name": "Dark Cloud Cover",
   "direction": "bearish",
-  "count": 2,
+  "count": 1,
   "truncated": false,
   "signals": [
     {
-      "symbol": "EICHERMOT",
-      "tier": "NIFTY 50",
-      "pattern": "dark-cloud-cover",
-      "pattern_name": "Dark Cloud Cover",
-      "direction": "bearish",
-      "close": 8400.0,
-      "change_pct": -0.47,
-      "volume_ratio": 0.72,
-      "volume_confirmed": false,
-      "turnover_cr": 283.02,
-      "rsi14": 61.6,
-      "atr14": 160.63,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "22 Dec",
-          "o": 8363.0,
-          "h": 8410.0,
-          "l": 8296.0,
-          "c": 8362.5
-        },
-        {
-          "d": "23 Dec",
-          "o": 8350.5,
-          "h": 8404.0,
-          "l": 8314.0,
-          "c": 8404.0
-        },
-        {
-          "d": "24 Dec",
-          "o": 8400.0,
-          "h": 8425.0,
-          "l": 8333.0,
-          "c": 8335.0
-        },
-        {
-          "d": "28 Dec",
-          "o": 8365.0,
-          "h": 8439.5,
-          "l": 8261.5,
-          "c": 8439.5
-        },
-        {
-          "d": "29 Dec",
-          "o": 8455.0,
-          "h": 8510.0,
-          "l": 8379.5,
-          "c": 8400.0
-        }
-      ]
-    },
-    {
-      "symbol": "MEESHO",
+      "symbol": "KALYANKJIL",
       "tier": "BROADER",
       "pattern": "dark-cloud-cover",
       "pattern_name": "Dark Cloud Cover",
       "direction": "bearish",
-      "close": 264.95,
-      "change_pct": -1.29,
-      "volume_ratio": 0.15,
-      "volume_confirmed": false,
-      "turnover_cr": 273.49,
-      "rsi14": 54.4,
-      "atr14": 9.6,
+      "close": 715.0,
+      "change_pct": -1.52,
+      "volume_ratio": 1.21,
+      "volume_confirmed": true,
+      "turnover_cr": 645.04,
+      "rsi14": 57.5,
+      "atr14": 25.21,
       "above_sma50": true,
-      "strength": "unconfirmed",
+      "strength": "confirmed",
       "bars": [
         {
-          "d": "22 Dec",
-          "o": 271.0,
-          "h": 272.9,
-          "l": 261.4,
-          "c": 268.05
-        },
-        {
           "d": "23 Dec",
-          "o": 267.0,
-          "h": 269.75,
-          "l": 260.7,
-          "c": 268.45
+          "o": 697.0,
+          "h": 727.4,
+          "l": 695.0,
+          "c": 715.9
         },
         {
           "d": "24 Dec",
-          "o": 268.45,
-          "h": 270.45,
-          "l": 265.1,
-          "c": 266.5
+          "o": 717.7,
+          "h": 727.5,
+          "l": 713.0,
+          "c": 717.3
         },
         {
           "d": "28 Dec",
-          "o": 264.75,
-          "h": 269.8,
-          "l": 262.65,
-          "c": 268.4
+          "o": 715.0,
+          "h": 717.15,
+          "l": 706.65,
+          "c": 713.9
         },
         {
           "d": "29 Dec",
-          "o": 270.0,
-          "h": 272.2,
-          "l": 264.0,
-          "c": 264.95
+          "o": 710.35,
+          "h": 727.45,
+          "l": 707.3,
+          "c": 726.0
+        },
+        {
+          "d": "30 Dec",
+          "o": 730.0,
+          "h": 731.85,
+          "l": 715.0,
+          "c": 715.0
         }
       ]
     }
