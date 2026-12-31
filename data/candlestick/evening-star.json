@@ -1,13 +1,15 @@
 {
-  "session_date": "2026-12-30",
-  "generated_at": "2026-12-30T23:13:48.972701+05:30",
+  "session_date": "2026-12-31",
+  "generated_at": "2026-12-31T23:26:58.480765+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
-  "symbols_scanned": 500,
+  "symbols_scanned": 499,
   "symbols_requested": 500,
-  "symbols_missing": [],
+  "symbols_missing": [
+    "ATGL"
+  ],
   "min_turnover_cr": 2.0,
-  "total_signals": 96,
+  "total_signals": 251,
   "pattern": "evening-star",
   "pattern_name": "Evening Star",
   "direction": "bearish",
@@ -15,55 +17,55 @@
   "truncated": false,
   "signals": [
     {
-      "symbol": "RKFORGE",
-      "tier": "BROADER",
+      "symbol": "DIVISLAB",
+      "tier": "NIFTY 100",
       "pattern": "evening-star",
       "pattern_name": "Evening Star",
       "direction": "bearish",
-      "close": 882.15,
-      "change_pct": -3.39,
-      "volume_ratio": 0.72,
+      "close": 13080.0,
+      "change_pct": -1.58,
+      "volume_ratio": 1.05,
       "volume_confirmed": false,
-      "turnover_cr": 60.46,
-      "rsi14": 57.8,
-      "atr14": 31.63,
+      "turnover_cr": 648.49,
+      "rsi14": 66.3,
+      "atr14": 316.29,
       "above_sma50": true,
       "strength": "unconfirmed",
       "bars": [
         {
-          "d": "23 Dec",
-          "o": 886.5,
-          "h": 902.9,
-          "l": 881.2,
-          "c": 888.3
-        },
-        {
           "d": "24 Dec",
-          "o": 890.95,
-          "h": 895.6,
-          "l": 876.0,
-          "c": 878.45
+          "o": 12870.0,
+          "h": 12987.0,
+          "l": 12787.0,
+          "c": 12929.0
         },
         {
           "d": "28 Dec",
-          "o": 875.0,
-          "h": 923.0,
-          "l": 864.6,
-          "c": 912.5
+          "o": 12929.0,
+          "h": 12972.0,
+          "l": 12736.0,
+          "c": 12954.0
         },
         {
           "d": "29 Dec",
-          "o": 913.5,
-          "h": 923.3,
-          "l": 902.55,
-          "c": 913.15
+          "o": 12900.0,
+          "h": 13280.0,
+          "l": 12894.0,
+          "c": 13253.0
         },
         {
           "d": "30 Dec",
-          "o": 909.0,
-          "h": 916.9,
-          "l": 872.2,
-          "c": 882.15
+          "o": 13275.0,
+          "h": 13298.0,
+          "l": 12914.0,
+          "c": 13290.0
+        },
+        {
+          "d": "31 Dec",
+          "o": 13235.0,
+          "h": 13235.0,
+          "l": 12794.0,
+          "c": 13080.0
         }
       ]
     }

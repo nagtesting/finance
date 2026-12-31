@@ -1,71 +1,19 @@
 {
-  "session_date": "2026-12-30",
-  "generated_at": "2026-12-30T23:13:48.972701+05:30",
+  "session_date": "2026-12-31",
+  "generated_at": "2026-12-31T23:26:58.480765+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
-  "symbols_scanned": 500,
+  "symbols_scanned": 499,
   "symbols_requested": 500,
-  "symbols_missing": [],
+  "symbols_missing": [
+    "ATGL"
+  ],
   "min_turnover_cr": 2.0,
-  "total_signals": 96,
+  "total_signals": 251,
   "pattern": "dark-cloud-cover",
   "pattern_name": "Dark Cloud Cover",
   "direction": "bearish",
-  "count": 1,
+  "count": 0,
   "truncated": false,
-  "signals": [
-    {
-      "symbol": "KALYANKJIL",
-      "tier": "BROADER",
-      "pattern": "dark-cloud-cover",
-      "pattern_name": "Dark Cloud Cover",
-      "direction": "bearish",
-      "close": 715.0,
-      "change_pct": -1.52,
-      "volume_ratio": 1.21,
-      "volume_confirmed": true,
-      "turnover_cr": 645.04,
-      "rsi14": 57.5,
-      "atr14": 25.21,
-      "above_sma50": true,
-      "strength": "confirmed",
-      "bars": [
-        {
-          "d": "23 Dec",
-          "o": 697.0,
-          "h": 727.4,
-          "l": 695.0,
-          "c": 715.9
-        },
-        {
-          "d": "24 Dec",
-          "o": 717.7,
-          "h": 727.5,
-          "l": 713.0,
-          "c": 717.3
-        },
-        {
-          "d": "28 Dec",
-          "o": 715.0,
-          "h": 717.15,
-          "l": 706.65,
-          "c": 713.9
-        },
-        {
-          "d": "29 Dec",
-          "o": 710.35,
-          "h": 727.45,
-          "l": 707.3,
-          "c": 726.0
-        },
-        {
-          "d": "30 Dec",
-          "o": 730.0,
-          "h": 731.85,
-          "l": 715.0,
-          "c": 715.0
-        }
-      ]
-    }
-  ]
+  "signals": []
 }

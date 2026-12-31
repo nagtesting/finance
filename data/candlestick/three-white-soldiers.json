@@ -1,71 +1,19 @@
 {
-  "session_date": "2026-12-30",
-  "generated_at": "2026-12-30T23:13:48.972701+05:30",
+  "session_date": "2026-12-31",
+  "generated_at": "2026-12-31T23:26:58.480765+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
-  "symbols_scanned": 500,
+  "symbols_scanned": 499,
   "symbols_requested": 500,
-  "symbols_missing": [],
+  "symbols_missing": [
+    "ATGL"
+  ],
   "min_turnover_cr": 2.0,
-  "total_signals": 96,
+  "total_signals": 251,
   "pattern": "three-white-soldiers",
   "pattern_name": "Three White Soldiers",
   "direction": "bullish",
-  "count": 1,
+  "count": 0,
   "truncated": false,
-  "signals": [
-    {
-      "symbol": "SOLARINDS",
-      "tier": "NIFTY 100",
-      "pattern": "three-white-soldiers",
-      "pattern_name": "Three White Soldiers",
-      "direction": "bullish",
-      "close": 20400.0,
-      "change_pct": 2.62,
-      "volume_ratio": 1.7,
-      "volume_confirmed": true,
-      "turnover_cr": 180.97,
-      "rsi14": 60.5,
-      "atr14": 550.72,
-      "above_sma50": true,
-      "strength": "confirmed",
-      "bars": [
-        {
-          "d": "23 Dec",
-          "o": 19740.0,
-          "h": 19765.0,
-          "l": 19470.0,
-          "c": 19580.0
-        },
-        {
-          "d": "24 Dec",
-          "o": 19505.0,
-          "h": 19670.0,
-          "l": 19315.0,
-          "c": 19440.0
-        },
-        {
-          "d": "28 Dec",
-          "o": 19400.0,
-          "h": 19680.0,
-          "l": 19250.0,
-          "c": 19680.0
-        },
-        {
-          "d": "29 Dec",
-          "o": 19625.0,
-          "h": 19880.0,
-          "l": 19460.0,
-          "c": 19880.0
-        },
-        {
-          "d": "30 Dec",
-          "o": 19935.0,
-          "h": 20400.0,
-          "l": 19565.0,
-          "c": 20400.0
-        }
-      ]
-    }
-  ]
+  "signals": []
 }

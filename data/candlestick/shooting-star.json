@@ -1,71 +1,19 @@
 {
-  "session_date": "2026-12-30",
-  "generated_at": "2026-12-30T23:13:48.972701+05:30",
+  "session_date": "2026-12-31",
+  "generated_at": "2026-12-31T23:26:58.480765+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
-  "symbols_scanned": 500,
+  "symbols_scanned": 499,
   "symbols_requested": 500,
-  "symbols_missing": [],
+  "symbols_missing": [
+    "ATGL"
+  ],
   "min_turnover_cr": 2.0,
-  "total_signals": 96,
+  "total_signals": 251,
   "pattern": "shooting-star",
   "pattern_name": "Shooting Star",
   "direction": "bearish",
-  "count": 1,
+  "count": 0,
   "truncated": false,
-  "signals": [
-    {
-      "symbol": "MFSL",
-      "tier": "BROADER",
-      "pattern": "shooting-star",
-      "pattern_name": "Shooting Star",
-      "direction": "bearish",
-      "close": 1417.2,
-      "change_pct": 0.8,
-      "volume_ratio": 2.78,
-      "volume_confirmed": true,
-      "turnover_cr": 80.88,
-      "rsi14": 53.8,
-      "atr14": 41.42,
-      "above_sma50": true,
-      "strength": "confirmed",
-      "bars": [
-        {
-          "d": "23 Dec",
-          "o": 1397.9,
-          "h": 1413.5,
-          "l": 1387.1,
-          "c": 1410.9
-        },
-        {
-          "d": "24 Dec",
-          "o": 1410.1,
-          "h": 1433.6,
-          "l": 1400.3,
-          "c": 1420.0
-        },
-        {
-          "d": "28 Dec",
-          "o": 1410.0,
-          "h": 1423.4,
-          "l": 1397.1,
-          "c": 1402.3
-        },
-        {
-          "d": "29 Dec",
-          "o": 1402.3,
-          "h": 1436.7,
-          "l": 1400.0,
-          "c": 1406.0
-        },
-        {
-          "d": "30 Dec",
-          "o": 1409.0,
-          "h": 1453.0,
-          "l": 1409.0,
-          "c": 1417.2
-        }
-      ]
-    }
-  ]
+  "signals": []
 }
