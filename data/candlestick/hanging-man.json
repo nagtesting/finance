@@ -1,15 +1,13 @@
 {
-  "session_date": "2026-12-31",
-  "generated_at": "2026-12-31T23:26:58.480765+05:30",
+  "session_date": "2027-01-01",
+  "generated_at": "2027-01-01T23:48:07.693674+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
-  "symbols_scanned": 499,
+  "symbols_scanned": 500,
   "symbols_requested": 500,
-  "symbols_missing": [
-    "ATGL"
-  ],
+  "symbols_missing": [],
   "min_turnover_cr": 2.0,
-  "total_signals": 251,
+  "total_signals": 168,
   "pattern": "hanging-man",
   "pattern_name": "Hanging Man",
   "direction": "bearish",
@@ -17,55 +15,55 @@
   "truncated": false,
   "signals": [
     {
-      "symbol": "TORNTPHARM",
-      "tier": "NIFTY 100",
+      "symbol": "INDGN",
+      "tier": "BROADER",
       "pattern": "hanging-man",
       "pattern_name": "Hanging Man",
       "direction": "bearish",
-      "close": 5185.0,
-      "change_pct": -0.05,
-      "volume_ratio": 0.93,
+      "close": 715.7,
+      "change_pct": -0.06,
+      "volume_ratio": 0.15,
       "volume_confirmed": false,
-      "turnover_cr": 151.09,
-      "rsi14": 60.1,
-      "atr14": 113.12,
+      "turnover_cr": 29.73,
+      "rsi14": 59.2,
+      "atr14": 21.03,
       "above_sma50": true,
       "strength": "unconfirmed",
       "bars": [
         {
-          "d": "24 Dec",
-          "o": 5101.5,
-          "h": 5157.0,
-          "l": 5075.0,
-          "c": 5115.0
-        },
-        {
           "d": "28 Dec",
-          "o": 5115.0,
-          "h": 5184.5,
-          "l": 5080.0,
-          "c": 5180.0
+          "o": 706.15,
+          "h": 716.9,
+          "l": 695.0,
+          "c": 711.05
         },
         {
           "d": "29 Dec",
-          "o": 5170.0,
-          "h": 5194.5,
-          "l": 5075.0,
-          "c": 5150.0
+          "o": 707.05,
+          "h": 732.8,
+          "l": 707.05,
+          "c": 724.3
         },
         {
           "d": "30 Dec",
-          "o": 5128.5,
-          "h": 5187.5,
-          "l": 5067.5,
-          "c": 5187.5
+          "o": 727.2,
+          "h": 734.55,
+          "l": 707.45,
+          "c": 711.2
         },
         {
           "d": "31 Dec",
-          "o": 5180.0,
-          "h": 5185.0,
-          "l": 5080.0,
-          "c": 5185.0
+          "o": 713.8,
+          "h": 718.5,
+          "l": 696.0,
+          "c": 716.15
+        },
+        {
+          "d": "01 Jan",
+          "o": 718.8,
+          "h": 718.8,
+          "l": 705.1,
+          "c": 715.7
         }
       ]
     }

@@ -1,3198 +1,387 @@
 {
-  "session_date": "2026-12-31",
-  "generated_at": "2026-12-31T23:26:58.480765+05:30",
+  "session_date": "2027-01-01",
+  "generated_at": "2027-01-01T23:48:07.693674+05:30",
   "universe": "NIFTY500",
   "universe_source": "repo:data/universe/nifty500.csv (0d old)",
-  "symbols_scanned": 499,
+  "symbols_scanned": 500,
   "symbols_requested": 500,
-  "symbols_missing": [
-    "ATGL"
-  ],
+  "symbols_missing": [],
   "min_turnover_cr": 2.0,
-  "total_signals": 251,
+  "total_signals": 168,
   "pattern": "bullish-harami",
   "pattern_name": "Bullish Harami",
   "direction": "bullish",
-  "count": 76,
-  "truncated": true,
+  "count": 7,
+  "truncated": false,
   "signals": [
     {
-      "symbol": "ASHOKLEY",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 133.44,
-      "change_pct": 1.94,
-      "volume_ratio": 1.69,
-      "volume_confirmed": true,
-      "turnover_cr": 271.66,
-      "rsi14": 28.9,
-      "atr14": 4.01,
-      "above_sma50": false,
-      "strength": "confirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 142.0,
-          "h": 142.6,
-          "l": 140.22,
-          "c": 140.51
-        },
-        {
-          "d": "28 Dec",
-          "o": 140.51,
-          "h": 140.9,
-          "l": 138.0,
-          "c": 138.9
-        },
-        {
-          "d": "29 Dec",
-          "o": 138.8,
-          "h": 139.7,
-          "l": 134.25,
-          "c": 134.25
-        },
-        {
-          "d": "30 Dec",
-          "o": 135.11,
-          "h": 136.9,
-          "l": 130.72,
-          "c": 130.9
-        },
-        {
-          "d": "31 Dec",
-          "o": 131.5,
-          "h": 134.85,
-          "l": 130.83,
-          "c": 133.44
-        }
-      ]
-    },
-    {
-      "symbol": "NATIONALUM",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 283.6,
-      "change_pct": 4.48,
-      "volume_ratio": 2.56,
-      "volume_confirmed": true,
-      "turnover_cr": 125.89,
-      "rsi14": 40.2,
-      "atr14": 10.07,
-      "above_sma50": false,
-      "strength": "confirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 292.0,
-          "h": 294.65,
-          "l": 290.6,
-          "c": 291.7
-        },
-        {
-          "d": "28 Dec",
-          "o": 289.4,
-          "h": 293.85,
-          "l": 285.3,
-          "c": 292.9
-        },
-        {
-          "d": "29 Dec",
-          "o": 292.0,
-          "h": 293.45,
-          "l": 288.3,
-          "c": 288.3
-        },
-        {
-          "d": "30 Dec",
-          "o": 287.9,
-          "h": 290.05,
-          "l": 268.0,
-          "c": 271.45
-        },
-        {
-          "d": "31 Dec",
-          "o": 279.1,
-          "h": 290.95,
-          "l": 278.4,
-          "c": 283.6
-        }
-      ]
-    },
-    {
-      "symbol": "FINCABLES",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 969.6,
-      "change_pct": 3.66,
-      "volume_ratio": 1.78,
-      "volume_confirmed": true,
-      "turnover_cr": 56.16,
-      "rsi14": 28.4,
-      "atr14": 46.97,
-      "above_sma50": false,
-      "strength": "confirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 1020.1,
-          "h": 1028.7,
-          "l": 998.3,
-          "c": 1000.7
-        },
-        {
-          "d": "28 Dec",
-          "o": 1002.0,
-          "h": 1011.7,
-          "l": 987.0,
-          "c": 994.9
-        },
-        {
-          "d": "29 Dec",
-          "o": 999.8,
-          "h": 1032.7,
-          "l": 991.1,
-          "c": 998.3
-        },
-        {
-          "d": "30 Dec",
-          "o": 998.6,
-          "h": 1008.2,
-          "l": 922.6,
-          "c": 935.4
-        },
-        {
-          "d": "31 Dec",
-          "o": 960.1,
-          "h": 992.0,
-          "l": 957.8,
-          "c": 969.6
-        }
-      ]
-    },
-    {
-      "symbol": "JPPOWER",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 10.45,
-      "change_pct": 1.65,
-      "volume_ratio": 1.27,
-      "volume_confirmed": true,
-      "turnover_cr": 40.47,
-      "rsi14": 22.7,
-      "atr14": 0.44,
-      "above_sma50": false,
-      "strength": "confirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 11.1,
-          "h": 11.12,
-          "l": 10.86,
-          "c": 10.92
-        },
-        {
-          "d": "28 Dec",
-          "o": 10.97,
-          "h": 11.15,
-          "l": 10.72,
-          "c": 11.05
-        },
-        {
-          "d": "29 Dec",
-          "o": 11.05,
-          "h": 11.65,
-          "l": 10.84,
-          "c": 10.92
-        },
-        {
-          "d": "30 Dec",
-          "o": 11.0,
-          "h": 11.14,
-          "l": 10.2,
-          "c": 10.28
-        },
-        {
-          "d": "31 Dec",
-          "o": 10.38,
-          "h": 10.59,
-          "l": 10.26,
-          "c": 10.45
-        }
-      ]
-    },
-    {
-      "symbol": "NLCINDIA",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 208.66,
-      "change_pct": 1.17,
-      "volume_ratio": 1.33,
-      "volume_confirmed": true,
-      "turnover_cr": 23.55,
-      "rsi14": 35.0,
-      "atr14": 7.14,
-      "above_sma50": false,
-      "strength": "confirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 222.1,
-          "h": 223.9,
-          "l": 219.0,
-          "c": 219.59
-        },
-        {
-          "d": "28 Dec",
-          "o": 220.0,
-          "h": 220.59,
-          "l": 216.8,
-          "c": 218.81
-        },
-        {
-          "d": "29 Dec",
-          "o": 218.16,
-          "h": 219.79,
-          "l": 215.76,
-          "c": 218.0
-        },
-        {
-          "d": "30 Dec",
-          "o": 218.6,
-          "h": 220.5,
-          "l": 205.0,
-          "c": 206.25
-        },
-        {
-          "d": "31 Dec",
-          "o": 208.1,
-          "h": 213.13,
-          "l": 205.01,
-          "c": 208.66
-        }
-      ]
-    },
-    {
-      "symbol": "IRB",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 14.63,
-      "change_pct": 1.88,
-      "volume_ratio": 1.7,
-      "volume_confirmed": true,
-      "turnover_cr": 11.3,
-      "rsi14": 28.5,
-      "atr14": 0.47,
-      "above_sma50": false,
-      "strength": "confirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 15.82,
-          "h": 15.83,
-          "l": 15.61,
-          "c": 15.63
-        },
-        {
-          "d": "28 Dec",
-          "o": 15.6,
-          "h": 15.7,
-          "l": 15.43,
-          "c": 15.56
-        },
-        {
-          "d": "29 Dec",
-          "o": 15.6,
-          "h": 15.67,
-          "l": 15.34,
-          "c": 15.37
-        },
-        {
-          "d": "30 Dec",
-          "o": 15.37,
-          "h": 15.49,
-          "l": 14.15,
-          "c": 14.36
-        },
-        {
-          "d": "31 Dec",
-          "o": 14.5,
-          "h": 14.68,
-          "l": 14.2,
-          "c": 14.63
-        }
-      ]
-    },
-    {
-      "symbol": "JKCEMENT",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 5021.5,
-      "change_pct": 0.1,
-      "volume_ratio": 1.21,
-      "volume_confirmed": true,
-      "turnover_cr": 10.56,
-      "rsi14": 44.0,
-      "atr14": 141.99,
-      "above_sma50": false,
-      "strength": "confirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 5013.5,
-          "h": 5036.0,
-          "l": 4932.5,
-          "c": 4989.5
-        },
-        {
-          "d": "28 Dec",
-          "o": 4998.0,
-          "h": 5018.5,
-          "l": 4930.0,
-          "c": 4990.0
-        },
-        {
-          "d": "29 Dec",
-          "o": 4978.5,
-          "h": 5125.0,
-          "l": 4955.0,
-          "c": 5090.5
-        },
-        {
-          "d": "30 Dec",
-          "o": 5099.0,
-          "h": 5195.0,
-          "l": 4962.0,
-          "c": 5016.5
-        },
-        {
-          "d": "31 Dec",
-          "o": 5016.5,
-          "h": 5130.5,
-          "l": 4918.5,
-          "c": 5021.5
-        }
-      ]
-    },
-    {
-      "symbol": "WHIRLPOOL",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 749.9,
-      "change_pct": 1.04,
-      "volume_ratio": 1.32,
-      "volume_confirmed": true,
-      "turnover_cr": 10.3,
-      "rsi14": 35.0,
-      "atr14": 20.25,
-      "above_sma50": false,
-      "strength": "confirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 750.0,
-          "h": 756.25,
-          "l": 744.3,
-          "c": 750.4
-        },
-        {
-          "d": "28 Dec",
-          "o": 750.0,
-          "h": 750.35,
-          "l": 733.8,
-          "c": 743.35
-        },
-        {
-          "d": "29 Dec",
-          "o": 745.75,
-          "h": 762.45,
-          "l": 741.0,
-          "c": 751.1
-        },
-        {
-          "d": "30 Dec",
-          "o": 752.55,
-          "h": 756.3,
-          "l": 737.6,
-          "c": 742.15
-        },
-        {
-          "d": "31 Dec",
-          "o": 742.15,
-          "h": 755.9,
-          "l": 731.2,
-          "c": 749.9
-        }
-      ]
-    },
-    {
-      "symbol": "INDIACEM",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 241.3,
-      "change_pct": 0.52,
-      "volume_ratio": 1.54,
-      "volume_confirmed": true,
-      "turnover_cr": 9.23,
-      "rsi14": 21.9,
-      "atr14": 9.45,
-      "above_sma50": false,
-      "strength": "confirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 258.95,
-          "h": 259.8,
-          "l": 250.1,
-          "c": 251.25
-        },
-        {
-          "d": "28 Dec",
-          "o": 251.4,
-          "h": 253.0,
-          "l": 247.55,
-          "c": 251.15
-        },
-        {
-          "d": "29 Dec",
-          "o": 251.3,
-          "h": 251.3,
-          "l": 243.25,
-          "c": 244.95
-        },
-        {
-          "d": "30 Dec",
-          "o": 245.2,
-          "h": 249.15,
-          "l": 239.0,
-          "c": 240.05
-        },
-        {
-          "d": "31 Dec",
-          "o": 240.05,
-          "h": 243.8,
-          "l": 234.5,
-          "c": 241.3
-        }
-      ]
-    },
-    {
-      "symbol": "ICICIBANK",
+      "symbol": "TITAN",
       "tier": "NIFTY 50",
       "pattern": "bullish-harami",
       "pattern_name": "Bullish Harami",
       "direction": "bullish",
-      "close": 1623.8,
-      "change_pct": 0.73,
-      "volume_ratio": 1.06,
-      "volume_confirmed": false,
-      "turnover_cr": 1518.28,
-      "rsi14": 50.7,
-      "atr14": 30.85,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 1630.0,
-          "h": 1639.3,
-          "l": 1622.5,
-          "c": 1630.0
-        },
-        {
-          "d": "28 Dec",
-          "o": 1633.5,
-          "h": 1652.6,
-          "l": 1621.3,
-          "c": 1646.0
-        },
-        {
-          "d": "29 Dec",
-          "o": 1650.0,
-          "h": 1658.8,
-          "l": 1637.2,
-          "c": 1642.1
-        },
-        {
-          "d": "30 Dec",
-          "o": 1647.0,
-          "h": 1659.0,
-          "l": 1612.0,
-          "c": 1612.0
-        },
-        {
-          "d": "31 Dec",
-          "o": 1621.9,
-          "h": 1641.0,
-          "l": 1618.4,
-          "c": 1623.8
-        }
-      ]
-    },
-    {
-      "symbol": "SBIN",
-      "tier": "NIFTY 50",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 1083.0,
-      "change_pct": 1.05,
-      "volume_ratio": 0.64,
-      "volume_confirmed": false,
-      "turnover_cr": 992.92,
-      "rsi14": 46.8,
-      "atr14": 22.82,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 1091.7,
-          "h": 1096.0,
-          "l": 1085.3,
-          "c": 1092.0
-        },
-        {
-          "d": "28 Dec",
-          "o": 1090.0,
-          "h": 1101.8,
-          "l": 1083.0,
-          "c": 1101.8
-        },
-        {
-          "d": "29 Dec",
-          "o": 1102.4,
-          "h": 1102.4,
-          "l": 1078.0,
-          "c": 1085.1
-        },
-        {
-          "d": "30 Dec",
-          "o": 1088.4,
-          "h": 1092.7,
-          "l": 1071.7,
-          "c": 1071.7
-        },
-        {
-          "d": "31 Dec",
-          "o": 1074.0,
-          "h": 1083.0,
-          "l": 1068.5,
-          "c": 1083.0
-        }
-      ]
-    },
-    {
-      "symbol": "MARUTI",
-      "tier": "NIFTY 50",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 12878.0,
-      "change_pct": 0.59,
-      "volume_ratio": 0.55,
-      "volume_confirmed": false,
-      "turnover_cr": 405.86,
-      "rsi14": 37.9,
-      "atr14": 298.04,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 13489.0,
-          "h": 13490.0,
-          "l": 13190.0,
-          "c": 13231.0
-        },
-        {
-          "d": "28 Dec",
-          "o": 13264.0,
-          "h": 13313.0,
-          "l": 13122.0,
-          "c": 13150.0
-        },
-        {
-          "d": "29 Dec",
-          "o": 13201.0,
-          "h": 13263.0,
-          "l": 12881.0,
-          "c": 12963.0
-        },
-        {
-          "d": "30 Dec",
-          "o": 12982.0,
-          "h": 13262.0,
-          "l": 12802.0,
-          "c": 12802.0
-        },
-        {
-          "d": "31 Dec",
-          "o": 12888.0,
-          "h": 12960.0,
-          "l": 12699.0,
-          "c": 12878.0
-        }
-      ]
-    },
-    {
-      "symbol": "ITC",
-      "tier": "NIFTY 50",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 296.3,
-      "change_pct": 1.09,
-      "volume_ratio": 0.46,
-      "volume_confirmed": false,
-      "turnover_cr": 353.85,
-      "rsi14": 48.4,
-      "atr14": 5.95,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 304.0,
-          "h": 304.3,
-          "l": 295.45,
-          "c": 296.5
-        },
-        {
-          "d": "28 Dec",
-          "o": 295.65,
-          "h": 298.15,
-          "l": 293.95,
-          "c": 297.2
-        },
-        {
-          "d": "29 Dec",
-          "o": 297.2,
-          "h": 298.9,
-          "l": 294.55,
-          "c": 298.05
-        },
-        {
-          "d": "30 Dec",
-          "o": 297.8,
-          "h": 301.6,
-          "l": 293.1,
-          "c": 293.1
-        },
-        {
-          "d": "31 Dec",
-          "o": 294.0,
-          "h": 296.65,
-          "l": 293.85,
-          "c": 296.3
-        }
-      ]
-    },
-    {
-      "symbol": "HINDUNILVR",
-      "tier": "NIFTY 50",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 2122.0,
-      "change_pct": 0.87,
-      "volume_ratio": 0.41,
-      "volume_confirmed": false,
-      "turnover_cr": 241.38,
-      "rsi14": 48.1,
-      "atr14": 44.99,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 2180.0,
-          "h": 2180.0,
-          "l": 2115.6,
-          "c": 2125.0
-        },
-        {
-          "d": "28 Dec",
-          "o": 2125.0,
-          "h": 2149.0,
-          "l": 2110.1,
-          "c": 2149.0
-        },
-        {
-          "d": "29 Dec",
-          "o": 2141.1,
-          "h": 2152.9,
-          "l": 2125.1,
-          "c": 2149.8
-        },
-        {
-          "d": "30 Dec",
-          "o": 2144.9,
-          "h": 2166.6,
-          "l": 2103.6,
-          "c": 2103.6
-        },
-        {
-          "d": "31 Dec",
-          "o": 2114.9,
-          "h": 2127.9,
-          "l": 2103.6,
-          "c": 2122.0
-        }
-      ]
-    },
-    {
-      "symbol": "JSWSTEEL",
-      "tier": "NIFTY 50",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 1307.1,
-      "change_pct": 1.58,
-      "volume_ratio": 0.88,
-      "volume_confirmed": false,
-      "turnover_cr": 160.67,
-      "rsi14": 48.6,
-      "atr14": 26.3,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 1304.0,
-          "h": 1326.0,
-          "l": 1299.0,
-          "c": 1309.4
-        },
-        {
-          "d": "28 Dec",
-          "o": 1305.2,
-          "h": 1309.9,
-          "l": 1295.0,
-          "c": 1309.9
-        },
-        {
-          "d": "29 Dec",
-          "o": 1310.4,
-          "h": 1320.0,
-          "l": 1298.9,
-          "c": 1318.9
-        },
-        {
-          "d": "30 Dec",
-          "o": 1312.0,
-          "h": 1326.9,
-          "l": 1286.8,
-          "c": 1286.8
-        },
-        {
-          "d": "31 Dec",
-          "o": 1297.5,
-          "h": 1316.5,
-          "l": 1293.0,
-          "c": 1307.1
-        }
-      ]
-    },
-    {
-      "symbol": "HDFCLIFE",
-      "tier": "NIFTY 50",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 581.85,
-      "change_pct": 0.66,
-      "volume_ratio": 0.87,
-      "volume_confirmed": false,
-      "turnover_cr": 113.08,
-      "rsi14": 48.0,
-      "atr14": 13.78,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 587.3,
-          "h": 592.95,
-          "l": 583.15,
-          "c": 583.15
-        },
-        {
-          "d": "28 Dec",
-          "o": 583.15,
-          "h": 589.9,
-          "l": 578.7,
-          "c": 589.9
-        },
-        {
-          "d": "29 Dec",
-          "o": 590.0,
-          "h": 592.75,
-          "l": 581.35,
-          "c": 587.3
-        },
-        {
-          "d": "30 Dec",
-          "o": 586.9,
-          "h": 596.0,
-          "l": 578.05,
-          "c": 578.05
-        },
-        {
-          "d": "31 Dec",
-          "o": 581.15,
-          "h": 582.55,
-          "l": 569.2,
-          "c": 581.85
-        }
-      ]
-    },
-    {
-      "symbol": "TATACONSUM",
-      "tier": "NIFTY 50",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 1083.1,
-      "change_pct": 2.45,
-      "volume_ratio": 0.93,
-      "volume_confirmed": false,
-      "turnover_cr": 102.04,
-      "rsi14": 42.4,
-      "atr14": 31.86,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 1150.0,
-          "h": 1156.0,
-          "l": 1129.6,
-          "c": 1140.0
-        },
-        {
-          "d": "28 Dec",
-          "o": 1140.0,
-          "h": 1140.0,
-          "l": 1114.0,
-          "c": 1124.8
-        },
-        {
-          "d": "29 Dec",
-          "o": 1105.0,
-          "h": 1105.0,
-          "l": 1063.0,
-          "c": 1095.8
-        },
-        {
-          "d": "30 Dec",
-          "o": 1090.3,
-          "h": 1117.3,
-          "l": 1057.2,
-          "c": 1057.2
-        },
-        {
-          "d": "31 Dec",
-          "o": 1070.2,
-          "h": 1088.0,
-          "l": 1065.0,
-          "c": 1083.1
-        }
-      ]
-    },
-    {
-      "symbol": "TMCV",
-      "tier": "NIFTY 100",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 388.5,
-      "change_pct": 1.65,
-      "volume_ratio": 0.84,
-      "volume_confirmed": false,
-      "turnover_cr": 245.72,
-      "rsi14": 37.7,
-      "atr14": 13.26,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 405.0,
-          "h": 408.0,
-          "l": 399.0,
-          "c": 401.1
-        },
-        {
-          "d": "28 Dec",
-          "o": 399.1,
-          "h": 399.3,
-          "l": 392.0,
-          "c": 394.95
-        },
-        {
-          "d": "29 Dec",
-          "o": 394.95,
-          "h": 398.8,
-          "l": 390.25,
-          "c": 392.65
-        },
-        {
-          "d": "30 Dec",
-          "o": 394.1,
-          "h": 398.25,
-          "l": 379.4,
-          "c": 382.2
-        },
-        {
-          "d": "31 Dec",
-          "o": 385.5,
-          "h": 390.4,
-          "l": 378.25,
-          "c": 388.5
-        }
-      ]
-    },
-    {
-      "symbol": "ADANIENSOL",
-      "tier": "NIFTY 100",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 1231.3,
-      "change_pct": 2.27,
-      "volume_ratio": 1.2,
-      "volume_confirmed": false,
-      "turnover_cr": 230.14,
-      "rsi14": 37.2,
-      "atr14": 49.1,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 1226.0,
-          "h": 1295.0,
-          "l": 1216.2,
-          "c": 1258.0
-        },
-        {
-          "d": "28 Dec",
-          "o": 1261.9,
-          "h": 1263.6,
-          "l": 1227.3,
-          "c": 1249.7
-        },
-        {
-          "d": "29 Dec",
-          "o": 1245.0,
-          "h": 1267.5,
-          "l": 1237.4,
-          "c": 1258.5
-        },
-        {
-          "d": "30 Dec",
-          "o": 1255.0,
-          "h": 1267.5,
-          "l": 1204.0,
-          "c": 1204.0
-        },
-        {
-          "d": "31 Dec",
-          "o": 1210.0,
-          "h": 1242.0,
-          "l": 1202.0,
-          "c": 1231.3
-        }
-      ]
-    },
-    {
-      "symbol": "CUMMINSIND",
-      "tier": "NIFTY 100",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 4212.8,
-      "change_pct": 2.75,
-      "volume_ratio": 1.0,
-      "volume_confirmed": false,
-      "turnover_cr": 151.79,
-      "rsi14": 46.7,
-      "atr14": 126.62,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 4300.6,
-          "h": 4323.0,
-          "l": 4205.0,
-          "c": 4219.7
-        },
-        {
-          "d": "28 Dec",
-          "o": 4219.7,
-          "h": 4347.0,
-          "l": 4190.7,
-          "c": 4347.0
-        },
-        {
-          "d": "29 Dec",
-          "o": 4347.0,
-          "h": 4378.0,
-          "l": 4245.1,
-          "c": 4330.4
-        },
-        {
-          "d": "30 Dec",
-          "o": 4308.9,
-          "h": 4329.3,
-          "l": 4100.0,
-          "c": 4100.0
-        },
-        {
-          "d": "31 Dec",
-          "o": 4150.0,
-          "h": 4241.6,
-          "l": 4119.9,
-          "c": 4212.8
-        }
-      ]
-    },
-    {
-      "symbol": "VBL",
-      "tier": "NIFTY 100",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 415.0,
-      "change_pct": 1.21,
-      "volume_ratio": 0.59,
-      "volume_confirmed": false,
-      "turnover_cr": 143.41,
-      "rsi14": 44.5,
-      "atr14": 10.87,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 424.85,
-          "h": 428.5,
-          "l": 418.2,
-          "c": 418.2
-        },
-        {
-          "d": "28 Dec",
-          "o": 418.2,
-          "h": 422.75,
-          "l": 415.75,
-          "c": 422.75
-        },
-        {
-          "d": "29 Dec",
-          "o": 422.0,
-          "h": 422.65,
-          "l": 414.05,
-          "c": 417.85
-        },
-        {
-          "d": "30 Dec",
-          "o": 417.2,
-          "h": 421.0,
-          "l": 407.75,
-          "c": 410.05
-        },
-        {
-          "d": "31 Dec",
-          "o": 410.05,
-          "h": 415.65,
-          "l": 409.15,
-          "c": 415.0
-        }
-      ]
-    },
-    {
-      "symbol": "BRITANNIA",
-      "tier": "NIFTY 100",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 4594.4,
-      "change_pct": 1.65,
-      "volume_ratio": 0.87,
-      "volume_confirmed": false,
-      "turnover_cr": 133.32,
-      "rsi14": 38.8,
-      "atr14": 114.17,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 4756.6,
-          "h": 4758.4,
-          "l": 4661.0,
-          "c": 4691.6
-        },
-        {
-          "d": "28 Dec",
-          "o": 4686.0,
-          "h": 4691.2,
-          "l": 4609.8,
-          "c": 4640.0
-        },
-        {
-          "d": "29 Dec",
-          "o": 4640.0,
-          "h": 4716.6,
-          "l": 4601.4,
-          "c": 4713.8
-        },
-        {
-          "d": "30 Dec",
-          "o": 4710.0,
-          "h": 4749.0,
-          "l": 4519.9,
-          "c": 4519.9
-        },
-        {
-          "d": "31 Dec",
-          "o": 4575.0,
-          "h": 4628.7,
-          "l": 4566.0,
-          "c": 4594.4
-        }
-      ]
-    },
-    {
-      "symbol": "PIDILITIND",
-      "tier": "NIFTY 100",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 1589.1,
-      "change_pct": 0.77,
+      "close": 4750.0,
+      "change_pct": 0.61,
       "volume_ratio": 0.29,
       "volume_confirmed": false,
-      "turnover_cr": 102.73,
-      "rsi14": 50.5,
-      "atr14": 33.55,
+      "turnover_cr": 381.98,
+      "rsi14": 50.6,
+      "atr14": 105.09,
+      "above_sma50": true,
+      "strength": "unconfirmed",
+      "bars": [
+        {
+          "d": "28 Dec",
+          "o": 4795.0,
+          "h": 4797.8,
+          "l": 4726.0,
+          "c": 4791.9
+        },
+        {
+          "d": "29 Dec",
+          "o": 4771.0,
+          "h": 4785.0,
+          "l": 4743.0,
+          "c": 4772.0
+        },
+        {
+          "d": "30 Dec",
+          "o": 4762.0,
+          "h": 4819.0,
+          "l": 4728.7,
+          "c": 4795.2
+        },
+        {
+          "d": "31 Dec",
+          "o": 4780.0,
+          "h": 4780.8,
+          "l": 4641.2,
+          "c": 4721.0
+        },
+        {
+          "d": "01 Jan",
+          "o": 4730.0,
+          "h": 4771.0,
+          "l": 4686.6,
+          "c": 4750.0
+        }
+      ]
+    },
+    {
+      "symbol": "HEG",
+      "tier": "BROADER",
+      "pattern": "bullish-harami",
+      "pattern_name": "Bullish Harami",
+      "direction": "bullish",
+      "close": 331.45,
+      "change_pct": 1.72,
+      "volume_ratio": 0.19,
+      "volume_confirmed": false,
+      "turnover_cr": 98.43,
+      "rsi14": 51.0,
+      "atr14": 19.95,
       "above_sma50": true,
       "strength": "unconfirmed",
       "bars": [
         {
           "d": "24 Dec",
-          "o": 1603.2,
-          "h": 1626.0,
-          "l": 1580.2,
-          "c": 1581.0
+          "o": 331.8,
+          "h": 338.7,
+          "l": 319.9,
+          "c": 323.25
         },
         {
           "d": "28 Dec",
-          "o": 1579.5,
-          "h": 1596.9,
-          "l": 1570.5,
-          "c": 1595.2
+          "o": 325.0,
+          "h": 343.95,
+          "l": 325.0,
+          "c": 340.4
         },
         {
           "d": "29 Dec",
-          "o": 1597.0,
-          "h": 1599.7,
-          "l": 1576.3,
-          "c": 1595.7
+          "o": 342.9,
+          "h": 354.0,
+          "l": 336.3,
+          "c": 338.1
         },
         {
           "d": "30 Dec",
-          "o": 1595.7,
-          "h": 1614.0,
-          "l": 1577.0,
-          "c": 1577.0
+          "o": 339.95,
+          "h": 343.45,
+          "l": 324.0,
+          "c": 325.85
         },
         {
           "d": "31 Dec",
-          "o": 1577.0,
-          "h": 1589.1,
-          "l": 1569.0,
-          "c": 1589.1
+          "o": 330.0,
+          "h": 333.95,
+          "l": 325.95,
+          "c": 331.45
         }
       ]
     },
     {
-      "symbol": "IRFC",
-      "tier": "NIFTY 100",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 74.7,
-      "change_pct": 0.13,
-      "volume_ratio": 0.81,
-      "volume_confirmed": false,
-      "turnover_cr": 65.33,
-      "rsi14": 32.0,
-      "atr14": 2.06,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 76.75,
-          "h": 77.55,
-          "l": 76.5,
-          "c": 77.04
-        },
-        {
-          "d": "28 Dec",
-          "o": 77.04,
-          "h": 77.49,
-          "l": 76.25,
-          "c": 76.79
-        },
-        {
-          "d": "29 Dec",
-          "o": 76.4,
-          "h": 76.75,
-          "l": 75.1,
-          "c": 75.42
-        },
-        {
-          "d": "30 Dec",
-          "o": 76.0,
-          "h": 77.8,
-          "l": 73.86,
-          "c": 74.6
-        },
-        {
-          "d": "31 Dec",
-          "o": 74.6,
-          "h": 74.83,
-          "l": 74.02,
-          "c": 74.7
-        }
-      ]
-    },
-    {
-      "symbol": "SHREECEM",
-      "tier": "NIFTY 100",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 22000.0,
-      "change_pct": 0.0,
-      "volume_ratio": 0.43,
-      "volume_confirmed": false,
-      "turnover_cr": 43.16,
-      "rsi14": 30.9,
-      "atr14": 551.07,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 22280.0,
-          "h": 22350.0,
-          "l": 21880.0,
-          "c": 21995.0
-        },
-        {
-          "d": "28 Dec",
-          "o": 21995.0,
-          "h": 22350.0,
-          "l": 21700.0,
-          "c": 22300.0
-        },
-        {
-          "d": "29 Dec",
-          "o": 22300.0,
-          "h": 22360.0,
-          "l": 22000.0,
-          "c": 22340.0
-        },
-        {
-          "d": "30 Dec",
-          "o": 22335.0,
-          "h": 22800.0,
-          "l": 21975.0,
-          "c": 22000.0
-        },
-        {
-          "d": "31 Dec",
-          "o": 22045.0,
-          "h": 22110.0,
-          "l": 21800.0,
-          "c": 22000.0
-        }
-      ]
-    },
-    {
-      "symbol": "LAURUSLABS",
+      "symbol": "KPITTECH",
       "tier": "BROADER",
       "pattern": "bullish-harami",
       "pattern_name": "Bullish Harami",
       "direction": "bullish",
-      "close": 2687.0,
-      "change_pct": 2.12,
-      "volume_ratio": 0.78,
-      "volume_confirmed": false,
-      "turnover_cr": 548.43,
-      "rsi14": 51.1,
-      "atr14": 97.65,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 2880.0,
-          "h": 2931.3,
-          "l": 2871.4,
-          "c": 2916.0
-        },
-        {
-          "d": "28 Dec",
-          "o": 2900.0,
-          "h": 2904.9,
-          "l": 2800.0,
-          "c": 2840.0
-        },
-        {
-          "d": "29 Dec",
-          "o": 2841.0,
-          "h": 2872.8,
-          "l": 2831.8,
-          "c": 2871.7
-        },
-        {
-          "d": "30 Dec",
-          "o": 2839.5,
-          "h": 2839.5,
-          "l": 2596.0,
-          "c": 2631.3
-        },
-        {
-          "d": "31 Dec",
-          "o": 2684.0,
-          "h": 2692.0,
-          "l": 2603.1,
-          "c": 2687.0
-        }
-      ]
-    },
-    {
-      "symbol": "GVT&D",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 3934.9,
-      "change_pct": 2.08,
-      "volume_ratio": 0.88,
-      "volume_confirmed": false,
-      "turnover_cr": 218.83,
-      "rsi14": 39.8,
-      "atr14": 145.68,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 4132.8,
-          "h": 4205.0,
-          "l": 4042.3,
-          "c": 4048.0
-        },
-        {
-          "d": "28 Dec",
-          "o": 4040.0,
-          "h": 4119.0,
-          "l": 4012.6,
-          "c": 4119.0
-        },
-        {
-          "d": "29 Dec",
-          "o": 4110.0,
-          "h": 4168.0,
-          "l": 4075.1,
-          "c": 4115.0
-        },
-        {
-          "d": "30 Dec",
-          "o": 4100.0,
-          "h": 4137.0,
-          "l": 3854.7,
-          "c": 3854.7
-        },
-        {
-          "d": "31 Dec",
-          "o": 3950.0,
-          "h": 3985.0,
-          "l": 3871.2,
-          "c": 3934.9
-        }
-      ]
-    },
-    {
-      "symbol": "IIFL",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 464.1,
-      "change_pct": 4.96,
-      "volume_ratio": 0.82,
-      "volume_confirmed": false,
-      "turnover_cr": 183.6,
-      "rsi14": 36.5,
-      "atr14": 27.76,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 474.8,
-          "h": 478.0,
-          "l": 465.45,
-          "c": 474.95
-        },
-        {
-          "d": "28 Dec",
-          "o": 475.1,
-          "h": 498.2,
-          "l": 465.1,
-          "c": 486.75
-        },
-        {
-          "d": "29 Dec",
-          "o": 498.0,
-          "h": 500.9,
-          "l": 475.35,
-          "c": 488.55
-        },
-        {
-          "d": "30 Dec",
-          "o": 486.0,
-          "h": 487.0,
-          "l": 438.1,
-          "c": 442.15
-        },
-        {
-          "d": "31 Dec",
-          "o": 449.0,
-          "h": 467.0,
-          "l": 445.8,
-          "c": 464.1
-        }
-      ]
-    },
-    {
-      "symbol": "LICI",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 390.25,
-      "change_pct": 0.45,
-      "volume_ratio": 0.53,
-      "volume_confirmed": false,
-      "turnover_cr": 178.73,
-      "rsi14": 36.3,
-      "atr14": 7.67,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 404.0,
-          "h": 405.1,
-          "l": 400.55,
-          "c": 401.5
-        },
-        {
-          "d": "28 Dec",
-          "o": 401.5,
-          "h": 402.0,
-          "l": 398.0,
-          "c": 402.0
-        },
-        {
-          "d": "29 Dec",
-          "o": 402.0,
-          "h": 403.6,
-          "l": 398.95,
-          "c": 403.6
-        },
-        {
-          "d": "30 Dec",
-          "o": 401.0,
-          "h": 405.35,
-          "l": 386.5,
-          "c": 388.5
-        },
-        {
-          "d": "31 Dec",
-          "o": 389.6,
-          "h": 392.3,
-          "l": 387.4,
-          "c": 390.25
-        }
-      ]
-    },
-    {
-      "symbol": "ACUTAAS",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 4255.0,
-      "change_pct": 1.31,
-      "volume_ratio": 0.7,
-      "volume_confirmed": false,
-      "turnover_cr": 173.12,
-      "rsi14": 51.5,
-      "atr14": 149.96,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 4537.0,
-          "h": 4552.2,
-          "l": 4455.0,
-          "c": 4540.0
-        },
-        {
-          "d": "28 Dec",
-          "o": 4540.5,
-          "h": 4548.9,
-          "l": 4410.3,
-          "c": 4490.2
-        },
-        {
-          "d": "29 Dec",
-          "o": 4498.6,
-          "h": 4542.0,
-          "l": 4436.8,
-          "c": 4468.3
-        },
-        {
-          "d": "30 Dec",
-          "o": 4479.9,
-          "h": 4533.3,
-          "l": 4161.3,
-          "c": 4200.0
-        },
-        {
-          "d": "31 Dec",
-          "o": 4222.9,
-          "h": 4271.0,
-          "l": 4155.8,
-          "c": 4255.0
-        }
-      ]
-    },
-    {
-      "symbol": "SUZLON",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 30.8,
-      "change_pct": 1.05,
-      "volume_ratio": 0.8,
-      "volume_confirmed": false,
-      "turnover_cr": 171.63,
-      "rsi14": 30.5,
-      "atr14": 1.15,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 31.3,
-          "h": 31.54,
-          "l": 31.0,
-          "c": 31.0
-        },
-        {
-          "d": "28 Dec",
-          "o": 31.1,
-          "h": 33.19,
-          "l": 30.72,
-          "c": 32.2
-        },
-        {
-          "d": "29 Dec",
-          "o": 32.0,
-          "h": 32.08,
-          "l": 31.44,
-          "c": 32.0
-        },
-        {
-          "d": "30 Dec",
-          "o": 31.91,
-          "h": 32.24,
-          "l": 30.14,
-          "c": 30.48
-        },
-        {
-          "d": "31 Dec",
-          "o": 30.48,
-          "h": 30.93,
-          "l": 29.95,
-          "c": 30.8
-        }
-      ]
-    },
-    {
-      "symbol": "NETWEB",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 3983.9,
-      "change_pct": 1.1,
-      "volume_ratio": 0.58,
-      "volume_confirmed": false,
-      "turnover_cr": 168.81,
-      "rsi14": 34.8,
-      "atr14": 147.78,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 4416.0,
-          "h": 4418.8,
-          "l": 4251.5,
-          "c": 4275.6
-        },
-        {
-          "d": "28 Dec",
-          "o": 4256.1,
-          "h": 4279.0,
-          "l": 4171.0,
-          "c": 4184.2
-        },
-        {
-          "d": "29 Dec",
-          "o": 4190.1,
-          "h": 4225.0,
-          "l": 4072.5,
-          "c": 4129.6
-        },
-        {
-          "d": "30 Dec",
-          "o": 4149.0,
-          "h": 4191.4,
-          "l": 3925.2,
-          "c": 3940.4
-        },
-        {
-          "d": "31 Dec",
-          "o": 3944.0,
-          "h": 4032.0,
-          "l": 3925.0,
-          "c": 3983.9
-        }
-      ]
-    },
-    {
-      "symbol": "RBLBANK",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 408.4,
-      "change_pct": 0.1,
-      "volume_ratio": 0.39,
-      "volume_confirmed": false,
-      "turnover_cr": 168.16,
-      "rsi14": 52.5,
-      "atr14": 11.28,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 408.0,
-          "h": 418.1,
-          "l": 407.0,
-          "c": 415.5
-        },
-        {
-          "d": "28 Dec",
-          "o": 413.3,
-          "h": 415.9,
-          "l": 409.2,
-          "c": 411.55
-        },
-        {
-          "d": "29 Dec",
-          "o": 411.8,
-          "h": 415.7,
-          "l": 409.5,
-          "c": 412.5
-        },
-        {
-          "d": "30 Dec",
-          "o": 413.45,
-          "h": 417.25,
-          "l": 402.85,
-          "c": 408.0
-        },
-        {
-          "d": "31 Dec",
-          "o": 408.0,
-          "h": 410.3,
-          "l": 402.6,
-          "c": 408.4
-        }
-      ]
-    },
-    {
-      "symbol": "MANAPPURAM",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 238.0,
-      "change_pct": 1.23,
-      "volume_ratio": 1.05,
-      "volume_confirmed": false,
-      "turnover_cr": 147.16,
-      "rsi14": 35.0,
-      "atr14": 10.93,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 255.05,
-          "h": 266.4,
-          "l": 255.05,
-          "c": 260.0
-        },
-        {
-          "d": "28 Dec",
-          "o": 257.0,
-          "h": 260.7,
-          "l": 252.8,
-          "c": 255.95
-        },
-        {
-          "d": "29 Dec",
-          "o": 255.6,
-          "h": 256.8,
-          "l": 245.1,
-          "c": 250.25
-        },
-        {
-          "d": "30 Dec",
-          "o": 254.4,
-          "h": 255.35,
-          "l": 235.1,
-          "c": 235.1
-        },
-        {
-          "d": "31 Dec",
-          "o": 235.15,
-          "h": 240.9,
-          "l": 233.35,
-          "c": 238.0
-        }
-      ]
-    },
-    {
-      "symbol": "RVNL",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 173.9,
-      "change_pct": 0.67,
-      "volume_ratio": 0.88,
-      "volume_confirmed": false,
-      "turnover_cr": 85.65,
-      "rsi14": 33.1,
-      "atr14": 5.68,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 184.08,
-          "h": 186.31,
-          "l": 183.5,
-          "c": 183.5
-        },
-        {
-          "d": "28 Dec",
-          "o": 183.5,
-          "h": 184.37,
-          "l": 181.03,
-          "c": 182.75
-        },
-        {
-          "d": "29 Dec",
-          "o": 183.5,
-          "h": 184.23,
-          "l": 179.1,
-          "c": 179.8
-        },
-        {
-          "d": "30 Dec",
-          "o": 180.0,
-          "h": 183.7,
-          "l": 171.86,
-          "c": 172.75
-        },
-        {
-          "d": "31 Dec",
-          "o": 172.75,
-          "h": 173.9,
-          "l": 170.3,
-          "c": 173.9
-        }
-      ]
-    },
-    {
-      "symbol": "PETRONET",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 336.95,
-      "change_pct": 0.55,
-      "volume_ratio": 1.08,
-      "volume_confirmed": false,
-      "turnover_cr": 84.71,
-      "rsi14": 52.2,
-      "atr14": 8.23,
-      "above_sma50": true,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 338.7,
-          "h": 341.35,
-          "l": 337.45,
-          "c": 339.9
-        },
-        {
-          "d": "28 Dec",
-          "o": 339.2,
-          "h": 344.8,
-          "l": 336.0,
-          "c": 344.8
-        },
-        {
-          "d": "29 Dec",
-          "o": 343.95,
-          "h": 345.0,
-          "l": 337.7,
-          "c": 343.15
-        },
-        {
-          "d": "30 Dec",
-          "o": 342.3,
-          "h": 346.9,
-          "l": 335.1,
-          "c": 335.1
-        },
-        {
-          "d": "31 Dec",
-          "o": 336.1,
-          "h": 337.85,
-          "l": 331.25,
-          "c": 336.95
-        }
-      ]
-    },
-    {
-      "symbol": "SBICARD",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 522.0,
-      "change_pct": 0.25,
-      "volume_ratio": 0.43,
-      "volume_confirmed": false,
-      "turnover_cr": 59.85,
-      "rsi14": 32.1,
-      "atr14": 12.75,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 536.05,
-          "h": 546.0,
-          "l": 534.4,
-          "c": 537.9
-        },
-        {
-          "d": "28 Dec",
-          "o": 538.0,
-          "h": 538.9,
-          "l": 528.5,
-          "c": 529.65
-        },
-        {
-          "d": "29 Dec",
-          "o": 529.65,
-          "h": 534.6,
-          "l": 527.1,
-          "c": 530.0
-        },
-        {
-          "d": "30 Dec",
-          "o": 531.0,
-          "h": 540.0,
-          "l": 518.55,
-          "c": 520.7
-        },
-        {
-          "d": "31 Dec",
-          "o": 521.0,
-          "h": 523.95,
-          "l": 516.6,
-          "c": 522.0
-        }
-      ]
-    },
-    {
-      "symbol": "GRANULES",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 811.9,
-      "change_pct": 1.18,
-      "volume_ratio": 0.66,
-      "volume_confirmed": false,
-      "turnover_cr": 58.77,
-      "rsi14": 42.7,
-      "atr14": 27.43,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 862.0,
-          "h": 862.0,
-          "l": 843.1,
-          "c": 844.6
-        },
-        {
-          "d": "28 Dec",
-          "o": 845.2,
-          "h": 852.5,
-          "l": 832.1,
-          "c": 843.75
-        },
-        {
-          "d": "29 Dec",
-          "o": 840.0,
-          "h": 860.0,
-          "l": 840.0,
-          "c": 856.3
-        },
-        {
-          "d": "30 Dec",
-          "o": 856.3,
-          "h": 859.85,
-          "l": 792.1,
-          "c": 802.45
-        },
-        {
-          "d": "31 Dec",
-          "o": 807.0,
-          "h": 821.6,
-          "l": 801.55,
-          "c": 811.9
-        }
-      ]
-    },
-    {
-      "symbol": "ZEEL",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 53.96,
-      "change_pct": 0.24,
-      "volume_ratio": 1.14,
-      "volume_confirmed": false,
-      "turnover_cr": 57.13,
-      "rsi14": 19.2,
-      "atr14": 2.38,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 59.8,
-          "h": 60.11,
-          "l": 58.73,
-          "c": 59.38
-        },
-        {
-          "d": "28 Dec",
-          "o": 59.59,
-          "h": 59.59,
-          "l": 57.29,
-          "c": 57.83
-        },
-        {
-          "d": "29 Dec",
-          "o": 57.5,
-          "h": 58.76,
-          "l": 57.29,
-          "c": 57.69
-        },
-        {
-          "d": "30 Dec",
-          "o": 57.8,
-          "h": 58.29,
-          "l": 53.41,
-          "c": 53.83
-        },
-        {
-          "d": "31 Dec",
-          "o": 54.45,
-          "h": 54.88,
-          "l": 53.12,
-          "c": 53.96
-        }
-      ]
-    },
-    {
-      "symbol": "ANURAS",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 1274.3,
-      "change_pct": 0.25,
-      "volume_ratio": 0.48,
-      "volume_confirmed": false,
-      "turnover_cr": 53.58,
-      "rsi14": 34.2,
-      "atr14": 38.11,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 1365.0,
-          "h": 1370.2,
-          "l": 1315.0,
-          "c": 1331.3
-        },
-        {
-          "d": "28 Dec",
-          "o": 1331.9,
-          "h": 1336.2,
-          "l": 1314.6,
-          "c": 1320.0
-        },
-        {
-          "d": "29 Dec",
-          "o": 1324.9,
-          "h": 1330.9,
-          "l": 1303.9,
-          "c": 1308.7
-        },
-        {
-          "d": "30 Dec",
-          "o": 1315.0,
-          "h": 1321.0,
-          "l": 1261.1,
-          "c": 1271.1
-        },
-        {
-          "d": "31 Dec",
-          "o": 1272.0,
-          "h": 1284.6,
-          "l": 1230.0,
-          "c": 1274.3
-        }
-      ]
-    },
-    {
-      "symbol": "COLPAL",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 1595.8,
-      "change_pct": 1.17,
-      "volume_ratio": 0.62,
-      "volume_confirmed": false,
-      "turnover_cr": 48.94,
-      "rsi14": 35.5,
-      "atr14": 38.3,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 1620.0,
-          "h": 1624.0,
-          "l": 1595.1,
-          "c": 1598.2
-        },
-        {
-          "d": "28 Dec",
-          "o": 1601.2,
-          "h": 1614.3,
-          "l": 1596.0,
-          "c": 1603.0
-        },
-        {
-          "d": "29 Dec",
-          "o": 1603.0,
-          "h": 1603.0,
-          "l": 1579.7,
-          "c": 1593.8
-        },
-        {
-          "d": "30 Dec",
-          "o": 1600.3,
-          "h": 1615.9,
-          "l": 1572.0,
-          "c": 1577.4
-        },
-        {
-          "d": "31 Dec",
-          "o": 1585.0,
-          "h": 1596.7,
-          "l": 1576.7,
-          "c": 1595.8
-        }
-      ]
-    },
-    {
-      "symbol": "TATACOMM",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 1661.9,
-      "change_pct": 0.97,
-      "volume_ratio": 0.65,
-      "volume_confirmed": false,
-      "turnover_cr": 43.78,
-      "rsi14": 39.9,
-      "atr14": 52.6,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 1712.0,
-          "h": 1725.5,
-          "l": 1680.0,
-          "c": 1715.2
-        },
-        {
-          "d": "28 Dec",
-          "o": 1716.6,
-          "h": 1728.0,
-          "l": 1690.2,
-          "c": 1723.2
-        },
-        {
-          "d": "29 Dec",
-          "o": 1723.1,
-          "h": 1723.1,
-          "l": 1685.3,
-          "c": 1689.4
-        },
-        {
-          "d": "30 Dec",
-          "o": 1689.4,
-          "h": 1693.1,
-          "l": 1631.1,
-          "c": 1645.9
-        },
-        {
-          "d": "31 Dec",
-          "o": 1645.9,
-          "h": 1666.9,
-          "l": 1631.0,
-          "c": 1661.9
-        }
-      ]
-    },
-    {
-      "symbol": "TIINDIA",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 1961.3,
-      "change_pct": 0.02,
-      "volume_ratio": 0.94,
-      "volume_confirmed": false,
-      "turnover_cr": 43.6,
-      "rsi14": 29.2,
-      "atr14": 56.07,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 2014.0,
-          "h": 2018.0,
-          "l": 1980.4,
-          "c": 1985.7
-        },
-        {
-          "d": "28 Dec",
-          "o": 1990.0,
-          "h": 2025.4,
-          "l": 1976.0,
-          "c": 2025.4
-        },
-        {
-          "d": "29 Dec",
-          "o": 2025.4,
-          "h": 2025.5,
-          "l": 1999.0,
-          "c": 2021.0
-        },
-        {
-          "d": "30 Dec",
-          "o": 2017.6,
-          "h": 2032.3,
-          "l": 1961.0,
-          "c": 1961.0
-        },
-        {
-          "d": "31 Dec",
-          "o": 1961.0,
-          "h": 1977.4,
-          "l": 1945.0,
-          "c": 1961.3
-        }
-      ]
-    },
-    {
-      "symbol": "IREDA",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 114.16,
-      "change_pct": 0.21,
-      "volume_ratio": 0.33,
-      "volume_confirmed": false,
-      "turnover_cr": 39.63,
-      "rsi14": 45.5,
-      "atr14": 4.39,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 115.48,
-          "h": 115.8,
-          "l": 113.67,
-          "c": 115.05
-        },
-        {
-          "d": "28 Dec",
-          "o": 115.05,
-          "h": 115.05,
-          "l": 113.21,
-          "c": 113.92
-        },
-        {
-          "d": "29 Dec",
-          "o": 114.3,
-          "h": 119.9,
-          "l": 113.34,
-          "c": 117.85
-        },
-        {
-          "d": "30 Dec",
-          "o": 117.0,
-          "h": 118.02,
-          "l": 113.0,
-          "c": 113.92
-        },
-        {
-          "d": "31 Dec",
-          "o": 113.93,
-          "h": 115.0,
-          "l": 112.54,
-          "c": 114.16
-        }
-      ]
-    },
-    {
-      "symbol": "IFCI",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 47.09,
-      "change_pct": 1.73,
-      "volume_ratio": 0.57,
-      "volume_confirmed": false,
-      "turnover_cr": 38.13,
-      "rsi14": 28.1,
-      "atr14": 1.89,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 50.48,
-          "h": 50.51,
-          "l": 49.9,
-          "c": 50.02
-        },
-        {
-          "d": "28 Dec",
-          "o": 50.24,
-          "h": 50.42,
-          "l": 48.97,
-          "c": 49.07
-        },
-        {
-          "d": "29 Dec",
-          "o": 49.25,
-          "h": 49.5,
-          "l": 48.21,
-          "c": 48.37
-        },
-        {
-          "d": "30 Dec",
-          "o": 48.5,
-          "h": 49.31,
-          "l": 46.1,
-          "c": 46.29
-        },
-        {
-          "d": "31 Dec",
-          "o": 46.29,
-          "h": 47.3,
-          "l": 45.85,
-          "c": 47.09
-        }
-      ]
-    },
-    {
-      "symbol": "MRPL",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 143.69,
-      "change_pct": 1.18,
-      "volume_ratio": 0.45,
-      "volume_confirmed": false,
-      "turnover_cr": 34.08,
-      "rsi14": 29.7,
-      "atr14": 4.43,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 150.0,
-          "h": 150.9,
-          "l": 148.74,
-          "c": 149.14
-        },
-        {
-          "d": "28 Dec",
-          "o": 149.3,
-          "h": 149.3,
-          "l": 146.7,
-          "c": 147.32
-        },
-        {
-          "d": "29 Dec",
-          "o": 147.31,
-          "h": 147.98,
-          "l": 144.09,
-          "c": 144.41
-        },
-        {
-          "d": "30 Dec",
-          "o": 145.0,
-          "h": 148.75,
-          "l": 141.1,
-          "c": 142.01
-        },
-        {
-          "d": "31 Dec",
-          "o": 142.72,
-          "h": 144.44,
-          "l": 142.01,
-          "c": 143.69
-        }
-      ]
-    },
-    {
-      "symbol": "AFFLE",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 1536.8,
-      "change_pct": 1.13,
-      "volume_ratio": 0.58,
-      "volume_confirmed": false,
-      "turnover_cr": 27.58,
-      "rsi14": 48.6,
-      "atr14": 60.11,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 1530.0,
-          "h": 1536.0,
-          "l": 1504.4,
-          "c": 1519.3
-        },
-        {
-          "d": "28 Dec",
-          "o": 1514.9,
-          "h": 1553.0,
-          "l": 1495.1,
-          "c": 1544.7
-        },
-        {
-          "d": "29 Dec",
-          "o": 1541.6,
-          "h": 1599.0,
-          "l": 1530.0,
-          "c": 1591.0
-        },
-        {
-          "d": "30 Dec",
-          "o": 1580.2,
-          "h": 1609.7,
-          "l": 1498.3,
-          "c": 1519.7
-        },
-        {
-          "d": "31 Dec",
-          "o": 1519.7,
-          "h": 1555.8,
-          "l": 1509.8,
-          "c": 1536.8
-        }
-      ]
-    },
-    {
-      "symbol": "HUDCO",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 148.83,
-      "change_pct": 0.82,
-      "volume_ratio": 0.41,
-      "volume_confirmed": false,
-      "turnover_cr": 21.59,
-      "rsi14": 45.6,
-      "atr14": 4.62,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 146.3,
-          "h": 147.47,
-          "l": 146.26,
-          "c": 146.54
-        },
-        {
-          "d": "28 Dec",
-          "o": 146.52,
-          "h": 146.54,
-          "l": 144.85,
-          "c": 145.75
-        },
-        {
-          "d": "29 Dec",
-          "o": 145.75,
-          "h": 156.0,
-          "l": 145.75,
-          "c": 153.96
-        },
-        {
-          "d": "30 Dec",
-          "o": 152.75,
-          "h": 155.1,
-          "l": 146.3,
-          "c": 147.62
-        },
-        {
-          "d": "31 Dec",
-          "o": 147.99,
-          "h": 149.0,
-          "l": 145.75,
-          "c": 148.83
-        }
-      ]
-    },
-    {
-      "symbol": "AWL",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 153.73,
-      "change_pct": 0.69,
-      "volume_ratio": 0.45,
-      "volume_confirmed": false,
-      "turnover_cr": 20.09,
-      "rsi14": 34.2,
-      "atr14": 3.69,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 154.01,
-          "h": 154.65,
-          "l": 152.55,
-          "c": 152.83
-        },
-        {
-          "d": "28 Dec",
-          "o": 153.1,
-          "h": 154.0,
-          "l": 151.55,
-          "c": 153.38
-        },
-        {
-          "d": "29 Dec",
-          "o": 153.67,
-          "h": 157.83,
-          "l": 152.55,
-          "c": 154.97
-        },
-        {
-          "d": "30 Dec",
-          "o": 155.65,
-          "h": 156.59,
-          "l": 151.72,
-          "c": 152.68
-        },
-        {
-          "d": "31 Dec",
-          "o": 152.68,
-          "h": 154.29,
-          "l": 151.56,
-          "c": 153.73
-        }
-      ]
-    },
-    {
-      "symbol": "BLUEJET",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 478.8,
-      "change_pct": 0.75,
-      "volume_ratio": 0.4,
-      "volume_confirmed": false,
-      "turnover_cr": 17.93,
-      "rsi14": 41.6,
-      "atr14": 16.53,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 481.0,
-          "h": 484.7,
-          "l": 474.3,
-          "c": 483.05
-        },
-        {
-          "d": "28 Dec",
-          "o": 481.5,
-          "h": 491.9,
-          "l": 476.65,
-          "c": 487.9
-        },
-        {
-          "d": "29 Dec",
-          "o": 486.0,
-          "h": 490.3,
-          "l": 481.75,
-          "c": 484.25
-        },
-        {
-          "d": "30 Dec",
-          "o": 485.0,
-          "h": 494.55,
-          "l": 472.0,
-          "c": 475.25
-        },
-        {
-          "d": "31 Dec",
-          "o": 475.25,
-          "h": 483.55,
-          "l": 471.25,
-          "c": 478.8
-        }
-      ]
-    },
-    {
-      "symbol": "SAREGAMA",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 533.45,
-      "change_pct": 2.44,
-      "volume_ratio": 0.46,
-      "volume_confirmed": false,
-      "turnover_cr": 17.64,
-      "rsi14": 38.9,
-      "atr14": 23.39,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 582.0,
-          "h": 584.3,
-          "l": 562.8,
-          "c": 565.65
-        },
-        {
-          "d": "28 Dec",
-          "o": 569.9,
-          "h": 569.9,
-          "l": 542.15,
-          "c": 554.5
-        },
-        {
-          "d": "29 Dec",
-          "o": 548.45,
-          "h": 556.8,
-          "l": 540.55,
-          "c": 549.55
-        },
-        {
-          "d": "30 Dec",
-          "o": 549.0,
-          "h": 550.45,
-          "l": 515.55,
-          "c": 520.75
-        },
-        {
-          "d": "31 Dec",
-          "o": 520.75,
-          "h": 535.95,
-          "l": 518.05,
-          "c": 533.45
-        }
-      ]
-    },
-    {
-      "symbol": "ACC",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 1035.2,
-      "change_pct": 0.18,
-      "volume_ratio": 1.02,
-      "volume_confirmed": false,
-      "turnover_cr": 17.42,
-      "rsi14": 28.3,
-      "atr14": 32.06,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 1058.9,
-          "h": 1069.0,
-          "l": 1043.0,
-          "c": 1048.8
-        },
-        {
-          "d": "28 Dec",
-          "o": 1048.3,
-          "h": 1068.6,
-          "l": 1029.4,
-          "c": 1060.8
-        },
-        {
-          "d": "29 Dec",
-          "o": 1060.8,
-          "h": 1072.2,
-          "l": 1046.8,
-          "c": 1053.9
-        },
-        {
-          "d": "30 Dec",
-          "o": 1057.0,
-          "h": 1094.4,
-          "l": 1022.1,
-          "c": 1033.3
-        },
-        {
-          "d": "31 Dec",
-          "o": 1033.3,
-          "h": 1038.4,
-          "l": 1022.6,
-          "c": 1035.2
-        }
-      ]
-    },
-    {
-      "symbol": "IDBI",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 70.91,
+      "close": 530.85,
       "change_pct": 0.54,
-      "volume_ratio": 0.85,
+      "volume_ratio": 0.27,
       "volume_confirmed": false,
-      "turnover_cr": 17.02,
-      "rsi14": 26.9,
-      "atr14": 1.42,
+      "turnover_cr": 77.25,
+      "rsi14": 45.0,
+      "atr14": 18.37,
       "above_sma50": false,
       "strength": "unconfirmed",
       "bars": [
         {
-          "d": "24 Dec",
-          "o": 72.41,
-          "h": 73.0,
-          "l": 72.1,
-          "c": 72.58
-        },
-        {
           "d": "28 Dec",
-          "o": 72.25,
-          "h": 72.73,
-          "l": 71.76,
-          "c": 72.49
+          "o": 545.95,
+          "h": 550.8,
+          "l": 532.1,
+          "c": 539.9
         },
         {
           "d": "29 Dec",
-          "o": 72.49,
-          "h": 72.56,
-          "l": 71.95,
-          "c": 72.15
+          "o": 538.4,
+          "h": 545.3,
+          "l": 537.65,
+          "c": 539.6
         },
         {
           "d": "30 Dec",
-          "o": 72.15,
-          "h": 72.82,
-          "l": 70.38,
-          "c": 70.53
+          "o": 539.65,
+          "h": 553.95,
+          "l": 531.85,
+          "c": 531.85
         },
         {
           "d": "31 Dec",
-          "o": 71.0,
-          "h": 71.57,
-          "l": 70.4,
-          "c": 70.91
+          "o": 535.35,
+          "h": 537.8,
+          "l": 523.55,
+          "c": 528.0
+        },
+        {
+          "d": "01 Jan",
+          "o": 529.8,
+          "h": 538.75,
+          "l": 526.4,
+          "c": 530.85
         }
       ]
     },
     {
-      "symbol": "AARTIIND",
+      "symbol": "LTTS",
       "tier": "BROADER",
       "pattern": "bullish-harami",
       "pattern_name": "Bullish Harami",
       "direction": "bullish",
-      "close": 437.0,
-      "change_pct": 0.36,
-      "volume_ratio": 0.4,
+      "close": 4415.8,
+      "change_pct": 0.58,
+      "volume_ratio": 0.47,
       "volume_confirmed": false,
-      "turnover_cr": 16.99,
-      "rsi14": 44.5,
-      "atr14": 13.85,
-      "above_sma50": false,
+      "turnover_cr": 37.04,
+      "rsi14": 49.8,
+      "atr14": 137.41,
+      "above_sma50": true,
       "strength": "unconfirmed",
       "bars": [
         {
-          "d": "24 Dec",
-          "o": 446.6,
-          "h": 461.0,
-          "l": 445.55,
-          "c": 457.0
-        },
-        {
           "d": "28 Dec",
-          "o": 455.1,
-          "h": 455.5,
-          "l": 441.05,
-          "c": 443.25
+          "o": 4521.1,
+          "h": 4560.7,
+          "l": 4432.4,
+          "c": 4497.5
         },
         {
           "d": "29 Dec",
-          "o": 444.6,
-          "h": 450.15,
-          "l": 441.25,
-          "c": 444.9
+          "o": 4493.0,
+          "h": 4573.4,
+          "l": 4458.5,
+          "c": 4492.7
         },
         {
           "d": "30 Dec",
-          "o": 445.9,
-          "h": 449.4,
-          "l": 433.45,
-          "c": 435.45
+          "o": 4492.7,
+          "h": 4591.8,
+          "l": 4385.0,
+          "c": 4450.1
         },
         {
           "d": "31 Dec",
-          "o": 435.45,
-          "h": 439.8,
-          "l": 431.0,
-          "c": 437.0
+          "o": 4455.9,
+          "h": 4484.5,
+          "l": 4287.2,
+          "c": 4390.5
+        },
+        {
+          "d": "01 Jan",
+          "o": 4390.5,
+          "h": 4467.0,
+          "l": 4357.7,
+          "c": 4415.8
         }
       ]
     },
     {
-      "symbol": "ELECON",
+      "symbol": "DALBHARAT",
       "tier": "BROADER",
       "pattern": "bullish-harami",
       "pattern_name": "Bullish Harami",
       "direction": "bullish",
-      "close": 400.55,
-      "change_pct": 1.28,
-      "volume_ratio": 0.5,
+      "close": 1323.4,
+      "change_pct": 0.17,
+      "volume_ratio": 0.55,
       "volume_confirmed": false,
-      "turnover_cr": 16.3,
-      "rsi14": 34.4,
-      "atr14": 13.8,
+      "turnover_cr": 33.35,
+      "rsi14": 34.9,
+      "atr14": 41.49,
       "above_sma50": false,
       "strength": "unconfirmed",
       "bars": [
         {
-          "d": "24 Dec",
-          "o": 417.95,
-          "h": 423.9,
-          "l": 407.05,
-          "c": 409.4
-        },
-        {
           "d": "28 Dec",
-          "o": 410.15,
-          "h": 416.55,
-          "l": 406.85,
-          "c": 412.4
+          "o": 1304.9,
+          "h": 1352.0,
+          "l": 1300.8,
+          "c": 1331.0
         },
         {
           "d": "29 Dec",
-          "o": 414.05,
-          "h": 414.05,
-          "l": 405.0,
-          "c": 406.8
+          "o": 1331.0,
+          "h": 1373.0,
+          "l": 1324.3,
+          "c": 1353.2
         },
         {
           "d": "30 Dec",
-          "o": 409.0,
-          "h": 412.85,
-          "l": 393.8,
-          "c": 395.5
+          "o": 1352.0,
+          "h": 1385.0,
+          "l": 1338.2,
+          "c": 1353.9
         },
         {
           "d": "31 Dec",
-          "o": 397.05,
-          "h": 403.0,
-          "l": 394.0,
-          "c": 400.55
+          "o": 1345.0,
+          "h": 1362.0,
+          "l": 1300.0,
+          "c": 1321.2
+        },
+        {
+          "d": "01 Jan",
+          "o": 1322.7,
+          "h": 1327.2,
+          "l": 1310.2,
+          "c": 1323.4
         }
       ]
     },
     {
-      "symbol": "RAILTEL",
+      "symbol": "AEGISVOPAK",
       "tier": "BROADER",
       "pattern": "bullish-harami",
       "pattern_name": "Bullish Harami",
       "direction": "bullish",
-      "close": 211.81,
-      "change_pct": 1.58,
-      "volume_ratio": 1.06,
+      "close": 315.0,
+      "change_pct": 1.04,
+      "volume_ratio": 0.59,
       "volume_confirmed": false,
-      "turnover_cr": 16.01,
-      "rsi14": 30.1,
-      "atr14": 9.46,
-      "above_sma50": false,
+      "turnover_cr": 20.8,
+      "rsi14": 59.5,
+      "atr14": 11.63,
+      "above_sma50": true,
       "strength": "unconfirmed",
       "bars": [
         {
-          "d": "24 Dec",
-          "o": 238.0,
-          "h": 238.0,
-          "l": 234.3,
-          "c": 234.96
-        },
-        {
           "d": "28 Dec",
-          "o": 236.0,
-          "h": 238.37,
-          "l": 230.56,
-          "c": 232.98
+          "o": 323.0,
+          "h": 328.0,
+          "l": 307.7,
+          "c": 324.2
         },
         {
           "d": "29 Dec",
-          "o": 232.98,
-          "h": 233.34,
-          "l": 229.59,
-          "c": 231.03
+          "o": 324.5,
+          "h": 325.1,
+          "l": 316.3,
+          "c": 317.65
         },
         {
           "d": "30 Dec",
-          "o": 231.05,
-          "h": 234.55,
-          "l": 205.99,
-          "c": 208.51
+          "o": 318.05,
+          "h": 323.9,
+          "l": 312.4,
+          "c": 313.65
         },
         {
           "d": "31 Dec",
-          "o": 209.55,
-          "h": 212.94,
-          "l": 206.82,
-          "c": 211.81
+          "o": 317.0,
+          "h": 317.0,
+          "l": 306.4,
+          "c": 311.75
+        },
+        {
+          "d": "01 Jan",
+          "o": 313.0,
+          "h": 316.6,
+          "l": 306.4,
+          "c": 315.0
         }
       ]
     },
     {
-      "symbol": "NEWGEN",
+      "symbol": "RHIM",
       "tier": "BROADER",
       "pattern": "bullish-harami",
       "pattern_name": "Bullish Harami",
       "direction": "bullish",
-      "close": 345.7,
-      "change_pct": 1.92,
-      "volume_ratio": 0.58,
+      "close": 339.5,
+      "change_pct": 0.88,
+      "volume_ratio": 0.36,
       "volume_confirmed": false,
-      "turnover_cr": 15.6,
-      "rsi14": 22.5,
-      "atr14": 12.87,
+      "turnover_cr": 4.57,
+      "rsi14": 41.2,
+      "atr14": 9.66,
       "above_sma50": false,
       "strength": "unconfirmed",
       "bars": [
         {
-          "d": "24 Dec",
-          "o": 371.6,
-          "h": 373.6,
-          "l": 366.0,
-          "c": 367.35
-        },
-        {
           "d": "28 Dec",
-          "o": 365.0,
-          "h": 365.55,
-          "l": 359.15,
-          "c": 361.05
+          "o": 344.15,
+          "h": 345.5,
+          "l": 336.8,
+          "c": 339.15
         },
         {
           "d": "29 Dec",
-          "o": 360.15,
-          "h": 364.5,
-          "l": 353.85,
-          "c": 354.9
+          "o": 340.0,
+          "h": 341.8,
+          "l": 336.65,
+          "c": 340.0
         },
         {
           "d": "30 Dec",
-          "o": 354.5,
-          "h": 362.4,
-          "l": 337.05,
-          "c": 339.2
+          "o": 340.0,
+          "h": 347.8,
+          "l": 335.3,
+          "c": 342.05
         },
         {
           "d": "31 Dec",
-          "o": 340.7,
-          "h": 348.0,
-          "l": 336.95,
-          "c": 345.7
-        }
-      ]
-    },
-    {
-      "symbol": "IOB",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 27.17,
-      "change_pct": 0.44,
-      "volume_ratio": 0.42,
-      "volume_confirmed": false,
-      "turnover_cr": 15.6,
-      "rsi14": 31.1,
-      "atr14": 0.82,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 27.7,
-          "h": 27.91,
-          "l": 27.46,
-          "c": 27.79
+          "o": 341.5,
+          "h": 341.5,
+          "l": 332.0,
+          "c": 336.55
         },
         {
-          "d": "28 Dec",
-          "o": 27.79,
-          "h": 28.07,
-          "l": 27.4,
-          "c": 27.89
-        },
-        {
-          "d": "29 Dec",
-          "o": 27.75,
-          "h": 27.96,
-          "l": 27.5,
-          "c": 27.55
-        },
-        {
-          "d": "30 Dec",
-          "o": 27.55,
-          "h": 27.92,
-          "l": 27.01,
-          "c": 27.05
-        },
-        {
-          "d": "31 Dec",
-          "o": 27.05,
-          "h": 27.24,
-          "l": 26.91,
-          "c": 27.17
-        }
-      ]
-    },
-    {
-      "symbol": "IGL",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 141.01,
-      "change_pct": 0.84,
-      "volume_ratio": 0.37,
-      "volume_confirmed": false,
-      "turnover_cr": 14.24,
-      "rsi14": 39.3,
-      "atr14": 3.95,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 146.6,
-          "h": 146.85,
-          "l": 145.25,
-          "c": 145.91
-        },
-        {
-          "d": "28 Dec",
-          "o": 145.25,
-          "h": 150.8,
-          "l": 144.51,
-          "c": 148.18
-        },
-        {
-          "d": "29 Dec",
-          "o": 148.18,
-          "h": 149.73,
-          "l": 146.5,
-          "c": 147.08
-        },
-        {
-          "d": "30 Dec",
-          "o": 147.0,
-          "h": 148.44,
-          "l": 139.1,
-          "c": 139.84
-        },
-        {
-          "d": "31 Dec",
-          "o": 139.84,
-          "h": 141.9,
-          "l": 139.1,
-          "c": 141.01
-        }
-      ]
-    },
-    {
-      "symbol": "HEXT",
-      "tier": "BROADER",
-      "pattern": "bullish-harami",
-      "pattern_name": "Bullish Harami",
-      "direction": "bullish",
-      "close": 453.55,
-      "change_pct": 0.22,
-      "volume_ratio": 0.38,
-      "volume_confirmed": false,
-      "turnover_cr": 14.02,
-      "rsi14": 34.7,
-      "atr14": 16.0,
-      "above_sma50": false,
-      "strength": "unconfirmed",
-      "bars": [
-        {
-          "d": "24 Dec",
-          "o": 478.0,
-          "h": 480.0,
-          "l": 468.0,
-          "c": 471.45
-        },
-        {
-          "d": "28 Dec",
-          "o": 469.0,
-          "h": 470.95,
-          "l": 451.0,
-          "c": 456.55
-        },
-        {
-          "d": "29 Dec",
-          "o": 458.0,
-          "h": 463.75,
-          "l": 453.0,
-          "c": 461.75
-        },
-        {
-          "d": "30 Dec",
-          "o": 460.0,
-          "h": 471.05,
-          "l": 450.65,
-          "c": 452.55
-        },
-        {
-          "d": "31 Dec",
-          "o": 454.0,
-          "h": 456.0,
-          "l": 450.0,
-          "c": 453.55
+          "d": "01 Jan",
+          "o": 336.75,
+          "h": 345.8,
+          "l": 336.75,
+          "c": 339.5
         }
       ]
     }
